@@ -65,11 +65,6 @@ content:
       - name: appointment
         label: Appointment dates
         type: string
-      - name: about
-        label: About paragraphs
-        type: rich-text
-        list: true
-        description: Each item is one paragraph. Links use Markdown, for example [research](/research/).
       - name: email_button
         label: Email button label
         type: string
@@ -80,6 +75,75 @@ content:
       - name: email_gmail
         label: Gmail
         type: string
+      - name: email_drl
+        label: DRL email
+        type: string
+      - name: email_drl_button
+        label: DRL button label
+        type: string
+      - name: outlook
+        label: Opening statement
+        type: rich-text
+        description: The main text on the About page. First person.
+      - name: personal
+        label: Beyond philosophy
+        type: object
+        fields:
+          - name: kicker
+            type: string
+          - name: body
+            type: rich-text
+          - name: photos
+            label: Personal photos
+            type: object
+            list: true
+            description: Leave image empty to hide a slot. Caption Sisu, Luvians, or Whisky.
+            fields:
+              - name: caption
+                type: string
+              - name: image
+                type: image
+                options:
+                  media: images
+              - name: alt
+                type: string
+      - name: places
+        label: Place photos
+        type: object
+        list: true
+        description: Empty image slots stay hidden. Caption Scotland or Uppsala, or leave the caption blank.
+        fields:
+          - name: id
+            type: string
+          - name: page
+            type: string
+            description: about, research, or teaching.
+          - name: slot
+            type: string
+            description: after-intro or before-personal.
+          - name: image
+            type: image
+            options:
+              media: images
+          - name: caption
+            type: string
+          - name: alt
+            type: string
+          - name: focus
+            type: string
+            description: center, or top for a tall photo.
+      - name: drl_teaser
+        label: DRL teaser on About
+        type: object
+        fields:
+          - name: title
+            type: string
+          - name: text
+            type: text
+          - name: button
+            type: string
+          - name: url
+            type: string
       - name: philpeople_url
         label: PhilPeople link
         type: string
@@ -338,6 +402,71 @@ content:
             label: Invited
             type: boolean
 
+  - name: drl
+    label: Diversity Reading List
+    type: file
+    path: src/_data/drl.yml
+    operations:
+      create: false
+      delete: false
+    fields:
+      - name: editor_notes
+        label: Notes (not published)
+        type: text
+        list: true
+      - name: since
+        label: Line above the title
+        type: string
+      - name: title
+        type: string
+      - name: intro
+        type: rich-text
+      - name: timeline
+        label: Path in the DRL
+        type: object
+        list: true
+        fields:
+          - name: when
+            type: string
+          - name: text
+            type: text
+      - name: logo
+        type: image
+        options:
+          media: images
+      - name: hero
+        label: Conference photo
+        type: image
+        options:
+          media: images
+      - name: support_text
+        type: rich-text
+      - name: bsa_text
+        type: rich-text
+      - name: cards
+        label: Feature cards
+        type: object
+        list: true
+        fields:
+          - name: title
+            type: string
+          - name: body
+            type: rich-text
+          - name: image
+            type: image
+            options:
+              media: images
+          - name: image_alt
+            type: string
+          - name: links
+            type: object
+            list: true
+            fields:
+              - name: label
+                type: string
+              - name: url
+                type: string
+
   - name: teaching
     label: Teaching
     type: file
@@ -467,12 +596,43 @@ content:
       - name: description
         label: Short description for search engines
         type: text
-      - name: drl
-        label: Diversity Reading List
+      - name: drl_summary
+        label: Short note pointing to the DRL page
         type: rich-text
+      - name: collaborators
+        label: Collaborators
+        type: object
+        list: true
+        fields:
+          - name: name
+            type: string
+          - name: role
+            type: text
+          - name: url
+            label: Link
+            type: string
+            description: Leave blank if you do not have a checked link.
+      - name: networks
+        label: Networks
+        type: object
+        list: true
+        fields:
+          - name: name
+            type: string
+          - name: url
+            type: string
       - name: saf
         label: Scottish Aesthetics Forum
-        type: rich-text
+        type: object
+        fields:
+          - name: image
+            type: image
+            options:
+              media: images
+          - name: image_alt
+            type: string
+          - name: body
+            type: rich-text
       - name: roles
         label: Committees and roles
         type: object

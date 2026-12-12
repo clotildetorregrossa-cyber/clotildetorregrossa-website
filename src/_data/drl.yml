@@ -1,0 +1,135 @@
+logo: /assets/images/drl/logo-wide.png
+logo_alt: Diversity Reading List
+hero: /assets/images/drl/hero-conference.jpg
+hero_alt: Participants of the Diversity Reading List 10th Anniversary Conference, Manchester, July 2025
+hero_width: 1600
+hero_height: 870
+title: Diversity Reading List
+since: Involved since 2017, now Director with Jimena Clavel Vázquez.
+intro: |
+  Involved since 2017, now Director with [Jimena Clavel Vázquez](https://www.tilburguniversity.edu/staff/m-j-clavelvazquez). The Diversity Reading List is a volunteer-run project to widen who and what gets read in philosophy, for teachers building a syllabus and for students reading past it.
+timeline:
+  - when: "2017–2021"
+    text: Collaborator. This is where my part in the List begins.
+  - when: "2021"
+    text: Project Manager, which is the role and the date in my CV.
+  - when: "March 2023"
+    text: The List’s news page called me DRL Manager, for a lecture at SOAS on 23 March 2023.
+  - when: "July 2025"
+    text: Organised the 10th anniversary conference at the University of Manchester, 2–4 July.
+  - when: Now
+    text: Director, with Jimena Clavel Vázquez.
+visit_label: Visit the DRL
+visit_url: https://diversityreadinglist.org/
+support_label: Support the DRL
+support_url: https://marcsandersfoundation.org/diversity-reading-list/
+support_text: |
+  Supported by the [Marc Sanders Foundation](https://marcsandersfoundation.org/diversity-reading-list/) since 2023. The Foundation funds stipends for managers and editors, and takes donations on the List’s behalf.
+bsa_text: |
+  The [British Society of Aesthetics](https://british-aesthetics.org/) funded the [Class, Status, and Aesthetics](https://diversityreadinglist.org/blueprint/class-status-and-aesthetics-2/) blueprint.
+sponsors_label: Also named as sponsors on the DRL site
+sponsors:
+  - name: Arts and Humanities Research Council
+    url: https://www.ukri.org/councils/ahrc/
+  - name: American Philosophical Association
+    url: https://www.apaonline.org/
+  - name: British Philosophical Association
+    url: https://www.bpa.ac.uk/
+  - name: Society for Applied Philosophy
+    url: https://www.appliedphil.org/
+  - name: American Society for Aesthetics
+    url: https://www.aesthetics-online.org/
+  - name: Mind Association
+    url: https://mindassociation.org/
+  - name: University of St Andrews
+    url: https://www.st-andrews.ac.uk/
+  - name: Uehiro Oxford Institute
+    url: https://www.uehiro.ox.ac.uk/
+  - name: University of Manchester
+    url: https://www.manchester.ac.uk/
+  - name: University of Sheffield
+    url: https://www.sheffield.ac.uk/
+  - name: University of Leeds
+    url: https://www.leeds.ac.uk/
+  - name: University of Edinburgh
+    url: https://www.ed.ac.uk/
+  - name: EIDYN
+    url: https://web.archive.org/web/20240228024750/https://eidyn.ppls.ed.ac.uk/
+  - name: British Society of Aesthetics
+    url: https://british-aesthetics.org/
+  - name: White Rose College of the Arts and Humanities
+    url: http://wrocah.ac.uk/
+  - name: Analysis
+    url: ""
+  - name: Oxford Academic Publishing
+    url: ""
+  - name: Aristotelian Society
+    url: ""
+  - name: Future of Work and Income Research Network
+    url: ""
+  - name: Manchester Metropolitan University
+    url: ""
+cards:
+  - title: The List
+    image: /assets/images/drl/list-charts.jpg
+    image_alt: Charts from a Diversity Reading List poster on who and what is part of the discipline.
+    image_fit: cover
+    image_width: 1400
+    image_height: 505
+    body: |
+      An indexed database of texts by authors who are under-represented in philosophy. Each entry has teaching comments and a difficulty rating, so it can go on a syllabus or into a reading group.
+    links:
+      - label: Open the List
+        url: https://diversityreadinglist.org/
+  - title: Reading Group Blueprints
+    image: /assets/images/drl/blueprints.jpg
+    image_alt: Reading Group Blueprints poster, with figures on what is taught in British philosophy departments.
+    image_fit: cover
+    image_width: 1400
+    image_height: 752
+    body: |
+      Free, ready-made reading groups on topics that are rarely taught. One of them is Class, Status, and Aesthetics, which I wrote with Quentin Pharr.
+    links:
+      - label: Class, Status, and Aesthetics
+        url: https://diversityreadinglist.org/blueprint/class-status-and-aesthetics-2/
+      - label: All blueprints
+        url: https://diversityreadinglist.org/blueprints/
+  - title: Research on the discipline
+    image: /assets/images/drl/logo-mark.jpg
+    image_alt: Diversity Reading List logo
+    image_fit: mark
+    image_width: 640
+    image_height: 640
+    body: |
+      We have looked at what is, and is not, taught on philosophy degrees in the UK, and at how indexing systems push some work aside. With Simon Fokt and Quentin Pharr I have argued for a fairer index, in the Journal of the American Philosophical Association, with a chapter forthcoming from Bloomsbury.
+    links:
+      - label: What is taught
+        url: https://diversityreadinglist.org/blueprints/what-is-taught/
+      - label: The indexing system
+        url: https://diversityreadinglist.org/about/indexing-system/
+      - label: The JAPA paper
+        url: /research/#indexing-philosophy
+      - label: Forthcoming chapter
+        url: /research/#indexing-forthcoming
+  - title: Events and community
+    image: /assets/images/drl/events-poster.jpg
+    image_alt: Title lettering from the Diversity Reading List Anniversary Conference poster, July 2025.
+    image_fit: cover
+    image_width: 1400
+    image_height: 594
+    body: |
+      The List is run by volunteers. We put on talks and workshops, including the 10th anniversary conference at the University of Manchester, 2–4 July 2025. Recordings are on our YouTube channel.
+    links:
+      - label: Anniversary conference
+        url: https://philevents.org/event/show/131218
+      - label: YouTube
+        url: https://www.youtube.com/channel/UCxBzUE_fYSKLiQnEBusAMEw
+      - label: Events
+        url: https://diversityreadinglist.org/events/
+
+editor_notes:
+  - "TODO: the timeline uses Collaborator 2017–2021 and Project Manager from 2021, both from the CV. The March 2023 line is from the DRL news page, which called you DRL Manager for a SOAS lecture on 23 March 2023. It does not say the Manager title began in 2023."
+  - "TODO: current title. You asked for Director. Your APA Blog biography of 16 September 2026 says co-director. The Marc Sanders page lists you under Directors, with the role line Manager. Confirm the wording, and the date Director should start."
+  - "TODO: the conference line says organised, from the CV (“for organising”). Say if you would rather co-organiser."
+  - "Jimena joined Clo and Simon on the management team in a DRL news post that does not give a year. That date is not on the timeline."
+  - "Stipends for managers and editors is taken from a DRL news post. The public support page talks about editor stipends."

@@ -10,47 +10,9 @@ description: Research, publications, work in progress, PhD thesis, and selected 
   <div class="prose">{{ research.summary | md | safe }}</div>
 </header>
 
-<section class="section" aria-labelledby="areas-heading">
-  <h2 id="areas-heading">Research areas</h2>
-  <div class="areas">
-    {% for area in research.areas %}
-    <article class="area">
-      <h3>{{ area.title }}</h3>
-      <div class="prose">{{ area.body | md | safe }}</div>
-    </article>
-    {% endfor %}
-  </div>
-</section>
-
-<section class="section" aria-labelledby="aos-heading">
-  <h2 id="aos-heading">Areas of specialisation and competence</h2>
-  <div class="cols">
-    <div>
-      <h3>Areas of specialisation</h3>
-      <ul class="nested">
-        {% for area in research.aos %}
-        <li>{{ area.name }}
-          {% if area.items %}
-          <ul>
-            {% for item in area.items %}
-            <li>{{ item }}</li>
-            {% endfor %}
-          </ul>
-          {% endif %}
-        </li>
-        {% endfor %}
-      </ul>
-    </div>
-    <div>
-      <h3>Areas of competence</h3>
-      <ul class="plain">
-        {% for item in research.aoc %}
-        <li>{{ item }}</li>
-        {% endfor %}
-      </ul>
-    </div>
-  </div>
-</section>
+{% set where = "research" %}
+{% set slot = "after-intro" %}
+{% include "places.njk" %}
 
 <section class="section" aria-labelledby="publications-heading">
   <h2 id="publications-heading">Publications</h2>

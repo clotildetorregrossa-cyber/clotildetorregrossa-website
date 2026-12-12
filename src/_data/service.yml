@@ -1,24 +1,44 @@
-kicker: The discipline, and the people in it
-description: Service, the Diversity Reading List, the Scottish Aesthetics Forum, grants, and professional memberships.
-drl: |
-  My main service is with the [Diversity Reading List in Philosophy](https://diversityreadinglist.org/) (DRL). I have been Project Manager since 2021, and I was a collaborator from 2017 to 2021. The DRL celebrated its 10th anniversary in 2025. I organised the anniversary conference in Manchester in July 2025.
-
-  The DRL is at its core an online database of philosophical texts written by authors who are underrepresented in philosophy. Each text is accompanied by teaching comments, difficulty levels, and curriculum ideas, to help teachers in their own diversification efforts.
-
-  The DRL also aims to make it easier for students of philosophy to learn about topics, traditions, and figures which are not traditionally represented in their curriculum. The [Reading Group Blueprints](https://diversityreadinglist.org/blueprints/) are free, ready-made reading groups on topics not traditionally taught in that form.
-
-  We also organise [events](https://diversityreadinglist.org/events/), online and in person, on teaching and on research into marginalised topics, traditions, and figures. Recordings are on the [DRL YouTube channel](https://www.youtube.com/channel/UCxBzUE_fYSKLiQnEBusAMEw).
-
-  We also study the state of the discipline. We have looked at [what is, and is not, taught](https://diversityreadinglist.org/blueprints/what-is-taught/) on the higher-education curriculum in the UK, and at the marginalising effects built into indexing systems such as PhilPapers. On that basis we designed a [fairer indexing system](https://diversityreadinglist.org/about/indexing-system/) and use it to categorise the List. The paper is [Indexing Philosophy in a Fair and Inclusive Key](/research/#indexing-philosophy).
-
-  The DRL is entirely volunteer-run and grant-dependent, and is generously supported by the [Marc Sanders Foundation](https://marcsandersfoundation.org/diversity-reading-list/), which takes donations on our behalf.
-saf: |
-  I was an organiser of the [Scottish Aesthetics Forum](https://www.scottishaestheticsforum.com/) from 2017 to 2025.
-
-  The forum is a [British Society of Aesthetics](https://british-aesthetics.org/) funded project that supports and promotes study and research in aesthetics across Scotland. It invites speakers to give a public lecture at a Scottish university. There is also a [Facebook page](https://www.facebook.com/scottishaestheticsforum/). In 2024 a British Society of Aesthetics grant supported expanding the forum to the Universities of Edinburgh, Glasgow, and St Andrews.
+kicker: Service and network
+description: Service beyond the Diversity Reading List, including the Scottish Aesthetics Forum, committees, and grants.
+drl_summary: |
+  The [Diversity Reading List](/drl/) is where most of my service sits. I have been involved since 2017, and I now direct it with [Jimena Clavel Vázquez](https://www.tilburguniversity.edu/staff/m-j-clavelvazquez). The project has its own page.
+collaborators:
+  - name: Jimena Clavel Vázquez
+    role: Tilburg University. My wonderful colleague, and co-director of the Diversity Reading List.
+    url: https://www.tilburguniversity.edu/staff/m-j-clavelvazquez
+  - name: Quentin Pharr
+    role: Co-author of Aesthetic Peerhood and the indexing articles, and of the Class, Status, and Aesthetics blueprint.
+    url: https://philpeople.org/profiles/quentin-pharr
+  - name: Simon Fokt
+    role: Co-author of the indexing articles, and a colleague on the Diversity Reading List.
+    url: https://philpeople.org/profiles/simon-fokt-1
+  - name: Miguel Egler
+    role: We designed and taught the 2018 Honours seminar on experimental philosophy together.
+    url: https://www.tilburguniversity.edu/staff/m-egler
+  - name: Chris Blake-Turner
+    role: Shared a 2019 grant to update the Diversity Reading List.
+    url: ""
+networks:
+  - name: Diversity Reading List
+    url: https://diversityreadinglist.org/
+  - name: DRL editors and volunteers
+    url: https://diversityreadinglist.org/volunteer/
+  - name: Scottish Aesthetics Forum
+    url: https://www.scottishaestheticsforum.com/
+  - name: British Society of Aesthetics
+    url: https://british-aesthetics.org/
+  - name: Marc Sanders Foundation
+    url: https://marcsandersfoundation.org/diversity-reading-list/
+saf:
+  image: /assets/images/saf/conference-poster.jpg
+  image_alt: Detail of the poster for the Scottish Aesthetics Forum conference, Aesthetics and Social Epistemology, St Andrews, July 2022.
+  image_width: 1400
+  image_height: 217
+  body: |
+    I was an organiser of the [Scottish Aesthetics Forum](https://www.scottishaestheticsforum.com/) from 2017 to 2025. It is a [British Society of Aesthetics](https://british-aesthetics.org/) project of public lectures in aesthetics at Scottish universities. A 2024 grant from the Society supported expanding it to Edinburgh, Glasgow, and St Andrews. There is also a [Facebook page](https://www.facebook.com/scottishaestheticsforum/).
 roles:
-  - title: Project Manager, Diversity Reading List in Philosophy
-    when: 2021–present
+  - title: Director, Diversity Reading List in Philosophy
+    when: Current
   - title: Collaborator, Diversity Reading List in Philosophy
     when: 2017–2021
   - title: Organiser, Scottish Aesthetics Forum
@@ -75,3 +95,9 @@ editor_notes:
   - "The Scottish Aesthetics Forum is in the past tense, 2017–2025. The old site said “one of the co-organisers”. The CV says “Organiser”. The site says “an organiser”."
   - "The British Society of Aesthetics website returned an error to an automated check on 12 December 2026. The link is still included. It may simply have been blocking that check."
   - "The old site’s gallery of other speakers’ Scottish Aesthetics Forum posters is not on this site. Your own talks are on the Research page."
+  - "You are described as a Director of the DRL, with Jimena Clavel Vázquez. The CV still says Project Manager from 2021. The Marc Sanders page lists you under Directors, with the line Manager. Your APA Blog biography says co-director. Confirm the wording, and when the title changed."
+  - "The support line says stipends for managers and editors, from a DRL news post. The public support page mentions editor stipends."
+  - "TODO: Chris Blake-Turner is named because a 2019 grant to update the DRL was shared with him. No personal page was verified, so his name is not a link."
+  - "TODO: the CV does not name other Scottish Aesthetics Forum organisers, so the forum is linked as an organisation rather than as a list of people."
+  - "The only photograph of other people on the site is the 10th anniversary conference group photo. Speaker photos, the reception photo, and the blueprint spotlight (it includes portrait photographs) are not in the site. The SAF image is the title of the 2022 conference poster, cropped above the crowd. The research card uses the logo, not the fundraising in-numbers graphics."
+  - "Other sponsors are the names on the DRL website’s sponsor list, plus Analysis, Oxford Academic Publishing, the Aristotelian Society, the Future of Work and Income Research Network, and Manchester Metropolitan University, which are on the DRL information poster."

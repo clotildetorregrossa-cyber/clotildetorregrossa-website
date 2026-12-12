@@ -8,7 +8,9 @@ institution_url: https://www.uu.se/institution/filosofiska
 appointment: August 2025 – July 2027
 email_uppsala: clotilde.torregrossa@filosofi.uu.se
 email_gmail: clotilde.torregrossa@gmail.com
+email_drl: clo@diversityreadinglist.org
 email_button: Email me
+email_drl_button: DRL email
 philpeople_url: https://philpeople.org/profiles/clotilde-torregrossa
 philpeople_label: PhilPeople
 orcid: 0000-0001-6125-4432
@@ -19,15 +21,105 @@ portrait_alt: Portrait of Clotilde Torregrossa, standing outdoors in a brown coa
 portrait_grayscale: true
 portrait_caption: ""
 updated: December 2026
-description: Clotilde Torregrossa is Lecturer in Aesthetics at Uppsala University. She works on aesthetics and metaphilosophy, and previously taught at the University of St Andrews.
-about:
-  - Hello. I teach and research philosophy, in particular aesthetics and metaphilosophy. You can find details about my research [here](/research/).
-  - I am Lecturer in Aesthetics at [Uppsala University](https://www.uu.se/institution/filosofiska) from August 2025 to July 2027. I am also Project Manager for the [Diversity Reading List in Philosophy](https://diversityreadinglist.org/).
-  - Previously, I was an Associate Lecturer in Philosophy at the University of St Andrews, in Scotland.
-  - I received my PhD from the University of St Andrews in 2020. My thesis was supervised by Berys Gaut and Simon Prosser.
+description: Clotilde Torregrossa is Lecturer in Aesthetics at Uppsala University. She works on aesthetics, its social and political side, and the Diversity Reading List.
+outlook: |
+  I keep coming back to aesthetic life, and to the social world around it. What do class and status do to what we find worth looking at, or arguing about? What is it to resist creatively, rather than only to make art while a fight is going on? And how is philosophy practised and taught: who is read, how the subject is organised, and what an experiment can show about our own concepts?
+
+  These are one project. The papers, the classes, and the [Diversity Reading List](/drl/) all pull on them. I have been with the List since 2017, and I now direct it with [Jimena Clavel Vázquez](https://www.tilburguniversity.edu/staff/m-j-clavelvazquez). With [Quentin Pharr](https://philpeople.org/profiles/quentin-pharr) I have written on disagreement about taste, and with him and [Simon Fokt](https://philpeople.org/profiles/simon-fokt-1) on a fairer way to index the discipline. The List is where that becomes something a teacher can use. In the classroom I want the same thing: a philosophical problem, and a life it actually touches. More on the work is [here](/research/).
+personal:
+  kicker: Beyond philosophy
+  body: |
+    My partner, [Quentin Pharr](https://philpeople.org/profiles/quentin-pharr), is a philosopher too. Together we wrote Aesthetic Peerhood, and, for the Diversity Reading List, the Class, Status, and Aesthetics blueprint.
+
+    Sisu is my dog.
+
+    I am also a proud Luvianista. [Luvians](https://www.luvians.com) is the independent whisky bottle shop in St Andrews and Cupar, in Fife, and Luvianistas is what Luvians calls its staff. Whisky is something I care about.
+  photos:
+    - caption: Sisu
+      image: /assets/images/personal/sisu-outdoors.jpg
+      alt: Sisu lying on grass.
+      width: 1200
+      height: 1261
+    - caption: Sisu
+      image: /assets/images/personal/sisu-sofa.jpg
+      alt: Sisu lying on a sofa.
+      width: 1400
+      height: 1054
+    - caption: Luvians
+      image: ""
+      alt: ""
+      width: 0
+      height: 0
+    - caption: Whisky
+      image: ""
+      alt: ""
+      width: 0
+      height: 0
+places:
+  - id: scotland-coast
+    page: about
+    slot: after-intro
+    image: /assets/images/places/scotland-coast.jpg
+    caption: Scotland
+    alt: Sheep on coastal grass, with rocks in the sea and a low sun.
+    width: 1600
+    height: 927
+    focus: center
+  - id: uppsala-cathedral
+    page: about
+    slot: before-personal
+    image: /assets/images/places/uppsala-cathedral.jpg
+    caption: Uppsala
+    alt: Uppsala Cathedral's spires above the old town at dusk.
+    width: 1400
+    height: 1731
+    focus: center
+  - id: scotland-mountain
+    page: research
+    slot: after-intro
+    image: /assets/images/places/scotland-mountain.jpg
+    caption: Scotland
+    alt: A road through snowy hills under a blue sky.
+    width: 1600
+    height: 1205
+    focus: center
+  - id: scotland-pagoda
+    page: teaching
+    slot: after-intro
+    image: /assets/images/places/scotland-distillery.jpg
+    caption: ""
+    alt: Pagoda-style roof vents against a blue sky.
+    width: 1600
+    height: 2103
+    focus: top
+  - id: sweden-2
+    page: about
+    slot: before-personal
+    image: ""
+    caption: Sweden
+    alt: ""
+    width: 0
+    height: 0
+    focus: center
+  - id: sweden-3
+    page: about
+    slot: before-personal
+    image: ""
+    caption: Sweden
+    alt: ""
+    width: 0
+    height: 0
+    focus: center
+drl_teaser:
+  title: Diversity Reading List
+  text: I have been part of the Diversity Reading List since 2017. It is the practical side of the work, and I now direct it with Jimena Clavel Vázquez.
+  button: Diversity Reading List
+  url: /drl/
 nav:
   - label: About
     url: /
+  - label: DRL
+    url: /drl/
   - label: Research
     url: /research/
   - label: Teaching
@@ -38,5 +130,10 @@ nav:
     url: /cv/
 editor_notes:
   - "The portrait is the current photograph. Replace src/assets/images/portrait.jpg when new photos arrive, or upload a replacement with the portrait field. portrait_grayscale is on, which is the slight desaturation from the chosen design. Set it to false for full colour."
-  - "The Email me button writes to the Uppsala address. Gmail is written out under the buttons and in the footer."
+  - "Email me writes to the Uppsala address. DRL email writes to clo@diversityreadinglist.org. Gmail stays written out under the buttons and in the footer."
+  - "The About text says Director of the Diversity Reading List, with Jimena Clavel Vázquez. The CV still says Project Manager from 2021. The Marc Sanders page lists you under Directors, with the role line Manager, and your APA Blog biography says co-director. Confirm the wording you want."
   - "The line under the portrait is empty on purpose. The mock caption “Aesthetics · Metaphilosophy” was not used. Put text in portrait_caption only if you want a line there."
+  - "TODO: please read the opening on the About page. It is meant as a statement of what you care about, not a CV. Say if the emphasis is wrong."
+  - "TODO: Beyond philosophy. Check the wording. It does not say how long you worked at Luvians, a favourite dram, or Sisu’s breed. Quentin is linked to his PhilPeople profile (https://philpeople.org/profiles/quentin-pharr). No separate personal website was verified."
+  - "Place captions: Scotland only on the snowy road and the coastal sheep photo. The pagoda roof has no caption, because the place is not confirmed. Uppsala is the cathedral. Two more Sweden slots are empty and hidden until you add photos."
+  - "Luvians and whisky photo slots are empty and hidden. Add images in the personal photos list when you have them."

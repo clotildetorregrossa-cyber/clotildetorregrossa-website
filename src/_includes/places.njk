@@ -1,0 +1,15 @@
+{% for place in site.places %}
+  {% if place.page == where and place.slot == slot and place.image %}
+  <figure class="place-band">
+    {% set src = place.image %}
+    {% set alt = place.alt %}
+    {% set loading = "lazy" %}
+    {% set class = "place-shot" %}
+    {% if place.focus == "top" %}{% set class = "place-shot focus-top" %}{% endif %}
+    {% set width = place.width %}
+    {% set height = place.height %}
+    {% include "picture.njk" %}
+    {% if place.caption %}<figcaption>{{ place.caption }}</figcaption>{% endif %}
+  </figure>
+  {% endif %}
+{% endfor %}

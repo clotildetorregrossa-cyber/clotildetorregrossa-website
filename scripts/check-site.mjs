@@ -7,6 +7,7 @@ const fail = (message) => errors.push(message);
 
 const required = [
   "index.html",
+  "drl/index.html",
   "research/index.html",
   "teaching/index.html",
   "service/index.html",
@@ -72,11 +73,24 @@ const snippets = {
   "index.html": [
     "0000-0001-6125-4432",
     "PhilPeople",
-    "July 2027",
-    "Berys Gaut",
     "portrait.jpg",
     "clotilde.torregrossa@filosofi.uu.se",
     "clotilde.torregrossa@gmail.com",
+    "clo@diversityreadinglist.org",
+    "DRL email",
+    "since 2017",
+    "Sisu",
+    "Luvianista",
+    "Scotland",
+    "Uppsala",
+  ],
+  "drl/index.html": [
+    "Involved since 2017",
+    "Jimena Clavel Vázquez",
+    "March 2023",
+    "Marc Sanders Foundation",
+    "Support the DRL",
+    "Class, Status, and Aesthetics",
   ],
   "research/index.html": [
     "Bloomsbury",
@@ -91,7 +105,7 @@ const snippets = {
     "1027–1041",
     "Remember the Medium",
     "Hume and the Psychology of Aesthetic Experience",
-    "Areas of specialisation",
+    "Scotland",
   ],
   "teaching/index.html": [
     "Director of Tutoring",

@@ -21,18 +21,59 @@ description: Clotilde Torregrossa is Lecturer in Aesthetics at Uppsala Universit
     {% endif %}
   </div>
   <div class="hero-copy">
-    {% for para in site.about %}
-    {{ para | md | safe }}
-    {% endfor %}
+    {{ site.outlook | md | safe }}
   </div>
   <div class="links">
     <a class="btn" href="mailto:{{ site.email_uppsala }}">{{ site.email_button }}</a>
+    <a class="btn btn-alt" href="mailto:{{ site.email_drl }}">{{ site.email_drl_button }}</a>
     <a class="btn btn-alt" rel="me" href="{{ site.philpeople_url }}">{{ site.philpeople_label }}</a>
     <a class="btn btn-alt" rel="me" href="{{ site.orcid_url }}">ORCID</a>
   </div>
   <p class="contact-line">
     <a href="mailto:{{ site.email_uppsala }}">{{ site.email_uppsala }}</a>
     <span aria-hidden="true"> · </span>
+    <a href="mailto:{{ site.email_drl }}">{{ site.email_drl }}</a>
+    <span aria-hidden="true"> · </span>
     <a href="mailto:{{ site.email_gmail }}">{{ site.email_gmail }}</a>
   </p>
 </div>
+
+{% set where = "about" %}
+{% set slot = "after-intro" %}
+{% include "places.njk" %}
+
+<aside class="teaser">
+  <div>
+    <p class="kind">Since 2017</p>
+    <h2>{{ site.drl_teaser.title }}</h2>
+    <p>{{ site.drl_teaser.text }}</p>
+    <a class="btn" href="{{ site.drl_teaser.url }}">{{ site.drl_teaser.button }}</a>
+  </div>
+</aside>
+
+{% set where = "about" %}
+{% set slot = "before-personal" %}
+{% include "places.njk" %}
+
+<section class="section personal" aria-labelledby="personal-heading">
+  <p class="kicker">{{ site.personal.kicker }}</p>
+  <h2 id="personal-heading">Beyond philosophy</h2>
+  <div class="prose">{{ site.personal.body | md | safe }}</div>
+  {% set shown = [] %}
+  <div class="photo-grid">
+    {% for photo in site.personal.photos %}
+      {% if photo.image %}
+      <figure>
+        {% set src = photo.image %}
+        {% set alt = photo.alt %}
+        {% set loading = "lazy" %}
+        {% set class = "life-shot" %}
+        {% set width = photo.width %}
+        {% set height = photo.height %}
+        {% include "picture.njk" %}
+        {% if photo.caption %}<figcaption>{{ photo.caption }}</figcaption>{% endif %}
+      </figure>
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>

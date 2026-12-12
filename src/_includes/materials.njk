@@ -1,0 +1,21 @@
+{% if items and items.length %}
+<div class="materials">
+  <h3>Sample materials</h3>
+  <ul class="stack">
+    {% for item in items %}
+    <li class="course">
+      <p>
+        {% if item.file %}
+        <a href="{{ item.file }}">{{ item.title }}</a>
+        {% elif item.url %}
+        <a href="{{ item.url }}">{{ item.title }}</a>
+        {% else %}
+        {{ item.title }}
+        {% endif %}
+      </p>
+      {% if item.type %}<p class="meta">{{ item.type }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</div>
+{% endif %}

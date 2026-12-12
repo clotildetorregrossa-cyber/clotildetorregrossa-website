@@ -1,0 +1,13 @@
+{% set webp = src | replace(".jpg", ".webp") | replace(".jpeg", ".webp") | replace(".png", ".webp") %}
+<picture>
+  <source srcset="{{ webp }}" type="image/webp">
+  <img
+    src="{{ src }}"
+    alt="{{ alt }}"
+    {% if width %}width="{{ width }}"{% endif %}
+    {% if height %}height="{{ height }}"{% endif %}
+    loading="{% if loading %}{{ loading }}{% else %}lazy{% endif %}"
+    decoding="async"
+    {% if class %}class="{{ class }}"{% endif %}
+  >
+</picture>
