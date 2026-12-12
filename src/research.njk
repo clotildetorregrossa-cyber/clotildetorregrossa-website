@@ -2,12 +2,19 @@
 layout: base.njk
 permalink: /research/
 title: Research
-description: Research, publications, work in progress, PhD thesis, and selected talks by Clotilde Torregrossa.
+description: Research, publications, work in progress, and the PhD thesis of Clotilde Torregrossa.
 ---
 <header class="page-head">
   <p class="kicker">{{ research.kicker }}</p>
   <h1>Research</h1>
   <div class="prose">{{ research.summary | md | safe }}</div>
+  {% if research.collaborators %}
+  <p class="collaborators"><span>Collaborators</span>
+    {% for person in research.collaborators %}
+    {% if person.url %}<a href="{{ person.url }}">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}{% if not loop.last %}<span aria-hidden="true"> · </span>{% endif %}
+    {% endfor %}
+  </p>
+  {% endif %}
 </header>
 
 {% set where = "research" %}
@@ -121,17 +128,4 @@ description: Research, publications, work in progress, PhD thesis, and selected 
     </details>
     {% endif %}
   </article>
-</section>
-
-<section class="section" aria-labelledby="talks-heading">
-  <h2 id="talks-heading">Selected talks</h2>
-  <p class="byline">{{ research.talks_note }}</p>
-  <ul class="stack">
-    {% for talk in research.talks %}
-    <li class="talk">
-      <h3>{{ talk.title }}</h3>
-      <p class="meta">{{ talk.detail }}{% if talk.invited %} · Invited{% endif %}</p>
-    </li>
-    {% endfor %}
-  </ul>
 </section>

@@ -22,9 +22,9 @@ Then open http://localhost:8080
 | What you want to change | File |
 |---|---|
 | About page, name, emails, menu, portrait | `src/_data/site.yml` |
-| Research, publications, talks, thesis | `src/_data/research.yml` |
+| Research, publications, thesis | `src/_data/research.yml` |
 | Teaching and supervision | `src/_data/teaching.yml` |
-| Service, grants, memberships | `src/_data/service.yml` |
+| Diversity Reading List | `src/_data/drl.yml` |
 | CV page wording | `src/_data/cv.yml` |
 | Portrait | `src/assets/images/portrait.jpg` |
 | CV download and paper PDFs | `src/assets/files/` |

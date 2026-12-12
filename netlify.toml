@@ -69,13 +69,25 @@
 
 [[redirects]]
   from = "/page-5"
-  to = "/service/"
+  to = "/drl/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/page-5/"
-  to = "/service/"
+  to = "/drl/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/service"
+  to = "/drl/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/service/"
+  to = "/drl/"
   status = 301
   force = true
 

@@ -46,7 +46,7 @@ description: Clotilde Torregrossa is Lecturer in Aesthetics at Uppsala Universit
   <div>
     <p class="kind">Since 2017</p>
     <h2>{{ site.drl_teaser.title }}</h2>
-    <p>{{ site.drl_teaser.text }}</p>
+    {{ site.drl_teaser.text | md | safe }}
     <a class="btn" href="{{ site.drl_teaser.url }}">{{ site.drl_teaser.button }}</a>
   </div>
 </aside>

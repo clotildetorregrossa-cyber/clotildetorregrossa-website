@@ -192,7 +192,7 @@ content:
           - name: url
             label: Address
             type: string
-            description: Keep these as /, /research/, /teaching/, /service/, and /cv/ unless the page files change too.
+            description: Keep these as /, /drl/, /research/, /teaching/, and /cv/ unless the page files change too.
 
   - name: research
     label: Research
@@ -381,27 +381,6 @@ content:
               media: documents
           - name: abstract
             type: rich-text
-      - name: talks_note
-        label: Talks, note
-        type: string
-      - name: talks
-        label: Selected talks
-        type: object
-        list:
-          collapsible:
-            collapsed: true
-            summary: "{title}"
-        fields:
-          - name: title
-            type: string
-            required: true
-          - name: detail
-            label: Where and when
-            type: string
-          - name: invited
-            label: Invited
-            type: boolean
-
   - name: drl
     label: Diversity Reading List
     type: file
@@ -577,98 +556,6 @@ content:
       - name: syllabi
         label: Syllabi note
         type: rich-text
-
-  - name: service
-    label: Service
-    type: file
-    path: src/_data/service.yml
-    operations:
-      create: false
-      delete: false
-    fields:
-      - name: editor_notes
-        label: Notes (not published)
-        type: text
-        list: true
-      - name: kicker
-        type: string
-        label: Small line above the title
-      - name: description
-        label: Short description for search engines
-        type: text
-      - name: drl_summary
-        label: Short note pointing to the DRL page
-        type: rich-text
-      - name: collaborators
-        label: Collaborators
-        type: object
-        list: true
-        fields:
-          - name: name
-            type: string
-          - name: role
-            type: text
-          - name: url
-            label: Link
-            type: string
-            description: Leave blank if you do not have a checked link.
-      - name: networks
-        label: Networks
-        type: object
-        list: true
-        fields:
-          - name: name
-            type: string
-          - name: url
-            type: string
-      - name: saf
-        label: Scottish Aesthetics Forum
-        type: object
-        fields:
-          - name: image
-            type: image
-            options:
-              media: images
-          - name: image_alt
-            type: string
-          - name: body
-            type: rich-text
-      - name: roles
-        label: Committees and roles
-        type: object
-        list:
-          collapsible:
-            collapsed: true
-            summary: "{title}"
-        fields:
-          - name: title
-            type: string
-          - name: when
-            type: string
-      - name: memberships
-        label: Memberships
-        type: object
-        list: true
-        fields:
-          - name: name
-            type: string
-          - name: url
-            label: Link
-            type: string
-      - name: grants
-        label: Grants and prizes
-        type: object
-        list:
-          collapsible:
-            collapsed: true
-            summary: "{year}"
-        fields:
-          - name: year
-            type: string
-          - name: items
-            label: Awards
-            type: text
-            list: true
 
   - name: cv
     label: CV page

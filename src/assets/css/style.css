@@ -754,6 +754,22 @@ a:hover {
   border-bottom: 1px solid var(--line);
 }
 
+.collaborators {
+  margin: 1.25rem 0 0;
+  max-width: 40rem;
+  color: var(--body);
+}
+
+.collaborators span {
+  display: block;
+  margin-bottom: 0.2rem;
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
 .sponsor-line {
   color: var(--muted);
   font-size: 0.9375rem;
