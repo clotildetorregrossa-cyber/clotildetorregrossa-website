@@ -1,0 +1,38 @@
+---
+layout: base.njk
+permalink: /
+title: Clotilde Torregrossa
+seo_title: Clotilde Torregrossa – Lecturer in Aesthetics, Uppsala University
+description: Clotilde Torregrossa is Lecturer in Aesthetics at Uppsala University. She works on aesthetics and metaphilosophy, and previously taught at the University of St Andrews.
+---
+<div class="hero">
+  <p class="kicker">{{ site.role }}</p>
+  <h1>{{ site.given_name }}<br>{{ site.family_name }}</h1>
+  <div class="hero-photo">
+    <img
+      class="photo{% if site.portrait_grayscale %} photo-muted{% endif %}"
+      src="{{ site.portrait }}"
+      alt="{{ site.portrait_alt }}"
+      width="1400"
+      height="1397"
+    >
+    {% if site.portrait_caption %}
+    <p class="caption">{{ site.portrait_caption }}</p>
+    {% endif %}
+  </div>
+  <div class="hero-copy">
+    {% for para in site.about %}
+    {{ para | md | safe }}
+    {% endfor %}
+  </div>
+  <div class="links">
+    <a class="btn" href="mailto:{{ site.email_uppsala }}">{{ site.email_button }}</a>
+    <a class="btn btn-alt" rel="me" href="{{ site.philpeople_url }}">{{ site.philpeople_label }}</a>
+    <a class="btn btn-alt" rel="me" href="{{ site.orcid_url }}">ORCID</a>
+  </div>
+  <p class="contact-line">
+    <a href="mailto:{{ site.email_uppsala }}">{{ site.email_uppsala }}</a>
+    <span aria-hidden="true"> · </span>
+    <a href="mailto:{{ site.email_gmail }}">{{ site.email_gmail }}</a>
+  </p>
+</div>

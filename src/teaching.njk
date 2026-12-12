@@ -1,0 +1,78 @@
+---
+layout: base.njk
+permalink: /teaching/
+title: Teaching
+description: Teaching, supervision, and tutoring roles of Clotilde Torregrossa at Uppsala University and the University of St Andrews.
+---
+<header class="page-head">
+  <p class="kicker">{{ teaching.kicker }}</p>
+  <h1>Teaching</h1>
+  <div class="prose">{{ teaching.lede | md | safe }}</div>
+</header>
+
+<section class="section" aria-labelledby="uppsala-heading">
+  <h2 id="uppsala-heading">{{ teaching.uppsala.institution }}</h2>
+  {% for term in teaching.uppsala.terms %}
+  <div class="term">
+    <h3>{{ term.name }}</h3>
+    <ul class="stack">
+      {% for course in term.courses %}
+      <li class="course">
+        <p><strong>{{ course.title }}</strong></p>
+        <p class="meta">{{ course.level }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+</section>
+
+<section class="section" aria-labelledby="sta-heading">
+  <h2 id="sta-heading">University of St Andrews</h2>
+  <div class="callout prose">{{ teaching.roles_note | md | safe }}</div>
+  <p class="prose">{{ teaching.st_andrews_note }}</p>
+  {% for term in teaching.st_andrews %}
+  <div class="term">
+    <h3>{{ term.name }}</h3>
+    <ul class="stack">
+      {% for course in term.courses %}
+      <li class="course">
+        <p><strong>{% if course.code %}{{ course.code }} {% endif %}{{ course.title }}</strong></p>
+        <p class="meta">{{ course.role }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+
+  <div class="term">
+    <h3>Graduate teaching assistant</h3>
+    <p class="prose">{{ teaching.gta_note }}</p>
+    <ul class="stack">
+      {% for course in teaching.gta %}
+      <li class="course">
+        <p><strong>{{ course.title }}</strong></p>
+        <p class="meta">{{ course.when }}{% if course.role %} · {{ course.role }}{% endif %}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="supervision-heading">
+  <h2 id="supervision-heading">Supervision</h2>
+  {% for group in teaching.supervision %}
+  <div class="group">
+    <h3>{{ group.level }}</h3>
+    <ul class="stack">
+      {% for person in group.people %}
+      <li class="person">
+        <p>{{ person.text }}</p>
+        <p class="meta">{{ person.when }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+  <div class="prose spaced">{{ teaching.syllabi | md | safe }}</div>
+</section>

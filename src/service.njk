@@ -1,0 +1,53 @@
+---
+layout: base.njk
+permalink: /service/
+title: Service and network
+description: Service, the Diversity Reading List, the Scottish Aesthetics Forum, grants, and professional memberships of Clotilde Torregrossa.
+---
+<header class="page-head">
+  <p class="kicker">{{ service.kicker }}</p>
+  <h1>Service and network</h1>
+</header>
+
+<section class="section" aria-labelledby="drl-heading">
+  <h2 id="drl-heading">Diversity Reading List</h2>
+  <div class="prose">{{ service.drl | md | safe }}</div>
+</section>
+
+<section class="section" aria-labelledby="saf-heading">
+  <h2 id="saf-heading">Scottish Aesthetics Forum</h2>
+  <div class="prose">{{ service.saf | md | safe }}</div>
+</section>
+
+<section class="section" aria-labelledby="roles-heading">
+  <h2 id="roles-heading">Committees and roles</h2>
+  <ul class="roles">
+    {% for role in service.roles %}
+    <li class="role">
+      <h3>{{ role.title }}</h3>
+      <p class="when">{{ role.when }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="section" aria-labelledby="memberships-heading">
+  <h2 id="memberships-heading">Memberships</h2>
+  <ul class="plain">
+    {% for item in service.memberships %}
+    <li>{% if item.url %}<a href="{{ item.url }}">{{ item.name }}</a>{% else %}{{ item.name }}{% endif %}</li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="section" aria-labelledby="grants-heading">
+  <h2 id="grants-heading">Grants and prizes</h2>
+  {% for group in service.grants %}
+  <h3 class="grant-year">{{ group.year }}</h3>
+  <ul class="grants">
+    {% for item in group.items %}
+    <li>{{ item }}</li>
+    {% endfor %}
+  </ul>
+  {% endfor %}
+</section>

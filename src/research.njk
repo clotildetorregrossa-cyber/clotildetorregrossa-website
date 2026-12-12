@@ -1,0 +1,175 @@
+---
+layout: base.njk
+permalink: /research/
+title: Research
+description: Research, publications, work in progress, PhD thesis, and selected talks by Clotilde Torregrossa.
+---
+<header class="page-head">
+  <p class="kicker">{{ research.kicker }}</p>
+  <h1>Research</h1>
+  <div class="prose">{{ research.summary | md | safe }}</div>
+</header>
+
+<section class="section" aria-labelledby="areas-heading">
+  <h2 id="areas-heading">Research areas</h2>
+  <div class="areas">
+    {% for area in research.areas %}
+    <article class="area">
+      <h3>{{ area.title }}</h3>
+      <div class="prose">{{ area.body | md | safe }}</div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section" aria-labelledby="aos-heading">
+  <h2 id="aos-heading">Areas of specialisation and competence</h2>
+  <div class="cols">
+    <div>
+      <h3>Areas of specialisation</h3>
+      <ul class="nested">
+        {% for area in research.aos %}
+        <li>{{ area.name }}
+          {% if area.items %}
+          <ul>
+            {% for item in area.items %}
+            <li>{{ item }}</li>
+            {% endfor %}
+          </ul>
+          {% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div>
+      <h3>Areas of competence</h3>
+      <ul class="plain">
+        {% for item in research.aoc %}
+        <li>{{ item }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="publications-heading">
+  <h2 id="publications-heading">Publications</h2>
+  <h3 class="grant-year">Research articles</h3>
+  <div class="pub-list">
+    {% for article in research.articles %}
+    <article class="pub" id="{{ article.id }}">
+      <p class="pub-year">{% if article.forthcoming %}Forthcoming{% else %}{{ article.year }}{% endif %}</p>
+      <div>
+        <h3>
+          {% if article.doi %}
+          <a href="https://doi.org/{{ article.doi }}">{{ article.title }}</a>
+          {% elif article.url %}
+          <a href="{{ article.url }}">{{ article.title }}</a>
+          {% else %}
+          {{ article.title }}
+          {% endif %}
+        </h3>
+        <p class="byline">
+          {{ article.authors }}
+          {% if article.journal %} · <em>{{ article.journal }}</em>{% if article.volume or article.pages %}<span class="nowrap">{% if article.volume %}, {{ article.volume }}{% if article.issue %}({{ article.issue }}){% endif %}{% endif %}{% if article.pages %}: {{ article.pages }}{% endif %}</span>{% endif %}{% endif %}
+          {% if article.container %} · {{ article.container | mdInline | safe }}{% endif %}
+        </p>
+        {% if article.doi or article.pdf or article.url %}
+        <p class="actions">
+          {% if article.doi %}
+          <a href="https://doi.org/{{ article.doi }}">DOI<span class="visually-hidden"> for {{ article.title }}</span></a>
+          {% endif %}
+          {% if article.url %}
+          <a href="{{ article.url }}">Publisher<span class="visually-hidden"> page for {{ article.title }}</span></a>
+          {% endif %}
+          {% if article.pdf %}
+          <a href="{{ article.pdf }}">PDF<span class="visually-hidden"> of {{ article.title }}</span></a>
+          {% endif %}
+        </p>
+        {% endif %}
+        {% if article.abstract %}
+        <details class="abstract">
+          <summary>Abstract</summary>
+          {{ article.abstract | md | safe }}
+        </details>
+        {% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+
+  <h3 class="grant-year">Book reviews</h3>
+  <div class="pub-list">
+    {% for review in research.reviews %}
+    <article class="pub" id="{{ review.id }}">
+      <p class="pub-year">{{ review.year }}</p>
+      <div>
+        <h3>
+          {% if review.url %}
+          <a href="{{ review.url }}">Review of {{ review.reviewed_author }}, <em>{{ review.title }}</em></a>
+          {% else %}
+          Review of {{ review.reviewed_author }}, <em>{{ review.title }}</em>
+          {% endif %}
+        </h3>
+        <p class="byline">{{ review.authors }} · <em>{{ review.journal }}</em> {{ review.volume }}, no. {{ review.issue }} ({{ review.month }} {{ review.year }})</p>
+        {% if review.url or review.pdf %}
+        <p class="actions">
+          {% if review.url %}
+          <a href="{{ review.url }}">Journal<span class="visually-hidden"> page for the review of {{ review.title }}</span></a>
+          {% endif %}
+          {% if review.pdf %}
+          <a href="{{ review.pdf }}">PDF<span class="visually-hidden"> of the review of {{ review.title }}</span></a>
+          {% endif %}
+        </p>
+        {% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section" aria-labelledby="wip-heading">
+  <h2 id="wip-heading">Work in progress</h2>
+  <div class="prose">{{ research.works_intro | md | safe }}</div>
+  <div class="work-list">
+    {% for work in research.works %}
+    <article class="work" id="{{ work.id }}">
+      {% if work.kind %}<p class="kind">{{ work.kind }}</p>{% endif %}
+      <h3>{{ work.title }}</h3>
+      <div class="prose">{{ work.body | md | safe }}</div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section" aria-labelledby="thesis-heading">
+  <h2 id="thesis-heading">PhD thesis</h2>
+  <article class="work" id="{{ research.thesis.id }}">
+    <h3>{{ research.thesis.title }}</h3>
+    <p class="byline">{{ research.thesis.degree }} · {{ research.thesis.programme }}</p>
+    <p class="byline">Supervisors: {{ research.thesis.supervisors }}</p>
+    <p class="byline">Examiners: {{ research.thesis.examiners }}</p>
+    <p class="actions">
+      <a href="{{ research.thesis.pdf }}">Download the thesis (PDF)</a>
+    </p>
+    {% if research.thesis.abstract %}
+    <details class="abstract">
+      <summary>Abstract</summary>
+      {{ research.thesis.abstract | md | safe }}
+    </details>
+    {% endif %}
+  </article>
+</section>
+
+<section class="section" aria-labelledby="talks-heading">
+  <h2 id="talks-heading">Selected talks</h2>
+  <p class="byline">{{ research.talks_note }}</p>
+  <ul class="stack">
+    {% for talk in research.talks %}
+    <li class="talk">
+      <h3>{{ talk.title }}</h3>
+      <p class="meta">{{ talk.detail }}{% if talk.invited %} · Invited{% endif %}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>

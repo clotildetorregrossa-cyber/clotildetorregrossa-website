@@ -1,0 +1,42 @@
+name: Clotilde Torregrossa
+given_name: Clotilde
+family_name: Torregrossa
+role: Lecturer in Aesthetics, Uppsala University
+job_title: Lecturer in Aesthetics
+institution: Uppsala University
+institution_url: https://www.uu.se/institution/filosofiska
+appointment: August 2025 – July 2027
+email_uppsala: clotilde.torregrossa@filosofi.uu.se
+email_gmail: clotilde.torregrossa@gmail.com
+email_button: Email me
+philpeople_url: https://philpeople.org/profiles/clotilde-torregrossa
+philpeople_label: PhilPeople
+orcid: 0000-0001-6125-4432
+orcid_url: https://orcid.org/0000-0001-6125-4432
+site_url: https://www.clotildetorregrossa.com
+portrait: /assets/images/portrait.jpg
+portrait_alt: Portrait of Clotilde Torregrossa, standing outdoors in a brown coat and dark scarf.
+portrait_grayscale: true
+portrait_caption: ""
+updated: December 2026
+description: Clotilde Torregrossa is Lecturer in Aesthetics at Uppsala University. She works on aesthetics and metaphilosophy, and previously taught at the University of St Andrews.
+about:
+  - Hello. I teach and research philosophy, in particular aesthetics and metaphilosophy. You can find details about my research [here](/research/).
+  - I am Lecturer in Aesthetics at [Uppsala University](https://www.uu.se/institution/filosofiska) from August 2025 to July 2027. I am also Project Manager for the [Diversity Reading List in Philosophy](https://diversityreadinglist.org/).
+  - Previously, I was an Associate Lecturer in Philosophy at the University of St Andrews, in Scotland.
+  - I received my PhD from the University of St Andrews in 2020. My thesis was supervised by Berys Gaut and Simon Prosser.
+nav:
+  - label: About
+    url: /
+  - label: Research
+    url: /research/
+  - label: Teaching
+    url: /teaching/
+  - label: Service/Network
+    url: /service/
+  - label: CV
+    url: /cv/
+editor_notes:
+  - "The portrait is the current photograph. Replace src/assets/images/portrait.jpg when new photos arrive, or upload a replacement with the portrait field. portrait_grayscale is on, which is the slight desaturation from the chosen design. Set it to false for full colour."
+  - "The Email me button writes to the Uppsala address. Gmail is written out under the buttons and in the footer."
+  - "The line under the portrait is empty on purpose. The mock caption “Aesthetics · Metaphilosophy” was not used. Put text in portrait_caption only if you want a line there."

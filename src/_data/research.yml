@@ -1,0 +1,209 @@
+kicker: Aesthetics and metaphilosophy
+description: Research, publications, work in progress, PhD thesis, and selected talks by Clotilde Torregrossa.
+summary: |
+  My research focuses on aesthetics, metaphilosophy, and their intersection. It also takes in the philosophy of film, the philosophy of creativity, and questions about oppression and resistance.
+
+  I am writing now on creative resistance, as a paper and as a book, on the experience of sequential art, and on aesthetic experience beyond the direct encounter. My PhD thesis, [Remember the Medium!](#thesis), is on film and medium specificity.
+areas:
+  - title: Aesthetic normativity
+    body: |
+      Aesthetic normativity, and related questions in socio-political, moral, and epistemic normativity. For instance, I have published on the nature of [aesthetic disagreement and aesthetic peerhood](#aesthetic-peerhood). I am currently working on [creative resistance](#what-is-creative-resistance), both as a paper and as a [book](#philosophy-of-creative-resistance).
+  - title: Methodology
+    body: |
+      The methodology of philosophy in general, and of aesthetics in particular. I have written on [experimental philosophy](#defence-experimental-philosophy) and [conceptual engineering](#experimental-aesthetics) in aesthetics. I also have a special interest in diversification and inclusivity in the discipline, particularly in how it represents and organises itself. With colleagues from the [Diversity Reading List in Philosophy](https://diversityreadinglist.org/), I have written on the marginalising effects built into our indexing systems, and on [how to fix them](#indexing-philosophy).
+  - title: Aesthetic experience
+    body: |
+      The metaphysics and philosophy of mind underlying aesthetic life. I have a special interest in the nature and theories of [aesthetic experience](#aesthetic-experience). I am currently working on the experience of [sequential art](#experiencing-sequential-art): artworks which are not taken in all at once, but over time.
+  - title: History of aesthetics
+    body: |
+      The intellectual history of aesthetic thought. I have a special interest in Enlightenment aesthetics and Marxist aesthetics.
+aos:
+  - name: Aesthetics
+    items:
+      - Aesthetic Experience and Judgement
+      - Aesthetic Normativity and Value
+      - Philosophy of Creativity
+      - Philosophy of Film
+  - name: Metaphilosophy
+    items:
+      - Diversity and Inclusion
+      - Philosophical Methodology
+  - name: Social Epistemology
+    items:
+      - Disagreement
+      - Testimony
+  - name: Social & Political Philosophy
+    items:
+      - Culture and Ideology
+      - Oppression and Resistance
+aoc:
+  - Enlightenment Philosophy
+  - Environmental Philosophy
+  - Epistemology
+  - Metaethics
+  - Feminist Philosophy
+  - Philosophy of Mind
+articles:
+  - id: indexing-forthcoming
+    title: "Indexing Philosophy: Without Structural Injustice"
+    authors: Fokt, S., Pharr, Q. and Torregrossa, C.
+    forthcoming: true
+    year: ""
+    container: "In McKeown, M., Song, S., and Kostic, M. (eds.), *Structural Injustice in Philosophy*. Bloomsbury."
+    doi: ""
+    url: ""
+    pdf: ""
+    abstract: ""
+  - id: aesthetic-peerhood
+    title: Aesthetic Peerhood and the Significance of Aesthetic Peer Disagreement
+    authors: Pharr, Q. and Torregrossa, C.
+    forthcoming: false
+    year: 2024
+    journal: The Southern Journal of Philosophy
+    volume: "63"
+    issue: "3"
+    pages: 444–463
+    doi: 10.1111/sjp.12595
+    url: ""
+    pdf: /assets/files/aesthetic-peerhood-2024.pdf
+    abstract: |
+      Both aestheticians and social epistemologists are concerned with disagreement. However, in large part, their literature has yet to overlap substantially in terms of discussing whether there are viable conceptions of aesthetic peerhood and what the significance of aesthetic peer disagreement might be as a result. This article aims to address this gap. Taking cues from both the aesthetics and social epistemological literature, it develops several conceptions of aesthetic peerhood that are not only constituted by various forms of cognitive peerhood and affective peerhood, but which are also framed by a specific model of ordinary peer disagreement. For each of these conceptions, it suggests what the significance of ordinary aesthetic peer disagreement might be and how future discussions about it might proceed for both aestheticians and social epistemologists alike.
+  - id: indexing-philosophy
+    title: Indexing Philosophy in a Fair and Inclusive Key
+    authors: Fokt, S., Pharr, Q. and Torregrossa, C.
+    forthcoming: false
+    year: 2023
+    journal: Journal of the American Philosophical Association
+    volume: "10"
+    issue: "2"
+    pages: 387–408
+    doi: 10.1017/apa.2022.52
+    url: ""
+    pdf: /assets/files/indexing-philosophy-2023.pdf
+    abstract: |
+      Existing indexing systems used to arrange philosophical works have been shown to misrepresent the discipline in ways that reflect and perpetuate exclusionary attitudes within it. In recent years, there has been a great deal of effort to challenge those attitudes and to revise them. But as the discipline moves toward greater equality and inclusivity, the way it has indexed its work has unfortunately not. To course correct, we identify in this article some of the specific changes that are needed within current indexing systems and propose a new model that could embody them. We use the Diversity Reading List in Philosophy as a case study and PhilPapers as a basis for comparison. The model we propose not only represents the discipline in a more inclusive and fair way, but it is also efficient, easy to use or implement, and adaptable for a variety of contexts.
+  - id: experimental-aesthetics
+    title: Experimental Aesthetics and Conceptual Engineering
+    authors: Torregrossa, C.
+    forthcoming: false
+    year: 2022
+    journal: Erkenntnis
+    volume: "89"
+    issue: "3"
+    pages: 1027–1041
+    doi: 10.1007/s10670-022-00568-0
+    url: ""
+    pdf: /assets/files/experimental-aesthetics-conceptual-engineering-2022.pdf
+    abstract: |
+      Experimental Philosophy (X-Phi) is now a fully-fledged methodological project with applications in almost all areas of analytic philosophy, including, as of recently, aesthetics. Another methodological project which has been attracting attention in the last few years is conceptual engineering (CE). Its areas of implementation are now diverse, but as was the case initially with experimental philosophy, aesthetics has unfortunately been left out (or perhaps aestheticians have failed to pay attention to CE) until now. In this paper, I argue that if conceptual engineers are interested in expanding their project to the field of aesthetics, which would greatly benefit the field, then they should rely on the existing experimental work of aestheticians. Experimental philosophers have only recently started to join forces with conceptual engineers in various fields, as well as to explore the methodological implications of such an alliance. This paper goes a step further by not only arguing that CE has potential in aesthetics, but that the way to realize this potential is to piggyback, so to speak, on the work of experimental aestheticians. In other words, instead of building a CE project in aesthetics from the ground up, this paper describes the support that CE can and should derive from current experimental aesthetics, thereby making the former’s development more efficiently realizable. Furthermore, I argue that doing so would also be beneficial to experimental aesthetics. Currently, the integration of X-Phi to the wider field of aesthetics is losing ground because certain objections — notably, the objection that X-Phi cannot be of relevance to normative questions — have not been properly refuted. By pairing up with a normative programme like CE, though, experimental aestheticians should finally be able to put these objections to rest.
+  - id: defence-experimental-philosophy
+    title: A Defence of Experimental Philosophy in Aesthetics
+    authors: Torregrossa, C.
+    forthcoming: false
+    year: 2020
+    journal: Inquiry
+    volume: "63"
+    issue: "8"
+    pages: 885–907
+    doi: 10.1080/0020174X.2017.1385527
+    url: ""
+    pdf: /assets/files/defence-experimental-philosophy-aesthetics-2020.pdf
+    abstract: |
+      Although experimental philosophy is now over a decade old, it has only recently been introduced to the domain of philosophical aesthetics. So why is there already a need to defend it? Because, as I argue in this paper, we can anticipate the three main types of objection generally addressed to experimental philosophy and show that none of them concern experimental philosophers in aesthetics. I begin with some general considerations about experimental philosophy and its, sometimes conflicting, characteristics. This framework is designed to help me situate the experimental practice in aesthetics within the general movement. I then present the objections and respond to them in turn. Their failure should convince aestheticians to embrace the practice early on and opponents of experimental philosophy to revise their usual objections before addressing them to experimental philosophers in aesthetics.
+reviews:
+  - id: carroll-review
+    title: Philosophy and the Moving Image
+    reviewed_author: Noël Carroll
+    authors: Torregrossa, C.
+    year: 2022
+    journal: Philosophy in Review
+    volume: "42"
+    issue: "4"
+    month: November
+    url: https://journals.uvic.ca/index.php/pir/article/view/20983
+    pdf: ""
+works_intro: These are projects I am writing now. If you would like a draft, [get in touch](mailto:clotilde.torregrossa@filosofi.uu.se).
+works:
+  - id: what-is-creative-resistance
+    title: What is Creative Resistance?
+    kind: Paper
+    body: |
+      The concept of “creative resistance” is used widely across activist and scholarly contexts, but remains theoretically underdefined. This paper distinguishes between two dominant understandings: resistance that employs artistic practices, and resistance that is itself creative. While the existing philosophical literature has mostly focused on the former, it has almost entirely ignored the latter. I develop this missing philosophical treatment by drawing on theories of creativity. Using key features such as contextuality, novelty, surprise, agentiality, and value, I propose a new framework for analysing creative resistance as a mode of action rather than merely as aesthetic production. The paper also expands the concept to include less visible forms of opposition, drawing on theories of everyday and epistemic resistance. Finally, a case study illustrates how creative resistance operates on the ground. The paper concludes that understanding resistance as creative offers new insights into political agency and the relationship between aesthetics and politics.
+  - id: philosophy-of-creative-resistance
+    title: The Philosophy of Creative Resistance
+    kind: Book project
+    body: |
+      Born of activist movements and socio-cultural studies about activism, creative resistance is a timely topic in various disciplines. But it is scarcely discussed in philosophy, which can and should play a prominent role in ongoing debates among activists who utilize the concept to explain and justify their projects and researchers who seek to inform them. My research bridges debates in political philosophy on the nature, legitimacy, and value of resistance (which is interestingly less developed than neighbouring concepts such as revolution or protest, but is still gaining traction) and the rich field of philosophy of creativity. Among other themes, chapters discuss (1) the distinction between (a) “creating while resisting”, addressed by current aesthetics debates on politically engaged art, “artivism” and “craftivism”, and (b) “resisting creatively”, (2) the value of creative resistance, as informed by the value of resistance itself and the value of creativity, (3) the possibility of collective creative resistance, (4) the political legitimacy of creative resistance, and (5) the relationship between creative resistance and freedom.
+  - id: experiencing-sequential-art
+    title: Experiencing Sequential Art
+    kind: Paper
+    body: |
+      In this paper, I identify a category of artworks, namely art experienced over time, and discuss how existing theories of aesthetic experience are inadequate to understand the nature of our experience of these artworks.
+  - id: aesthetic-experience
+    title: "Aesthetic Experience: Going Beyond the Direct Encounter"
+    kind: Paper
+    body: |
+      In this paper, I investigate how the concept of aesthetic experience was constructed through time and what its main tenets are. I identify a core assumption: that aesthetic experience occurs only through direct encounter with an aesthetic object. I then argue against this assumption, drawing on the empirical literature on aesthetic experience.
+thesis:
+  id: thesis
+  title: "Remember the Medium! Film, Medium Specificity, and Response-Dependence"
+  degree: PhD in Philosophy, University of St Andrews, 2020
+  programme: St Andrews/Stirling Philosophy Graduate Programme
+  supervisors: Berys Gaut (primary) and Simon Prosser (secondary)
+  examiners: Gregory Currie (external) and Derek Ball (internal)
+  pdf: /assets/files/thesis-remember-the-medium.pdf
+  abstract: |
+    Medium specificity is a theory, or rather a cluster of arguments, in aesthetics that rests on the idea that media are the physical material that makes up artworks, and that this material contains specific and unique features capable of (1) differentiating media from one another, and (2) determining the aesthetic potential and goals of each medium. As such, medium specificity is essential for aestheticians interested in matters of aesthetic ontology and value. However, as Noël Carroll has vehemently and convincingly argued, the theory of medium specificity is inherently flawed and its many applications in art history ill-motivated. Famously, he concluded that we should “forget the medium” entirely.
+
+    In this thesis, I reject his conclusion and argue that reconstructing a theory of medium specificity, while taking Carroll’s objections into account, is possible. To do so, I offer a reconceptualization of the main theoretical components of medium specificity and ground this new theory in empirical research. I first redefine the medium not as the physical material that makes up artworks but as sets of practices — not the material itself but how one uses the material. I then show that what makes media specific and unique is not certain physical features, but the human responses, which can be empirically investigated, to the combination of practices that constitute media. This relation is one of response-dependence, albeit of a novel kind, which I develop by appealing to social metaphysics. The resulting theory is more complex but also much more flexible and fine-grained than the original and provides insight into a variety of current aesthetic theories.
+talks_note: Invited talks are marked. This is a selected list.
+talks:
+  - title: Aesthetic Experience and the Puzzle of Sequential Art
+    detail: Uppsala Aesthetics Higher Seminar, 22 October 2025
+    invited: false
+  - title: What is Creative Resistance?
+    detail: Aesthetics and Ethics Research Group Conference, Uppsala, 26–27 May 2025
+    invited: false
+  - title: The Puzzle of Sequential Art
+    detail: Workshop on Meta-aesthetics, Nottingham, June 2025
+    invited: true
+  - title: What is Creative Resistance?
+    detail: St Andrews PhilSoc, 23 September 2024
+    invited: true
+  - title: What is Creative Resistance?
+    detail: "St Andrews “Berys Day!”, 17 June 2024"
+    invited: false
+  - title: Anti-essentialism about Aesthetic Experience
+    detail: "Empirical Conceptual Engineering: Implementations, Challenges, and its Theoretical Basis, Zurich, 7–8 December 2023"
+    invited: true
+  - title: Experiencing Sequential Art
+    detail: St Andrews Reflectorium, 26 April 2023
+    invited: false
+  - title: Decolonising the Curriculum with the Diversity Reading List
+    detail: SOAS Lecture Series on Decolonising the Western Curriculum, online, 22 March 2023
+    invited: true
+  - title: Aesthetic Peerhood and Disagreement
+    detail: St Andrews Reflectorium, 11 January 2022
+    invited: false
+  - title: Aesthetic Peerhood and Disagreement
+    detail: St Andrews PhilSoc, 25 October 2021
+    invited: true
+  - title: Experimental Philosophy and Conceptual Engineering in Aesthetics
+    detail: The Future of Experimental Aesthetics Conference, Leeds, 25–26 April 2019
+    invited: true
+  - title: What Happens When You Are Not Looking
+    detail: European Society of Aesthetics Annual Conference, Maribor, 14–16 June 2018
+    invited: false
+  - title: Hume and the Psychology of Aesthetic Experience
+    detail: Nordic Society of Aesthetics Annual Conference, Bergen, 8–10 June 2017
+    invited: false
+  - title: A Defence of Experimental Philosophy in Aesthetics
+    detail: 3rd British Society of Aesthetics Postgraduate Conference, Kent, 27–28 January 2017
+    invited: false
+editor_notes:
+  - "What is Creative Resistance? is listed as work in progress, with no status line. Do not mark it “under review” unless that is true again. The downloadable CV still says under review. Update the Word file and replace the PDF if you want them to match."
+  - "Hume and the Psychology of Aesthetic Experience was on the old website as work in progress, and there is a 2017 talk of that title. It is not in the current CV’s work-in-progress list, so it is not listed as a project here. The talk stays in the talks list. Add the paper back under works if it is still in progress."
+  - "The Bloomsbury chapter is “forthcoming” only. An audit note said it was due January 2027. That date is not in the CV, so it is not on the site. Add it to the container line if you want it shown."
+  - "Indexing Philosophy is dated 2023 here, as on the CV, with the published pages 10(2): 387–408. The print issue is dated 2024. Aesthetic Peerhood is dated 2024, as you asked, with pages 63(3): 444–463. Crossref lists a print date of September 2025. Experimental Aesthetics is dated 2022, as on the CV, with pages 89(3): 1027–1041. The print issue is dated 2024. Say if you want any of these years changed."
+  - "The Inquiry PDF is the file from the old site. It is the October 2017 online version, and the download stamp on the first page includes an IP address. The citation and DOI point to the 2020 publication. Replace the PDF if you have the version of record."
+  - "The CV writes the Inquiry DOI as a St Andrews library proxy. The site uses the public DOI https://doi.org/10.1080/0020174X.2017.1385527."

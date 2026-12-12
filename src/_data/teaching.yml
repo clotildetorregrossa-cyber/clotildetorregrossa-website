@@ -1,0 +1,165 @@
+kicker: Uppsala and St Andrews
+description: Teaching, supervision, and tutoring roles of Clotilde Torregrossa at Uppsala University and the University of St Andrews.
+lede: |
+  I am Lecturer in Aesthetics at [Uppsala University](https://www.uu.se/institution/filosofiska). At the University of St Andrews I was Associate Lecturer in Philosophy from September 2021 to August 2025, and Teaching Fellow in spring 2020 and spring 2021.
+roles_note: |
+  During the Associate Lecturer post I was Director of Tutoring and a member of the Teaching, Learning, and Assessment Committee, and Sub-Honours Advisor. I was also the department’s EDI representative in 2021–2022; that role is listed under [Service](/service/).
+syllabi: |
+  I have developed syllabi for introductory and advanced aesthetics, introductory applied and normative ethics, and introductory political philosophy. [Get in touch](mailto:clotilde.torregrossa@filosofi.uu.se) if you would like any of them.
+uppsala:
+  institution: Uppsala University
+  terms:
+    - name: Spring 2026
+      courses:
+        - title: "Philosophical Aesthetics: Three Central Problems"
+          level: B Level
+        - title: Enlightenment Aesthetics
+          level: Masters
+    - name: Autumn 2025
+      courses:
+        - title: Film and Philosophy
+          level: A Level
+        - title: Art and Imagination
+          level: C/M Level
+        - title: Play, Games, and Aesthetics
+          level: Master
+        - title: Foundational Texts of Aesthetics
+          level: Master
+st_andrews_note: Terms from autumn 2021 were during the Associate Lecturer post. Spring 2021 and spring 2020 were during the Teaching Fellow posts.
+st_andrews:
+  - name: Spring 2025
+    courses:
+      - code: PY4325
+        title: Class, Status and Aesthetics
+        role: Convenor, lecturer, and seminar leader
+      - code: PY4650
+        title: Philosophy, Feminism and Gender
+        role: Co-lecturer and seminar leader
+      - code: PY1901
+        title: Morality and Human Nature (Evening Degree)
+        role: Convenor, co-lecturer, and seminar leader
+      - code: PY1013
+        title: The Enlightenment
+        role: Co-lecturer
+  - name: Autumn 2024
+    courses:
+      - code: PY3100
+        title: "Readings in Philosophy: Texts in Language, Logic, Epistemology, Metaphysics and Science"
+        role: Seminar leader
+      - code: PY1010
+        title: Mind and World
+        role: Convenor, co-lecturer, and seminar leader
+      - code: PY2013
+        title: Moral and Aesthetic Value
+        role: Co-lecturer and seminar leader
+  - name: Spring 2024
+    courses:
+      - code: PY1901
+        title: Morality and Human Nature (Evening Degree)
+        role: Convenor, co-lecturer, and seminar leader
+      - code: PY1013
+        title: The Enlightenment
+        role: Co-lecturer
+  - name: Autumn 2023
+    courses:
+      - code: PY3100
+        title: "Readings in Philosophy: Texts in Language, Logic, Epistemology, Metaphysics and Science"
+        role: Seminar leader
+      - code: PY1010
+        title: Mind and World
+        role: Convenor, co-lecturer, and seminar leader
+  - name: Spring 2023
+    courses:
+      - code: PY3200
+        title: "Readings in Philosophy: Ethics, Metaethics, Aesthetics, Religion and Political Philosophy"
+        role: Convenor and seminar leader
+      - code: PY2013
+        title: Moral and Aesthetic Value
+        role: Co-lecturer and seminar leader
+      - code: PY1013
+        title: The Enlightenment
+        role: Co-lecturer and seminar leader
+      - code: PY1901
+        title: Morality and Human Nature (Evening Degree)
+        role: Co-lecturer and seminar leader
+  - name: Autumn 2022
+    courses:
+      - code: PY1011
+        title: Moral and Political Controversies
+        role: Co-lecturer and seminar leader
+      - code: PY4650
+        title: Philosophy, Feminism and Gender
+        role: Co-lecturer and seminar leader
+      - code: PY4661
+        title: The Philosophy of the Climate Crisis
+        role: Co-lecturer and seminar leader
+  - name: Spring 2022
+    courses:
+      - code: PY3200
+        title: "Readings in Philosophy: Ethics, Metaethics, Aesthetics, Religion and Political Philosophy"
+        role: Seminar leader
+      - code: PY2013
+        title: Moral and Aesthetic Value
+        role: Co-lecturer and seminar leader
+  - name: Autumn 2021
+    courses:
+      - code: PY1011
+        title: Moral and Political Controversies
+        role: Co-lecturer and seminar leader
+  - name: Spring 2021
+    courses:
+      - code: PY3200
+        title: "Readings in Philosophy: Ethics, Metaethics, Aesthetics, Religion and Political Philosophy"
+        role: Seminar leader
+      - code: PY2013
+        title: Moral and Aesthetic Value
+        role: Co-lecturer and seminar leader
+  - name: Spring 2020
+    courses:
+      - code: PY1901
+        title: Morality and Human Nature (Evening Degree)
+        role: Convenor, co-lecturer, and seminar leader
+      - code: PY3200
+        title: "Readings in Philosophy: Ethics, Metaethics, Aesthetics, Religion and Political Philosophy"
+        role: Seminar leader
+gta_note: Graduate teaching at St Andrews, before the Teaching Fellow posts.
+gta:
+  - when: Autumn 2018
+    title: PY2011 Foundations of Western Philosophy
+  - when: Spring 2018
+    title: Introduction to Experimental Philosophy (Honours Prize Seminar)
+    role: Convenor, lecturer, and seminar leader
+  - when: Spring 2018
+    title: PY1013 The Enlightenment
+  - when: Spring 2017
+    title: PY2013 Moral and Aesthetic Value
+  - when: Autumn 2016
+    title: PY1010 Mind and World
+  - when: Spring 2016
+    title: PY1013 The Enlightenment
+supervision:
+  - level: Undergraduate
+    people:
+      - when: Autumn 2023
+        text: "Finn Wheatley, St Andrews Honours dissertation, “Examining Speech-Acts in AI-generated Art”."
+      - when: Autumn 2023
+        text: "Milun Haggipavlou, St Andrews joint Honours dissertation with Art History, “Is Knowledge Acquisition Justifiable Through Fine Art?”"
+      - when: Spring 2023
+        text: "Samuel Sandor, St Andrews Honours dissertation, “The Limits of Film: Foucault’s ‘limit-experiences’ and cinema”."
+  - level: Master’s
+    people:
+      - when: Spring 2026
+        text: "Sigrid Lindholm, Uppsala University, Master’s Programme in Aesthetics, “The ‘Problem of Creation’ and a Structural Worry for Non-causal Creationism”."
+      - when: Summer 2024
+        text: "Frankie Hollins, St Andrews MLitt dissertation, “Can our Engagement with Film Offer a New Kind of Moral Understanding?”"
+      - when: Summer 2022
+        text: "Viola Ragonese, St Andrews MLitt dissertation, “Remapping the Rough Hero: A Critical Overview”."
+  - level: PhD
+    people:
+      - when: Spring 2023
+        text: "Sam Heffron, St Andrews PhD thesis, “The Structure of Pictorial Realism in Film”. Cover for the primary supervisor."
+editor_notes:
+  - "Spring 2027 courses are not listed. Planning notes mentioned Philosophical Aesthetics: Three Central Problems from 18 January 2027, and Marxist Aesthetics from 19 January 2027. Those names are not in the CV. Add a term here only if the titles and dates are settled."
+  - "Director of Tutoring and Sub-Honours Advisor are dated with the Associate Lecturer post, September 2021 – August 2025. The CV does not give them separate dates. Correct the roles note if the dates were shorter."
+  - "Uppsala level labels are copied from the CV, which uses both “Master” and “Masters”. Say if you want them worded one way."
+  - "Sigrid Lindholm is described as Uppsala University because the audit of the old site says so, and the degree name is the Uppsala Master’s Programme in Aesthetics. The CV line itself does not repeat the word Uppsala. The CV is also missing the closing quote on her title."

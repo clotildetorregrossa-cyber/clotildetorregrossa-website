@@ -1,0 +1,193 @@
+import fs from "fs";
+import path from "path";
+
+const root = path.resolve("_site");
+const errors = [];
+const fail = (message) => errors.push(message);
+
+const required = [
+  "index.html",
+  "research/index.html",
+  "teaching/index.html",
+  "service/index.html",
+  "cv/index.html",
+  "404.html",
+  "sitemap.xml",
+  "robots.txt",
+  "assets/css/style.css",
+  "assets/images/portrait.jpg",
+  "assets/favicon.svg",
+  "assets/fonts/inter-latin-400-normal.woff2",
+  "assets/fonts/inter-latin-500-normal.woff2",
+  "assets/fonts/inter-latin-600-normal.woff2",
+  "assets/files/cv.pdf",
+  "assets/files/aesthetic-peerhood-2024.pdf",
+  "assets/files/indexing-philosophy-2023.pdf",
+  "assets/files/experimental-aesthetics-conceptual-engineering-2022.pdf",
+  "assets/files/defence-experimental-philosophy-aesthetics-2020.pdf",
+  "assets/files/thesis-remember-the-medium.pdf",
+];
+
+for (const rel of required) {
+  const file = path.join(root, rel);
+  if (!fs.existsSync(file)) {
+    fail(`missing ${rel}`);
+    continue;
+  }
+  if (rel.endsWith(".pdf")) {
+    const header = fs.readFileSync(file).subarray(0, 5).toString();
+    if (header !== "%PDF-") fail(`${rel} is not a PDF`);
+  }
+}
+
+const htmlFiles = [];
+function walk(dir) {
+  for (const name of fs.readdirSync(dir)) {
+    const file = path.join(dir, name);
+    if (fs.statSync(file).isDirectory()) walk(file);
+    else if (name.endsWith(".html")) htmlFiles.push(file);
+  }
+}
+walk(root);
+
+const banned = [
+  /under review/i,
+  /tendstends/i,
+  /July 2026/,
+  /ezproxy/i,
+  /my-first-blog/i,
+  /should love blogging/i,
+  /cookie/i,
+  /Spring 2027/,
+  /18 January 2027/,
+  /19 January 2027/,
+  /Marxist Aesthetics/,
+  /fonts\.googleapis/i,
+  /googletagmanager/i,
+  /google-analytics/i,
+  /<script/i,
+];
+
+const snippets = {
+  "index.html": [
+    "0000-0001-6125-4432",
+    "PhilPeople",
+    "July 2027",
+    "Berys Gaut",
+    "portrait.jpg",
+    "clotilde.torregrossa@filosofi.uu.se",
+    "clotilde.torregrossa@gmail.com",
+  ],
+  "research/index.html": [
+    "Bloomsbury",
+    "Southern Journal of Philosophy",
+    "Inquiry",
+    "Philosophy and the Moving Image",
+    "What is Creative Resistance?",
+    "The Philosophy of Creative Resistance",
+    "444–463",
+    "387–408",
+    "885–907",
+    "1027–1041",
+    "Remember the Medium",
+    "Hume and the Psychology of Aesthetic Experience",
+    "Areas of specialisation",
+  ],
+  "teaching/index.html": [
+    "Director of Tutoring",
+    "Sub-Honours Advisor",
+    "Sigrid Lindholm",
+    "PY4325",
+    "Film and Philosophy",
+    "Sam Heffron",
+  ],
+  "service/index.html": [
+    "Diversity Reading List",
+    "I was an organiser",
+    "2017–2025",
+    "£12,583",
+    "Athena Swan",
+    "Society for Applied Philosophy",
+    "Miguel Egler",
+  ],
+  "cv/index.html": ["cv.pdf", "July 2027", "Gregory Currie", "Download CV"],
+  "404.html": ["Page not found"],
+};
+
+function targetFor(pathname) {
+  const local = pathname.replace(/^\//, "");
+  if (pathname.endsWith("/")) return path.join(root, local, "index.html");
+  return path.join(root, local);
+}
+
+for (const file of htmlFiles) {
+  const html = fs.readFileSync(file, "utf8");
+  const rel = path.relative(root, file);
+  for (const pattern of banned) {
+    if (pattern.test(html)) fail(`${rel} contains ${pattern}`);
+  }
+  const links = html.matchAll(/(?:href|src)="([^"]+)"/g);
+  for (const match of links) {
+    const url = match[1];
+    if (
+      url.startsWith("mailto:") ||
+      url.startsWith("http://") ||
+      url.startsWith("https://") ||
+      url.startsWith("#") ||
+      url.startsWith("data:")
+    ) {
+      continue;
+    }
+    const [pathname, hash] = url.split("#");
+    if (!pathname) continue;
+    const target = targetFor(pathname);
+    if (!fs.existsSync(target)) {
+      fail(`${rel} links to missing ${url}`);
+      continue;
+    }
+    if (hash && target.endsWith(".html")) {
+      const targetHtml = fs.readFileSync(target, "utf8");
+      if (!targetHtml.includes(`id="${hash}"`)) fail(`${rel} links to missing #${hash} in ${url}`);
+    }
+  }
+}
+
+const css = fs.readFileSync(path.join(root, "assets/css/style.css"), "utf8");
+for (const match of css.matchAll(/url\("([^"]+)"\)/g)) {
+  const local = match[1].replace(/^\//, "");
+  if (!fs.existsSync(path.join(root, local))) fail(`stylesheet missing ${match[1]}`);
+}
+if (/fonts\.googleapis|cdn\.jsdelivr|use\.typekit/.test(css)) fail("stylesheet loads a third-party font");
+
+for (const [rel, parts] of Object.entries(snippets)) {
+  const html = fs.readFileSync(path.join(root, rel), "utf8");
+  for (const part of parts) {
+    if (!html.includes(part)) fail(`${rel} is missing “${part}”`);
+  }
+}
+
+const toml = fs.readFileSync("netlify.toml", "utf8");
+const redirects = [
+  ["/page-1", "/research/"],
+  ["/page-2", "/research/"],
+  ["/page-3", "/teaching/"],
+  ["/page-4", "/cv/"],
+  ["/page-5", "/service/"],
+  ["/my-first-blog-postac72763e", "/"],
+  ["/10-reasons-you-should-love-blogging61d91bfd", "/"],
+];
+for (const [from, to] of redirects) {
+  const pattern = new RegExp(`from = "${from}"[\\s\\S]*?to = "${to}"[\\s\\S]*?status = 301`);
+  if (!pattern.test(toml)) fail(`missing 301 ${from} → ${to}`);
+}
+
+if (!fs.readFileSync(path.join(root, "sitemap.xml"), "utf8").includes("https://www.clotildetorregrossa.com/research/")) {
+  fail("sitemap is missing the research URL");
+}
+
+if (errors.length) {
+  console.error(errors.map((error) => `- ${error}`).join("\n"));
+  process.exit(1);
+}
+
+console.log(`Site check passed (${htmlFiles.length} HTML pages).`);

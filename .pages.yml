@@ -1,0 +1,570 @@
+# Pages CMS. Sign in at https://pagescms.org with GitHub, then open this repository.
+# Saving a form commits the file. Netlify rebuilds the site from that commit.
+# Notes fields are reminders. They are not shown on the website.
+
+media:
+  - name: images
+    label: Images
+    input: src/assets/images
+    output: /assets/images
+    categories: [image]
+    rename: safe
+    maxsize: 8MB
+  - name: documents
+    label: Documents
+    input: src/assets/files
+    output: /assets/files
+    categories: [document]
+    rename: safe
+    maxsize: 20MB
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: site
+    label: About
+    type: file
+    path: src/_data/site.yml
+    operations:
+      create: false
+      delete: false
+    fields:
+      - name: editor_notes
+        label: Notes (not published)
+        type: text
+        list: true
+        description: Reminders for you. Nothing in this list appears on the website.
+      - name: given_name
+        label: First name
+        type: string
+        required: true
+      - name: family_name
+        label: Last name
+        type: string
+        required: true
+      - name: name
+        label: Full name
+        type: string
+        required: true
+        description: Used in the header, the footer, and the browser title.
+      - name: role
+        label: Line above the name
+        type: string
+        required: true
+      - name: job_title
+        label: Job title
+        type: string
+      - name: institution
+        label: Institution
+        type: string
+      - name: institution_url
+        label: Institution link
+        type: string
+      - name: appointment
+        label: Appointment dates
+        type: string
+      - name: about
+        label: About paragraphs
+        type: rich-text
+        list: true
+        description: Each item is one paragraph. Links use Markdown, for example [research](/research/).
+      - name: email_button
+        label: Email button label
+        type: string
+      - name: email_uppsala
+        label: Uppsala email
+        type: string
+        description: The Email me button uses this address.
+      - name: email_gmail
+        label: Gmail
+        type: string
+      - name: philpeople_url
+        label: PhilPeople link
+        type: string
+      - name: philpeople_label
+        label: PhilPeople button label
+        type: string
+      - name: orcid
+        label: ORCID number
+        type: string
+      - name: orcid_url
+        label: ORCID link
+        type: string
+      - name: portrait
+        label: Portrait
+        type: image
+        options:
+          media: images
+        description: The photo on the About page. Replacing this file is enough. Keep a clear, front-facing crop if you can.
+      - name: portrait_alt
+        label: Portrait description
+        type: string
+        description: A short description of the photo, for people who cannot see it.
+      - name: portrait_grayscale
+        label: Slightly desaturate the portrait
+        type: boolean
+        description: On matches the chosen design. Turn off for full colour.
+      - name: portrait_caption
+        label: Line under the portrait
+        type: string
+        description: Leave empty for no line. The old caption “Aesthetics · Metaphilosophy” was left off on purpose.
+      - name: updated
+        label: Updated line in the footer
+        type: string
+        description: For example, December 2026.
+      - name: description
+        label: Short description for search engines
+        type: text
+      - name: nav
+        label: Menu
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: Label
+            type: string
+          - name: url
+            label: Address
+            type: string
+            description: Keep these as /, /research/, /teaching/, /service/, and /cv/ unless the page files change too.
+
+  - name: research
+    label: Research
+    type: file
+    path: src/_data/research.yml
+    operations:
+      create: false
+      delete: false
+    fields:
+      - name: editor_notes
+        label: Notes (not published)
+        type: text
+        list: true
+      - name: kicker
+        label: Small line above the title
+        type: string
+      - name: description
+        label: Short description for search engines
+        type: text
+      - name: summary
+        label: Opening
+        type: rich-text
+      - name: areas
+        label: Research areas
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - name: title
+            type: string
+            required: true
+          - name: body
+            label: Text
+            type: rich-text
+      - name: aos
+        label: Areas of specialisation
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{name}"
+        fields:
+          - name: name
+            label: Area
+            type: string
+          - name: items
+            label: Within that area
+            type: string
+            list: true
+      - name: aoc
+        label: Areas of competence
+        type: string
+        list: true
+      - name: articles
+        label: Research articles
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - name: id
+            label: Anchor
+            type: string
+            required: true
+            description: Lower case, hyphens, no spaces. Used for links to this item.
+            pattern: "^[a-z0-9-]+$"
+          - name: title
+            type: string
+            required: true
+          - name: authors
+            type: string
+          - name: forthcoming
+            label: Forthcoming
+            type: boolean
+          - name: year
+            type: string
+          - name: journal
+            type: string
+          - name: volume
+            type: string
+          - name: issue
+            type: string
+          - name: pages
+            type: string
+          - name: container
+            label: Book or collection
+            type: rich-text
+            description: For a chapter. Example, the Bloomsbury volume. Leave empty for a journal article.
+          - name: doi
+            label: DOI
+            type: string
+            description: Only the part after doi.org/, such as 10.1111/sjp.12595. Do not paste a library proxy link.
+          - name: url
+            label: Other link
+            type: string
+          - name: pdf
+            label: PDF
+            type: file
+            options:
+              media: documents
+          - name: abstract
+            type: rich-text
+      - name: reviews
+        label: Book reviews
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - name: id
+            type: string
+            pattern: "^[a-z0-9-]+$"
+          - name: title
+            label: Book title
+            type: string
+          - name: reviewed_author
+            label: Book author
+            type: string
+          - name: authors
+            label: Reviewer
+            type: string
+          - name: year
+            type: string
+          - name: journal
+            type: string
+          - name: volume
+            type: string
+          - name: issue
+            type: string
+          - name: month
+            type: string
+          - name: url
+            type: string
+          - name: pdf
+            type: file
+            options:
+              media: documents
+      - name: works_intro
+        label: Work in progress, introduction
+        type: rich-text
+      - name: works
+        label: Work in progress
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - name: id
+            type: string
+            pattern: "^[a-z0-9-]+$"
+          - name: title
+            type: string
+            required: true
+          - name: kind
+            label: Kind
+            type: string
+            description: Paper, or Book project.
+          - name: body
+            label: Text
+            type: rich-text
+      - name: thesis
+        label: PhD thesis
+        type: object
+        fields:
+          - name: id
+            type: string
+          - name: title
+            type: string
+          - name: degree
+            type: string
+          - name: programme
+            type: string
+          - name: supervisors
+            type: string
+          - name: examiners
+            type: string
+          - name: pdf
+            label: Thesis PDF
+            type: file
+            options:
+              media: documents
+          - name: abstract
+            type: rich-text
+      - name: talks_note
+        label: Talks, note
+        type: string
+      - name: talks
+        label: Selected talks
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - name: title
+            type: string
+            required: true
+          - name: detail
+            label: Where and when
+            type: string
+          - name: invited
+            label: Invited
+            type: boolean
+
+  - name: teaching
+    label: Teaching
+    type: file
+    path: src/_data/teaching.yml
+    operations:
+      create: false
+      delete: false
+    fields:
+      - name: editor_notes
+        label: Notes (not published)
+        type: text
+        list: true
+      - name: kicker
+        type: string
+        label: Small line above the title
+      - name: description
+        label: Short description for search engines
+        type: text
+      - name: lede
+        label: Opening
+        type: rich-text
+      - name: roles_note
+        label: Director of Tutoring note
+        type: rich-text
+      - name: uppsala
+        label: Uppsala
+        type: object
+        fields:
+          - name: institution
+            type: string
+          - name: terms
+            label: Terms
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{name}"
+            fields:
+              - name: name
+                label: Term
+                type: string
+              - name: courses
+                type: object
+                list: true
+                fields:
+                  - name: title
+                    type: string
+                  - name: level
+                    type: string
+      - name: st_andrews_note
+        label: St Andrews note
+        type: text
+      - name: st_andrews
+        label: St Andrews terms
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{name}"
+        fields:
+          - name: name
+            label: Term
+            type: string
+          - name: courses
+            type: object
+            list: true
+            fields:
+              - name: code
+                label: Code
+                type: string
+              - name: title
+                type: string
+              - name: role
+                type: string
+      - name: gta_note
+        label: Graduate teaching note
+        type: text
+      - name: gta
+        label: Graduate teaching
+        type: object
+        list: true
+        fields:
+          - name: when
+            type: string
+          - name: title
+            type: string
+          - name: role
+            type: string
+      - name: supervision
+        label: Supervision
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{level}"
+        fields:
+          - name: level
+            type: string
+          - name: people
+            type: object
+            list: true
+            fields:
+              - name: when
+                type: string
+              - name: text
+                label: Who and what
+                type: text
+      - name: syllabi
+        label: Syllabi note
+        type: rich-text
+
+  - name: service
+    label: Service
+    type: file
+    path: src/_data/service.yml
+    operations:
+      create: false
+      delete: false
+    fields:
+      - name: editor_notes
+        label: Notes (not published)
+        type: text
+        list: true
+      - name: kicker
+        type: string
+        label: Small line above the title
+      - name: description
+        label: Short description for search engines
+        type: text
+      - name: drl
+        label: Diversity Reading List
+        type: rich-text
+      - name: saf
+        label: Scottish Aesthetics Forum
+        type: rich-text
+      - name: roles
+        label: Committees and roles
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - name: title
+            type: string
+          - name: when
+            type: string
+      - name: memberships
+        label: Memberships
+        type: object
+        list: true
+        fields:
+          - name: name
+            type: string
+          - name: url
+            label: Link
+            type: string
+      - name: grants
+        label: Grants and prizes
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{year}"
+        fields:
+          - name: year
+            type: string
+          - name: items
+            label: Awards
+            type: text
+            list: true
+
+  - name: cv
+    label: CV page
+    type: file
+    path: src/_data/cv.yml
+    operations:
+      create: false
+      delete: false
+    fields:
+      - name: editor_notes
+        label: Notes (not published)
+        type: text
+        list: true
+      - name: kicker
+        type: string
+        label: Small line above the title
+      - name: description
+        label: Short description for search engines
+        type: text
+      - name: pdf
+        label: CV file
+        type: file
+        options:
+          media: documents
+        description: Replace this when the CV changes. PDF works best.
+      - name: lede
+        label: Opening
+        type: rich-text
+      - name: positions
+        label: Employment
+        type: object
+        list: true
+        fields:
+          - name: when
+            type: string
+          - name: text
+            type: text
+      - name: education
+        label: Education
+        type: object
+        list: true
+        fields:
+          - name: when
+            type: string
+          - name: text
+            type: text
+      - name: selected
+        label: Selected publications
+        type: object
+        list: true
+        fields:
+          - name: label
+            type: string
+          - name: url
+            label: Link
+            type: string
+      - name: references
+        label: References line
+        type: string
