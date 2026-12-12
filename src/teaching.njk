@@ -40,8 +40,8 @@ description: Teaching in aesthetics, art and politics, experimental philosophy, 
     {% for course in area.courses %}
     <article class="t-card">
       <h3>{{ course.title }}</h3>
-      <p class="meta">{{ course.institution }} · {{ course.level }}</p>
-      <p>{{ course.line }}</p>
+      <p class="meta">{{ course.institution }}{% if course.level %} · {{ course.level }}{% endif %}</p>
+      {% if course.line %}<p>{{ course.line }}</p>{% endif %}
       {% set items = course.materials %}
       {% include "materials.njk" %}
     </article>

@@ -118,12 +118,12 @@ drl_teaser:
 nav:
   - label: About
     url: /
-  - label: DRL
-    url: /drl/
   - label: Research
     url: /research/
   - label: Teaching
     url: /teaching/
+  - label: The Diversity Reading List
+    url: /drl/
   - label: CV
     url: /cv/
 editor_notes:

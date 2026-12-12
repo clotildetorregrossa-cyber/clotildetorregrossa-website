@@ -590,6 +590,19 @@ a:hover {
   .hero > .links { order: 5; }
   .hero > .contact-line { order: 6; }
 
+  .site-header {
+    align-items: flex-start;
+  }
+
+  .nav {
+    flex: 1 1 100%;
+    gap: 6px 16px;
+  }
+
+  .nav a {
+    white-space: normal;
+  }
+
   .page-head {
     margin-top: 48px;
   }
