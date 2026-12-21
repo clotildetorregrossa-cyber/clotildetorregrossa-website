@@ -87,7 +87,7 @@ content:
         type: rich-text
         description: The main text on the About page. First person.
       - name: personal
-        label: Beyond philosophy
+        label: A bit more...
         type: object
         fields:
           - name: kicker
