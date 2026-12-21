@@ -196,7 +196,9 @@ a:hover {
 
 .hero-photo {
   grid-column: 2;
-  grid-row: 1 / span 5;
+  grid-row: 1 / span 2;
+  align-self: stretch;
+  min-height: 0;
 }
 
 .hero > h1,
@@ -217,6 +219,10 @@ a:hover {
 
 .hero-copy p {
   max-width: 35rem;
+}
+
+.hero-copy p:last-child {
+  margin-bottom: 0;
 }
 
 .links {
@@ -269,9 +275,9 @@ a:hover {
 .photo {
   width: 400px;
   max-width: 100%;
-  aspect-ratio: 4 / 5;
+  height: 100%;
   object-fit: cover;
-  object-position: 50% 28%;
+  object-position: center 22%;
   border-radius: 4px;
   background: #f3f3f4;
 }
@@ -582,8 +588,8 @@ a:hover {
   }
 
   .hero > h1 { order: 2; }
-  .hero-photo { order: 3; margin: 0.25rem 0 1.5rem; }
-  .photo { width: 100%; }
+  .hero-photo { order: 3; margin: 0.25rem 0 1.5rem; height: auto; }
+  .photo { width: 100%; height: auto; aspect-ratio: 4 / 5; }
   .hero-copy { order: 4; }
   .hero > .links { order: 5; }
   .hero > .contact-line { order: 6; }
