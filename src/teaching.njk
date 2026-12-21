@@ -35,7 +35,7 @@ description: Teaching in aesthetics, art and politics, experimental philosophy, 
   </article>
   {% endif %}
   {% if area.courses %}
-  <div class="card-grid">
+  <div class="card-grid{% if area.courses.length == 6 %} cols-3{% elif area.courses.length == 8 %} cols-4{% endif %}">
     {% for course in area.courses %}
     <article class="t-card">
       <h3>{{ course.title }}</h3>
@@ -53,7 +53,7 @@ description: Teaching in aesthetics, art and politics, experimental philosophy, 
 {% endfor %}
 
 <section class="section" aria-labelledby="students-heading">
-  <h2 id="students-heading">Students, tutoring, and advising</h2>
+  <h2 id="students-heading">Students, Tutoring, and Advising</h2>
   <div class="prose">{{ teaching.closing | md | safe }}</div>
 </section>
 </div>

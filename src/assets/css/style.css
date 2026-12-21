@@ -800,6 +800,14 @@ a:hover {
   margin-top: 1.35rem;
 }
 
+.teaching-page .card-grid.cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.teaching-page .card-grid.cols-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
 .t-card,
 .drl-card,
 .featured {
@@ -931,6 +939,8 @@ a:hover {
 
 @media (max-width: 800px) {
   .card-grid,
+  .teaching-page .card-grid.cols-3,
+  .teaching-page .card-grid.cols-4,
   .drl-cards,
   .photo-grid,
   .personal-lead,

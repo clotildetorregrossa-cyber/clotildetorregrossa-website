@@ -144,6 +144,11 @@ const snippets = {
     "Aesthetics and the Climate Crisis",
     "The Politics of Aesthetics",
     "The Philosophy of the Climate Crisis",
+    "Aesthetics and Philosophy of Art",
+    "Art, Society, and Politics",
+    "Introductory and Core Philosophy",
+    "Students, Tutoring, and Advising",
+    "Miguel Egler",
     "Dalwhinnie distillery, Scotland",
     "Also spring 2027",
     ">DRL</a>",
@@ -213,6 +218,9 @@ for (const rel of ["research/index.html", "teaching/index.html", "drl/index.html
 if (about.includes('class="kind">Since 2017')) fail("index.html still shows Since 2017 above the DRL heading");
 const teachingHtml = fs.readFileSync(path.join(root, "teaching/index.html"), "utf8");
 if (teachingHtml.includes("Featured course")) fail("teaching/index.html still shows the Featured course eyebrow");
+if (teachingHtml.includes("Aesthetics and the environment")) fail("teaching/index.html still shows the environment section");
+if (teachingHtml.includes("Metaphilosophy and experimental philosophy")) fail("teaching/index.html still shows the metaphilosophy section");
+if (teachingHtml.includes("games and play")) fail("teaching/index.html still mentions games and play in the philosophy of art introduction");
 if (teachingHtml.includes("· Masters") || teachingHtml.includes("· Master<")) fail("teaching/index.html still uses Master or Masters instead of Master's");
 if (about.includes("scotland-coast")) fail("index.html still shows the Scotland coast photo");
 if (/<figcaption>\s*Sisu\s*<\/figcaption>/.test(about)) fail("index.html still captions Sisu’s photos");
