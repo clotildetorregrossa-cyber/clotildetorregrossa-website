@@ -9,7 +9,7 @@ areas:
       - title: "Philosophical Aesthetics: Three Central Problems"
         institution: Uppsala University
         level: B Level
-        line: Spring 2026, Spring 2027.
+        line: Spring 2026, 2027.
         hoverTopics: "Topics and authors included: aesthetic cognitivism, aesthetic autonomy, and artistic speech; readings from Schellekens, Nguyen, and Dixon."
         materials: []
       - title: Enlightenment Aesthetics
@@ -20,7 +20,7 @@ areas:
       - title: Film and Philosophy
         institution: Uppsala University
         level: A Level
-        line: Autumn 2025, Autumn 2026.
+        line: Autumn 2025, 2026.
         hoverTopics: "Topics and authors included: scepticism and reality, time travel, ethics of imagination, bad art, and the male gaze; readings from Plato, Descartes, Chalmers, Wartenberg, Saito, and Zheng & Stear."
       - title: Art and Imagination
         institution: Uppsala University
@@ -30,7 +30,7 @@ areas:
       - title: Foundational Texts of Aesthetics
         institution: Uppsala University
         level: Master's
-        line: Autumn 2025, Autumn 2026.
+        line: Autumn 2025, 2026.
         hoverTopics: "Topics and authors included: taste, aesthetic judgement, institutional theory, aesthetic concepts, categories of art, and feminist aesthetics; readings from Hume, Kant, Du Bois, Sibley, Walton, and Nochlin."
       - title: Moral and Aesthetic Value
         institution: University of St Andrews
@@ -90,32 +90,32 @@ areas:
       - title: Mind and World
         institution: University of St Andrews
         level: Sub-honours, PY1010
-        line: Autumn 2016, Autumn 2023, Autumn 2024.
+        line: Autumn 2016, 2023, 2024.
         hoverTopics: "Topics and authors included: the mind-body problem, perception, metaphysics of gender and race, personal identity, free will, and causation; readings from Descartes, Elisabeth of Bohemia, Nagel, Mikkola, Mills, Locke, and Hume."
       - title: The Enlightenment
         institution: University of St Andrews
         level: Sub-honours, PY1013
-        line: Spring 2016, Spring 2018, Spring 2023, Spring 2024, Spring 2025.
+        line: Spring 2016, 2018, 2023, 2024, 2025.
         hoverTopics: "Topics and authors included: Enlightenment modernity, gender and rights, science, race and colonialism, and aesthetics; readings from Kant, Hume, Rousseau, Wollstonecraft, Smith, Batteux, Hutcheson, and Burke."
       - title: Morality and Human Nature
         institution: University of St Andrews
         level: Evening degree, PY1901
-        line: Spring 2020, Spring 2023, Spring 2024, Spring 2025.
+        line: Spring 2020, 2023, 2024, 2025.
         hoverTopics: "Topics and authors included: virtue ethics, utilitarianism, Kantian ethics, animal ethics, well-being, global poverty, bioethics, and moral luck; readings from Plato, Aristotle, Kant, Driver, Singer, and Tiberius."
       - title: Moral and Political Controversies
         institution: University of St Andrews
         level: Sub-honours, PY1011
-        line: Autumn 2021, Autumn 2022.
+        line: Autumn 2021, 2022.
         hoverTopics: "Topics and authors included: normative ethics, well-being, justice and oppression, liberty, distributive justice, and democracy; readings from Kant, Mill, Berlin, Nozick, Cohen, Young, Anderson, and Nussbaum."
       - title: "Readings in Philosophy: Ethics, Metaethics, Aesthetics, Religion and Political Philosophy"
         institution: University of St Andrews
         level: Honours, PY3200
-        line: Spring 2020, Spring 2021, Spring 2022, Spring 2023.
+        line: Spring 2020, 2021, 2022, 2023.
         hoverTopics: "Topics and authors included: normative ethics, moral testimony, constructivism, problem of evil, aesthetic communication, and liberty; readings from Thomson, Williams, Hills, Sibley, Walton, Dixon, Berlin, and Ypi."
       - title: "Readings in Philosophy: Texts in Language, Logic, Epistemology, Metaphysics and Science"
         institution: University of St Andrews
         level: Honours, PY3100
-        line: Autumn 2023, Autumn 2024.
+        line: Autumn 2023, 2024.
         hoverTopics: "Topics and authors included: vagueness, biological essentialism, social kinds, disability, trust, delusion, qualia, and extended mind; readings from Sainsbury, Mason, Barnes, Hawley, Flores, Chalmers, and Drayson."
       - title: Foundations of Western Philosophy
         institution: University of St Andrews

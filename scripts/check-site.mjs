@@ -157,7 +157,7 @@ const snippets = {
     "Spotlight course",
     "Topics and authors included: aesthetic cognitivism, aesthetic autonomy, and artistic speech; readings from Schellekens, Nguyen, and Dixon.",
     "Dalwhinnie distillery, Scotland",
-    "Spring 2026, Spring 2027.",
+    "Spring 2026, 2027.",
     ">DRL</a>",
   ],
   "cv/index.html": ["cv.pdf", "isle-of-skye.jpg", "Isle of Skye, Scotland", "Download CV (PDF)", ">DRL</a>"],
