@@ -19,6 +19,7 @@ description: Teaching in aesthetics, art and politics, experimental philosophy, 
   <h2 id="area-{{ loop.index }}">{{ area.title }}</h2>
   {% if area.featured %}
   <article class="featured">
+    <p class="spotlight">Spotlight course</p>
     <h3>{{ area.featured.title }}</h3>
     <p class="meta">{{ area.featured.institution }} · {{ area.featured.level }}</p>
     <div class="prose">{{ area.featured.body | md | safe }}</div>

@@ -821,6 +821,20 @@ a:hover {
   margin-bottom: 0.35rem;
 }
 
+.spotlight {
+  display: inline-block;
+  margin: 0 0 0.7rem;
+  padding: 0.16rem 0.58rem;
+  border: 1px solid #c5d4e4;
+  border-radius: 999px;
+  background: #f4f7fb;
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.45;
+}
+
 .featured {
   border-color: var(--accent);
   margin-top: 1.25rem;

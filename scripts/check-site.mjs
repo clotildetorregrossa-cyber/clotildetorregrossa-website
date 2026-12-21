@@ -147,6 +147,7 @@ const snippets = {
     "I supervise undergraduate dissertations (Honours at the University of St Andrews, and B- and C-level at Uppsala University)",
     "I have also served as substitute primary supervisor for a PhD thesis at St Andrews.",
     "While most of my teaching is in aesthetics",
+    "Spotlight course",
     "Miguel Egler",
     "Dalwhinnie distillery, Scotland",
     "Also spring 2027",
