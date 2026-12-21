@@ -99,7 +99,10 @@ const snippets = {
   "drl/index.html": [
     "Involved since 2017",
     "Jimena Clavel Vázquez",
-    "March 2023",
+    "2021–present",
+    "Supported By",
+    "Events and Community",
+    "Research on the Discipline",
     "Marc Sanders Foundation",
     "Support the DRL",
     "Class, Status, and Aesthetics",
@@ -217,6 +220,10 @@ for (const rel of ["research/index.html", "teaching/index.html", "drl/index.html
   if (html.includes('class="kicker"')) fail(`${rel} still shows an eyebrow line`);
 }
 if (about.includes('class="kind">Since 2017')) fail("index.html still shows Since 2017 above the DRL heading");
+const drlHtml = fs.readFileSync(path.join(root, "drl/index.html"), "utf8");
+if (drlHtml.includes('class="kind"')) fail("drl/index.html still shows an uppercase eyebrow");
+if (drlHtml.includes("which is the role and the date in my CV")) fail("drl/index.html still shows the draft timeline note");
+if (drlHtml.includes('class="drl-hero"')) fail("drl/index.html still shows the standalone conference photo");
 const teachingHtml = fs.readFileSync(path.join(root, "teaching/index.html"), "utf8");
 if (teachingHtml.includes("Featured course")) fail("teaching/index.html still shows the Featured course eyebrow");
 if (teachingHtml.includes("Aesthetics and the environment")) fail("teaching/index.html still shows the environment section");

@@ -4,6 +4,7 @@ permalink: /drl/
 title: Diversity Reading List
 description: Clotilde Torregrossa has been part of the Diversity Reading List since 2017, and now directs it with Jimena Clavel Vázquez.
 ---
+<div class="drl-page">
 <header class="page-head">
   <h1>{{ drl.title }}</h1>
 </header>
@@ -38,18 +39,8 @@ description: Clotilde Torregrossa has been part of the Diversity Reading List si
     {% endfor %}
   </ol>
 
-  <figure class="drl-hero">
-    {% set src = drl.hero %}
-    {% set alt = drl.hero_alt %}
-    {% set loading = "lazy" %}
-    {% set class = "hero-shot" %}
-    {% set width = drl.hero_width %}
-    {% set height = drl.hero_height %}
-    {% include "picture.njk" %}
-  </figure>
-
   <div class="support">
-    <p class="kind">Supported by</p>
+    <h2>Supported By</h2>
     <div class="prose">{{ drl.support_text | md | safe }}</div>
     <div class="prose">{{ drl.bsa_text | md | safe }}</div>
     {% if drl.sponsors %}
@@ -64,7 +55,7 @@ description: Clotilde Torregrossa has been part of the Diversity Reading List si
   <div class="drl-cards">
     {% for card in drl.cards %}
     <article class="drl-card">
-      <div class="drl-card-media{% if card.image_fit == 'mark' %} is-mark{% endif %}">
+      <div class="drl-card-media{% if card.image_fit == 'mark' %} is-mark{% endif %}{% if card.image_fit == 'group' %} is-group{% endif %}">
         {% set src = card.image %}
         {% set alt = card.image_alt %}
         {% set loading = "lazy" %}
@@ -86,3 +77,4 @@ description: Clotilde Torregrossa has been part of the Diversity Reading List si
     {% endfor %}
   </div>
 </section>
+</div>

@@ -10,15 +10,11 @@ intro: |
   Involved since 2017, now Director with [Jimena Clavel Vázquez](https://www.tilburguniversity.edu/staff/m-j-clavelvazquez). The Diversity Reading List is a volunteer-run project to widen who and what gets read in philosophy, for teachers building a syllabus and for students reading past it.
 timeline:
   - when: "2017–2021"
-    text: Collaborator. This is where my part in the List begins.
-  - when: "2021"
-    text: Project Manager, which is the role and the date in my CV.
-  - when: "March 2023"
-    text: The List’s news page called me DRL Manager, for a lecture at SOAS on 23 March 2023.
+    text: Collaborator.
+  - when: "2021–present"
+    text: Director (formerly Manager), co-directing with Jimena Clavel Vázquez.
   - when: "July 2025"
-    text: Organised the 10th anniversary conference at the University of Manchester, 2–4 July.
-  - when: Now
-    text: Director, with Jimena Clavel Vázquez.
+    text: Co-organised the 10th anniversary conference at the University of Manchester, 2–4 July.
 visit_label: Visit the DRL
 visit_url: https://diversityreadinglist.org/
 support_label: Support the DRL
@@ -94,7 +90,7 @@ cards:
         url: https://diversityreadinglist.org/blueprint/class-status-and-aesthetics-2/
       - label: All blueprints
         url: https://diversityreadinglist.org/blueprints/
-  - title: Research on the discipline
+  - title: Research on the Discipline
     image: /assets/images/drl/logo-mark.jpg
     image_alt: Diversity Reading List logo
     image_fit: mark
@@ -111,12 +107,12 @@ cards:
         url: /research/#indexing-philosophy
       - label: Forthcoming chapter
         url: /research/#indexing-forthcoming
-  - title: Events and community
-    image: /assets/images/drl/events-poster.jpg
-    image_alt: Title lettering from the Diversity Reading List Anniversary Conference poster, July 2025.
-    image_fit: cover
-    image_width: 1400
-    image_height: 594
+  - title: Events and Community
+    image: /assets/images/drl/hero-conference.jpg
+    image_alt: Participants of the Diversity Reading List 10th Anniversary Conference, Manchester, July 2025.
+    image_fit: group
+    image_width: 1600
+    image_height: 870
     body: |
       The List is run by volunteers. We put on talks and workshops, including the 10th anniversary conference at the University of Manchester, 2–4 July 2025. Recordings are on our YouTube channel.
     links:
@@ -128,8 +124,6 @@ cards:
         url: https://diversityreadinglist.org/events/
 
 editor_notes:
-  - "TODO: the timeline uses Collaborator 2017–2021 and Project Manager from 2021, both from the CV. The March 2023 line is from the DRL news page, which called you DRL Manager for a SOAS lecture on 23 March 2023. It does not say the Manager title began in 2023."
-  - "TODO: current title. You asked for Director. Your APA Blog biography of 16 September 2026 says co-director. The Marc Sanders page lists you under Directors, with the role line Manager. Confirm the wording, and the date Director should start."
-  - "TODO: the conference line says organised, from the CV (“for organising”). Say if you would rather co-organiser."
+  - "The timeline now reads Collaborator for 2017–2021, Director (formerly Manager) from 2021, and co-organised for the July 2025 conference."
   - "Jimena joined Clo and Simon on the management team in a DRL news post that does not give a year. That date is not on the timeline."
   - "Stipends for managers and editors is taken from a DRL news post. The public support page talks about editor stipends."

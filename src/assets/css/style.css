@@ -634,13 +634,15 @@ a:hover {
 }
 
 .research-page .page-head h1,
-.teaching-page .page-head h1 {
+.teaching-page .page-head h1,
+.drl-page .page-head h1 {
   margin-bottom: 1.85rem;
 }
 
 .research-page .prose,
 .research-page .abstract,
-.teaching-page .prose {
+.teaching-page .prose,
+.drl-page .prose {
   max-width: none;
 }
 
@@ -970,6 +972,12 @@ a:hover {
   height: 96px;
   border-radius: 8px;
   object-fit: cover;
+}
+
+.drl-card-media.is-group img {
+  height: 220px;
+  object-fit: cover;
+  object-position: center 42%;
 }
 
 .support {
