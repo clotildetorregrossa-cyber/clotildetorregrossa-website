@@ -1,40 +1,9 @@
-kicker: Curriculum vitae
 description: CV of Clotilde Torregrossa, Lecturer in Aesthetics at Uppsala University, with a PDF download.
 pdf: /assets/files/cv.pdf
-lede: |
-  Lecturer in Aesthetics at Uppsala University, August 2025 – July 2027. Previously Associate Lecturer in Philosophy at the University of St Andrews. The PDF is the current CV, including grants and service.
-positions:
-  - when: August 2025 – July 2027
-    text: Lecturer in Aesthetics, Uppsala University, Sweden.
-  - when: September 2021 – August 2025
-    text: Associate Lecturer in Philosophy, University of St Andrews. Director of Tutoring and member of the Teaching, Learning, and Assessment Committee; Sub-Honours Advisor; EDI representative.
-  - when: January 2021 – June 2021
-    text: Teaching Fellow in Philosophy, University of St Andrews.
-  - when: January 2020 – June 2020
-    text: Teaching Fellow in Philosophy, University of St Andrews.
-  - when: September 2016 – June 2019
-    text: Graduate Teaching Assistant in Philosophy, University of St Andrews.
-education:
-  - when: 2015–2020
-    text: "PhD in Philosophy, St Andrews/Stirling Philosophy Graduate Programme, University of St Andrews. Thesis: “Remember the Medium! Film, Medium Specificity, and Response-Dependence”. Supervisors: Berys Gaut (primary) and Simon Prosser (secondary). Examiners: Gregory Currie (external) and Derek Ball (internal)."
-  - when: 2014–2015
-    text: "MLitt in Epistemology, Mind and Language, with distinction in the dissertation, University of St Andrews. Dissertation: “Conceptual to Experimental: Methods for Aesthetics”."
-  - when: 2011–2014
-    text: Classes Préparatoires Littéraires, Sainte-Marie de Neuilly, France.
-selected:
-  - label: "Indexing Philosophy: Without Structural Injustice, with Simon Fokt and Quentin Pharr, forthcoming, Bloomsbury."
-    url: /research/#indexing-forthcoming
-  - label: Aesthetic Peerhood and the Significance of Aesthetic Peer Disagreement, with Quentin Pharr, The Southern Journal of Philosophy, 2024.
-    url: /research/#aesthetic-peerhood
-  - label: Indexing Philosophy in a Fair and Inclusive Key, with Simon Fokt and Quentin Pharr, Journal of the American Philosophical Association, 2023.
-    url: /research/#indexing-philosophy
-  - label: Experimental Aesthetics and Conceptual Engineering, Erkenntnis, 2022.
-    url: /research/#experimental-aesthetics
-  - label: A Defence of Experimental Philosophy in Aesthetics, Inquiry, 2020.
-    url: /research/#defence-experimental-philosophy
-  - label: "Review of Noël Carroll, Philosophy and the Moving Image, Philosophy in Review, 2022."
-    url: /research/#carroll-review
-references: Available on request.
+photo: /assets/images/isle-of-skye.jpg
+photo_alt: A sheep on a green hillside under a cloudy sky on the Isle of Skye.
+photo_width: 3648
+photo_height: 2048
+caption: Isle of Skye, Scotland
 editor_notes:
-  - "The PDF is a direct conversion of the current Word CV. It still says that What is Creative Resistance? is under review, and the Inquiry link is a St Andrews library proxy (doi-org.ezproxy.st-andrews.ac.uk). The rest of the website does not say under review, and it uses the public DOI. Replace src/assets/files/cv.pdf after you update the Word file if you want the download to match."
-  - "The Word CV is missing a closing quotation mark on the Aesthetic Peerhood title, before the journal name. The website citation is punctuated. The PDF is unchanged."
+  - "The download is the 7-page 2026/27 CV PDF. Replace src/assets/files/cv.pdf when the CV changes."

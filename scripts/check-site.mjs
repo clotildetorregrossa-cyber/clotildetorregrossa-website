@@ -161,7 +161,7 @@ const snippets = {
     "Spring 2026, Spring 2027.",
     ">DRL</a>",
   ],
-  "cv/index.html": ["cv.pdf", "July 2027", "Gregory Currie", "Download CV", ">DRL</a>"],
+  "cv/index.html": ["cv.pdf", "isle-of-skye.jpg", "Isle of Skye, Scotland", "Download CV (PDF)", ">DRL</a>"],
   "404.html": ["Page not found", ">DRL</a>"],
 };
 

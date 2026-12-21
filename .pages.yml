@@ -632,9 +632,6 @@ content:
         label: Notes (not published)
         type: text
         list: true
-      - name: kicker
-        type: string
-        label: Small line above the title
       - name: description
         label: Short description for search engines
         type: text
@@ -644,37 +641,14 @@ content:
         options:
           media: documents
         description: Replace this when the CV changes. PDF works best.
-      - name: lede
-        label: Opening
-        type: rich-text
-      - name: positions
-        label: Employment
-        type: object
-        list: true
-        fields:
-          - name: when
-            type: string
-          - name: text
-            type: text
-      - name: education
-        label: Education
-        type: object
-        list: true
-        fields:
-          - name: when
-            type: string
-          - name: text
-            type: text
-      - name: selected
-        label: Selected publications
-        type: object
-        list: true
-        fields:
-          - name: label
-            type: string
-          - name: url
-            label: Link
-            type: string
-      - name: references
-        label: References line
+      - name: photo
+        label: Photo
+        type: image
+        options:
+          media: images
+      - name: photo_alt
+        label: Photo description
+        type: string
+      - name: caption
+        label: Photo caption
         type: string

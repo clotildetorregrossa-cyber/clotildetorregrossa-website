@@ -607,7 +607,8 @@ a:hover {
     white-space: normal;
   }
 
-  .page-head {
+  .page-head,
+  .cv-page {
     margin-top: 48px;
   }
 
@@ -683,12 +684,32 @@ a:hover {
 
 .place-band figcaption,
 .thesis-still figcaption,
-.photo-grid figcaption {
+.photo-grid figcaption,
+.cv-photo figcaption {
   margin: 0.55rem 0 0;
   color: var(--muted);
   font-size: 0.8125rem;
   font-weight: 600;
   letter-spacing: 0.01em;
+}
+
+.cv-page {
+  margin-top: 72px;
+}
+
+.cv-photo {
+  margin: 0;
+}
+
+.cv-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.cv-download {
+  margin: 1.25rem 0 0;
 }
 
 .teaser {

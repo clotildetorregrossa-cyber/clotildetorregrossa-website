@@ -4,51 +4,12 @@ permalink: /cv/
 title: CV
 description: CV of Clotilde Torregrossa, Lecturer in Aesthetics at Uppsala University, with a PDF download.
 ---
-<header class="page-head">
-  <h1>CV</h1>
-  <div class="prose">{{ cv.lede | md | safe }}</div>
-  <div class="links">
-    <a class="btn" href="{{ cv.pdf }}">Download CV (PDF)</a>
-  </div>
-</header>
-
-<section class="section" aria-labelledby="positions-heading">
-  <h2 id="positions-heading">Employment</h2>
-  <ul class="stack">
-    {% for post in cv.positions %}
-    <li class="course">
-      <p>{{ post.text }}</p>
-      <p class="meta">{{ post.when }}</p>
-    </li>
-    {% endfor %}
-  </ul>
-</section>
-
-<section class="section" aria-labelledby="education-heading">
-  <h2 id="education-heading">Education</h2>
-  <ul class="stack">
-    {% for item in cv.education %}
-    <li class="course">
-      <p>{{ item.text }}</p>
-      <p class="meta">{{ item.when }}</p>
-    </li>
-    {% endfor %}
-  </ul>
-</section>
-
-<section class="section" aria-labelledby="selected-heading">
-  <h2 id="selected-heading">Selected publications</h2>
-  <ul class="stack">
-    {% for item in cv.selected %}
-    <li class="course">
-      <p><a href="{{ item.url }}">{{ item.label }}</a></p>
-    </li>
-    {% endfor %}
-  </ul>
-  <p class="prose spaced"><a href="/research/">Full research list</a></p>
-</section>
-
-<section class="section" aria-labelledby="references-heading">
-  <h2 id="references-heading">References</h2>
-  <p>{{ cv.references }}</p>
-</section>
+<div class="cv-page">
+  <figure class="cv-photo">
+    <img src="{{ cv.photo }}" alt="{{ cv.photo_alt }}" width="{{ cv.photo_width }}" height="{{ cv.photo_height }}" loading="eager" decoding="async">
+    <figcaption>{{ cv.caption }}</figcaption>
+  </figure>
+  <p class="cv-download">
+    <a class="btn" href="{{ cv.pdf }}" download="Clotilde_Torregrossa_CV.pdf">Download CV (PDF)</a>
+  </p>
+</div>
