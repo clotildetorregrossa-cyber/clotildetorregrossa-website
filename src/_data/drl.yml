@@ -107,12 +107,12 @@ cards:
     body: |
       The DRL is run by volunteers who organise to maintain the list, add content, put on talks and workshops, including our 10th anniversary conference in 2025.
     links:
-      - label: Anniversary conference
-        url: https://philevents.org/event/show/131218
-      - label: YouTube
-        url: https://www.youtube.com/channel/UCxBzUE_fYSKLiQnEBusAMEw
       - label: Events
         url: https://diversityreadinglist.org/events/
+      - label: Newsletter
+        url: https://diversityreadinglist.org/newsletter/
+      - label: YouTube
+        url: https://www.youtube.com/channel/UCxBzUE_fYSKLiQnEBusAMEw
 
 editor_notes:
   - "The timeline now reads Collaborator for 2017–2021, Director (formerly Manager) from 2021, and co-organised for the July 2025 conference."
