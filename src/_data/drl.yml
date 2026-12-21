@@ -20,10 +20,8 @@ visit_url: https://diversityreadinglist.org/
 support_label: Support the DRL
 support_url: https://marcsandersfoundation.org/diversity-reading-list/
 support_text: |
-  Supported by the [Marc Sanders Foundation](https://marcsandersfoundation.org/diversity-reading-list/) since 2023. The Foundation funds stipends for managers and editors, and takes donations on the List’s behalf.
-bsa_text: |
-  The [British Society of Aesthetics](https://british-aesthetics.org/) funded the [Class, Status, and Aesthetics](https://diversityreadinglist.org/blueprint/class-status-and-aesthetics-2/) blueprint.
-sponsors_label: Also named as sponsors on the DRL site
+  Supported by the [Marc Sanders Foundation](https://marcsandersfoundation.org/diversity-reading-list/) since 2023. The Foundation funds stipends for the DRL team, content creation, and website maintenance. It also takes donations on the DRL’s behalf.
+sponsors_label: Other DRL Sponsors
 sponsors:
   - name: Arts and Humanities Research Council
     url: https://www.ukri.org/councils/ahrc/
@@ -66,7 +64,7 @@ sponsors:
   - name: Manchester Metropolitan University
     url: ""
 cards:
-  - title: The List
+  - title: The DRL
     image: /assets/images/drl/list-charts.jpg
     image_alt: Charts from a Diversity Reading List poster on who and what is part of the discipline.
     image_fit: cover
@@ -75,7 +73,7 @@ cards:
     body: |
       An indexed database of texts by authors who are under-represented in philosophy. Each entry has teaching comments and a difficulty rating, so it can go on a syllabus or into a reading group.
     links:
-      - label: Open the List
+      - label: Open the DRL
         url: https://diversityreadinglist.org/
   - title: Reading Group Blueprints
     image: /assets/images/drl/blueprints.jpg
@@ -114,7 +112,7 @@ cards:
     image_width: 1600
     image_height: 870
     body: |
-      The List is run by volunteers. We put on talks and workshops, including the 10th anniversary conference at the University of Manchester, 2–4 July 2025. Recordings are on our YouTube channel.
+      The DRL is run by volunteers. We put on talks and workshops, including the 10th anniversary conference at the University of Manchester, 2–4 July 2025. Recordings are on our YouTube channel.
     links:
       - label: Anniversary conference
         url: https://philevents.org/event/show/131218

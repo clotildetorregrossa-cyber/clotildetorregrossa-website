@@ -42,7 +42,6 @@ description: Clotilde Torregrossa has been part of the Diversity Reading List si
   <div class="support">
     <h2>Supported By</h2>
     <div class="prose">{{ drl.support_text | md | safe }}</div>
-    <div class="prose">{{ drl.bsa_text | md | safe }}</div>
     {% if drl.sponsors %}
     <p class="sponsor-line"><span>{{ drl.sponsors_label }}:</span>
       {% for sponsor in drl.sponsors %}
