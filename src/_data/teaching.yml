@@ -44,7 +44,7 @@ areas:
       institution: University of St Andrews
       level: Honours, PY4325, 2024–25
       body: |
-        A Diversity Reading List blueprint I developed with [Quentin Pharr](https://philpeople.org/profiles/quentin-pharr), funded by a British Society of Aesthetics small grant, became the St Andrews Honours module PY4325 in 2024–25. Readings come from philosophy, sociology, critical theory, cultural studies, and art history: Bourdieu, Veblen, bell hooks, A. W. Eaton, and Herbert Read. Topics run from art and craft and high and low art, through class, status, and cultural capital, to curating, working-class culture, appropriation, revolutionary art, and creative resistance, with a personal critical reflection alongside the final essay.
+        This course is based on a Diversity Reading List blueprint, developed with [Quentin Pharr](https://philpeople.org/profiles/quentin-pharr) and funded by a British Society of Aesthetics small grant. The course drew on readings from philosophy, sociology, critical theory, cultural studies, and art history, with authors such as Thorstein Veblen, Ellen Gates Starr, Herbert Read, Pierre Bourdieu, bell hooks, A. W. Eaton, and more. Topics covered included distinctions between art and craft, and high and low art, concepts such as class, status, and cultural capital, the ethics of curating, working-class culture and cultural appropriation, revolutionary art, and creative resistance.
       links:
         - label: Read my APA Blog post
           url: https://blog.apaonline.org/2026/09/16/class-status-and-aesthetics-clotilde-torregrossa/
@@ -136,5 +136,5 @@ editor_notes:
   - "Philosophical Aesthetics: Three Central Problems keeps the spring 2026 B Level line from the CV, and now also says spring 2027, as you asked. No level is given for the 2027 running, because the CV does not state one. The January 2027 start dates from earlier planning notes are not on the site."
   - "Uppsala Master's level labels are written as Master's. The CV uses both Master and Masters."
   - "Sample materials lists are empty on purpose. Add a title, a type (syllabus, handout, slides, lecture recording, or assignment), and a file or a link. Nothing is shown until a list has items."
-  - "The Class, Status, and Aesthetics paragraph is drawn from your APA Blog Syllabus Showcase post of 16 September 2026. It is a paraphrase, not a quotation."
+  - "The Class, Status, and Aesthetics paragraph uses the wording requested for the spotlight card. Quentin Pharr stays linked to his PhilPeople profile."
   - "Hover blurbs live in each course’s hoverTopics field. Leave that field empty to keep a card without an overlay."
