@@ -232,6 +232,12 @@ a:hover {
   margin-top: 2.5rem;
 }
 
+.hero-link-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -726,7 +732,7 @@ a:hover {
 }
 
 .teaser > div {
-  max-width: 40rem;
+  max-width: none;
 }
 
 .teaser h2 {

@@ -22,11 +22,15 @@ description: Clotilde Torregrossa is Lecturer in Aesthetics at Uppsala Universit
   <div class="hero-copy">
     {{ site.outlook | md | safe }}
   </div>
-  <div class="links">
-    <a class="btn" href="mailto:{{ site.email_uppsala }}">{{ site.email_button }}</a>
-    <a class="btn btn-alt" href="mailto:{{ site.email_drl }}">{{ site.email_drl_button }}</a>
-    <a class="btn btn-alt" rel="me" href="{{ site.philpeople_url }}">{{ site.philpeople_label }}</a>
-    <a class="btn btn-alt" rel="me" href="{{ site.orcid_url }}">ORCID</a>
+  <div class="links hero-links">
+    <div class="hero-link-group">
+      <a class="btn" href="mailto:{{ site.email_uppsala }}">{{ site.email_button }}</a>
+      <a class="btn btn-alt" href="mailto:{{ site.email_drl }}">{{ site.email_drl_button }}</a>
+    </div>
+    <div class="hero-link-group">
+      <a class="btn btn-alt" rel="me" href="{{ site.philpeople_url }}">{{ site.philpeople_label }}</a>
+      <a class="btn btn-alt" rel="me" href="{{ site.orcid_url }}">ORCID</a>
+    </div>
   </div>
   <p class="contact-line">
     <a href="mailto:{{ site.email_uppsala }}">{{ site.email_uppsala }}</a>
