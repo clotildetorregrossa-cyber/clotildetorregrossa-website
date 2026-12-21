@@ -150,7 +150,7 @@ const snippets = {
     "Spotlight course",
     "Miguel Egler",
     "Dalwhinnie distillery, Scotland",
-    "Also spring 2027",
+    "Spring 2026, Spring 2027.",
     ">DRL</a>",
   ],
   "cv/index.html": ["cv.pdf", "July 2027", "Gregory Currie", "Download CV", ">DRL</a>"],
