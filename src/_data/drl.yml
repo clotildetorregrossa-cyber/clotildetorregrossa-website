@@ -66,7 +66,7 @@ cards:
     image_width: 1400
     image_height: 505
     body: |
-      An indexed database of texts by authors who are under-represented in philosophy. Each entry has teaching comments and a difficulty rating, so it can go on a syllabus or into a reading group.
+      An indexed database of texts by authors who are under-represented in philosophy. Each entry is accompanied by a teaching comment, a difficulty rating, and suggested use to make it easier to directly incorporate into a syllabus.
     links:
       - label: Open the DRL
         url: https://diversityreadinglist.org/
@@ -77,10 +77,8 @@ cards:
     image_width: 1400
     image_height: 752
     body: |
-      Free, ready-made reading groups on topics that are rarely taught. One of them is Class, Status, and Aesthetics, which I wrote with Quentin Pharr.
+      Free, ready-made reading groups on topics that are rarely taught as standalone courses. Examples include *Chinese Philosophy of Mind*, *Feminist Logic*, *Non-Western Ecologies*, and *Female Philosophers in African Philosophy*.
     links:
-      - label: Class, Status, and Aesthetics
-        url: https://diversityreadinglist.org/blueprint/class-status-and-aesthetics-2/
       - label: All blueprints
         url: https://diversityreadinglist.org/blueprints/
   - title: Research on the Discipline

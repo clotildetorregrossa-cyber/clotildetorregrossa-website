@@ -106,7 +106,7 @@ const snippets = {
     "Research on the Discipline",
     "Marc Sanders Foundation",
     "Support the DRL",
-    "Class, Status, and Aesthetics",
+    "Female Philosophers in African Philosophy",
     ">DRL</a>",
   ],
   "research/index.html": [
