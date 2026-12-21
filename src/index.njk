@@ -61,10 +61,11 @@ description: Clotilde Torregrossa is Lecturer in Aesthetics at Uppsala Universit
 </aside>
 
 <section class="section personal" aria-labelledby="personal-heading">
-  <p class="kicker">{{ site.personal.kicker }}</p>
-  <h2 id="personal-heading">Beyond philosophy</h2>
   <div class="personal-lead">
-    <div class="prose">{{ site.personal.body | md | safe }}</div>
+    <div>
+      <h2 id="personal-heading">Beyond philosophy</h2>
+      <div class="prose">{{ site.personal.body | md | safe }}</div>
+    </div>
     {% if site.personal.photo and site.personal.photo.image %}
     <figure class="personal-portrait">
       {% set src = site.personal.photo.image %}
@@ -85,6 +86,7 @@ description: Clotilde Torregrossa is Lecturer in Aesthetics at Uppsala Universit
         {% set alt = photo.alt %}
         {% set loading = "lazy" %}
         {% set class = "life-shot" %}
+        {% if photo.focus %}{% set class = "life-shot focus-" + photo.focus %}{% endif %}
         {% set width = photo.width %}
         {% set height = photo.height %}
         {% include "picture.njk" %}

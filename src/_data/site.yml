@@ -42,7 +42,7 @@ personal:
     We're also raising our Whippet [Sisu](https://en.wikipedia.org/wiki/Sisu#As_a_proper_name) together and share a love of fine wines and whiskies. We remain to this day proud [Luvianistas](https://www.luvians.com/).
   photo:
     image: /assets/images/personal/quentin-drl.jpg
-    alt: Quentin Pharr standing in front of reddish rock, one hand resting on the stone.
+    alt: Quentin Pharr standing in front of reddish rock, pointing toward a human-shaped petroglyph on the left.
     width: 1400
     height: 1310
   photos:
@@ -52,10 +52,11 @@ personal:
       width: 1200
       height: 1261
     - caption: ""
-      image: /assets/images/personal/sisu-sofa.jpg
-      alt: Sisu lying on a sofa.
-      width: 1400
-      height: 1054
+      image: /assets/images/personal/sisu-second.jpg
+      alt: Sisu as a puppy, resting her head on a grey cushion.
+      width: 1200
+      height: 1600
+      focus: face
     - caption: Luvians
       image: ""
       alt: ""

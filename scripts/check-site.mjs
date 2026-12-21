@@ -90,6 +90,7 @@ const snippets = {
     "uppsala-cathedral.jpg",
     "hero-conference.jpg",
     "quentin-drl.jpg",
+    "sisu-second.jpg",
     "https://philpeople.org/profiles/quentin-pharr",
     ">DRL</a>",
   ],
@@ -191,7 +192,11 @@ for (const [rel, parts] of Object.entries(snippets)) {
 }
 
 const about = fs.readFileSync(path.join(root, "index.html"), "utf8");
-if (about.includes('class="kicker">Lecturer')) fail("index.html still shows the role line above the name");
+if (about.includes('class="kicker"')) fail("index.html still shows an eyebrow line");
+for (const rel of ["research/index.html", "teaching/index.html", "drl/index.html", "cv/index.html", "404.html"]) {
+  const html = fs.readFileSync(path.join(root, rel), "utf8");
+  if (html.includes('class="kicker"')) fail(`${rel} still shows an eyebrow line`);
+}
 if (about.includes('class="kind">Since 2017')) fail("index.html still shows Since 2017 above the DRL heading");
 if (about.includes("scotland-coast")) fail("index.html still shows the Scotland coast photo");
 if (/<figcaption>\s*Sisu\s*<\/figcaption>/.test(about)) fail("index.html still captions Sisu’s photos");
