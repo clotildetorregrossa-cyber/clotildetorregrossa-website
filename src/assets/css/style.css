@@ -795,6 +795,10 @@ a:hover {
   margin-bottom: 0;
 }
 
+.research-summary strong {
+  font-weight: 600;
+}
+
 .photo-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
