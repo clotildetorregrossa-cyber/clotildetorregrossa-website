@@ -49,15 +49,13 @@ sponsors:
   - name: White Rose College of the Arts and Humanities
     url: http://wrocah.ac.uk/
   - name: Analysis
-    url: ""
-  - name: Oxford Academic Publishing
-    url: ""
+    url: https://academic.oup.com/analysis
   - name: Aristotelian Society
-    url: ""
+    url: https://www.aristoteliansociety.org.uk/
   - name: Future of Work and Income Research Network
-    url: ""
+    url: https://gtr.ukri.org/projects?ref=AH%2FV008749%2F1
   - name: Manchester Metropolitan University
-    url: ""
+    url: https://www.mmu.ac.uk/
 cards:
   - title: The DRL
     image: /assets/images/drl/drl-poster.png
