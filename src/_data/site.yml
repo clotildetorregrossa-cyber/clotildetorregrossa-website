@@ -78,7 +78,7 @@ places:
     page: about
     slot: after-intro
     image: /assets/images/places/uppsala-cathedral.jpg
-    caption: Uppsala Cathedral
+    caption: Uppsala Cathedral, Sweden
     alt: Uppsala Cathedral's spires above the old town at dusk.
     width: 1400
     height: 1731
@@ -155,5 +155,5 @@ editor_notes:
   - "The line under the portrait is empty on purpose. The mock caption “Aesthetics · Metaphilosophy” was not used. Put text in portrait_caption only if you want a line there."
   - "The About opening is Clotilde’s own wording. “here” links to /research/. Uppsala University links to her staff page."
   - "The personal section is headed “A bit more...” and uses the wording she asked for. Quentin is linked to his PhilPeople profile. Sisu’s photos have no caption."
-  - "Place captions: Scotland on the snowy road on the Research page. The pagoda roof has no caption, because the place is not confirmed. The About page shows Uppsala Cathedral under the emails. Two more Sweden slots are empty and hidden until you add photos."
+  - "Place captions: Scotland on the snowy road on the Research page. The pagoda roof has no caption, because the place is not confirmed. The About page shows Uppsala Cathedral, Sweden under the emails. Two more Sweden slots are empty and hidden until you add photos."
   - "Luvians and whisky photo slots are empty and hidden. Add images in the personal photos list when you have them."
