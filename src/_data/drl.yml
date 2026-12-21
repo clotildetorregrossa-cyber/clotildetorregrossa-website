@@ -1,5 +1,5 @@
-logo: /assets/images/drl/logo-wide.png
-logo_alt: Diversity Reading List
+logo: /assets/images/drl/drl-stacked-logo-tagline-colour-transparent.svg
+logo_alt: Diversity Reading List in Philosophy. Expanding the who, the what, and the how of philosophy.
 hero: /assets/images/drl/hero-conference.jpg
 hero_alt: Participants of the Diversity Reading List 10th Anniversary Conference, Manchester, July 2025
 hero_width: 1600
@@ -7,14 +7,9 @@ hero_height: 870
 title: Diversity Reading List
 since: Involved since 2017, now Director with Jimena Clavel Vázquez.
 intro: |
-  Involved since 2017, now Director with [Jimena Clavel Vázquez](https://www.tilburguniversity.edu/staff/m-j-clavelvazquez). The Diversity Reading List is a volunteer-run project to widen who and what gets read in philosophy, for teachers building a syllabus and for students reading past it.
-timeline:
-  - when: "2017–2021"
-    text: Collaborator.
-  - when: "2021–present"
-    text: Director (formerly Manager), co-directing with Jimena Clavel Vázquez.
-  - when: "July 2025"
-    text: Co-organised the 10th anniversary conference at the University of Manchester, 2–4 July.
+  I am the co-director of the DRL with [Jimena Clavel Vázquez](https://www.tilburguniversity.edu/staff/m-j-clavelvazquez). The Diversity Reading List is a volunteer-run project to widen who and what gets read in philosophy, for teachers building a syllabus and for students reading past it.
+overview: |
+  Beyond maintaining a searchable, indexed database of philosophy texts by under-represented authors — each with teaching comments and difficulty ratings — the DRL creates ready-made Reading Group Blueprints, publishes research on philosophy curricula and indexing systems, and organises talks, workshops, and conferences, including the 10th anniversary conference at the University of Manchester in July 2025.
 visit_label: Visit the DRL
 visit_url: https://diversityreadinglist.org/
 support_label: Support the DRL

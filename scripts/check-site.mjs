@@ -97,9 +97,10 @@ const snippets = {
     ">DRL</a>",
   ],
   "drl/index.html": [
-    "Involved since 2017",
+    "I am the co-director of the DRL with",
     "Jimena Clavel Vázquez",
-    "2021–present",
+    "Reading Group Blueprints, publishes research",
+    "drl-stacked-logo-tagline-colour-transparent.svg",
     "Supported By",
     "Events and Community",
     "Research on the Discipline",
@@ -224,6 +225,8 @@ const drlHtml = fs.readFileSync(path.join(root, "drl/index.html"), "utf8");
 if (drlHtml.includes('class="kind"')) fail("drl/index.html still shows an uppercase eyebrow");
 if (drlHtml.includes("which is the role and the date in my CV")) fail("drl/index.html still shows the draft timeline note");
 if (drlHtml.includes('class="drl-hero"')) fail("drl/index.html still shows the standalone conference photo");
+if (drlHtml.includes('class="timeline"')) fail("drl/index.html still shows the timeline");
+if (drlHtml.includes("logo-wide.png")) fail("drl/index.html still shows the old horizontal logo");
 const teachingHtml = fs.readFileSync(path.join(root, "teaching/index.html"), "utf8");
 if (teachingHtml.includes("Featured course")) fail("teaching/index.html still shows the Featured course eyebrow");
 if (teachingHtml.includes("Aesthetics and the environment")) fail("teaching/index.html still shows the environment section");

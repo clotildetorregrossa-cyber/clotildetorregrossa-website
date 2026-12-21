@@ -12,13 +12,7 @@ description: Clotilde Torregrossa has been part of the Diversity Reading List si
 <section class="drl" aria-labelledby="drl-heading">
   <div class="drl-intro">
     <div class="drl-logo">
-      {% set src = drl.logo %}
-      {% set alt = drl.logo_alt %}
-      {% set loading = "eager" %}
-      {% set class = "logo-wide" %}
-      {% set width = 1100 %}
-      {% set height = 225 %}
-      {% include "picture.njk" %}
+      <img class="logo-stacked" src="{{ drl.logo }}" alt="{{ drl.logo_alt }}" width="461" height="385" loading="eager" decoding="async">
     </div>
     <div>
       <h2 id="drl-heading" class="visually-hidden">{{ drl.title }}</h2>
@@ -30,14 +24,7 @@ description: Clotilde Torregrossa has been part of the Diversity Reading List si
     </div>
   </div>
 
-  <ol class="timeline">
-    {% for step in drl.timeline %}
-    <li>
-      <p class="when">{{ step.when }}</p>
-      <p>{{ step.text }}</p>
-    </li>
-    {% endfor %}
-  </ol>
+  <div class="prose drl-overview">{{ drl.overview | md | safe }}</div>
 
   <div class="support">
     <h2>Supported By</h2>

@@ -923,16 +923,34 @@ a:hover {
   padding: 1.3rem 1.35rem 1.2rem;
 }
 
+.drl-page {
+  --accent: #C24C00;
+  --accent-dark: #A33F00;
+}
+
+.drl-page .btn-alt:hover {
+  background: #fbf6f2;
+}
+
 .drl-intro {
   display: grid;
-  grid-template-columns: minmax(180px, 280px) minmax(0, 1fr);
+  grid-template-columns: minmax(180px, 240px) minmax(0, 1fr);
   gap: 28px 40px;
   align-items: center;
 }
 
-.logo-wide {
+.logo-wide,
+.logo-stacked {
   width: 100%;
   height: auto;
+}
+
+.drl-logo {
+  max-width: 240px;
+}
+
+.drl-overview {
+  margin-top: 2.25rem;
 }
 
 .drl-hero {
@@ -1049,6 +1067,10 @@ a:hover {
   .drl-intro,
   .timeline li {
     grid-template-columns: 1fr;
+  }
+
+  .drl-logo {
+    max-width: 220px;
   }
 
   .personal-portrait {
