@@ -134,12 +134,8 @@ const snippets = {
     "Diversity Reading List in Philosophy",
   ],
   "teaching/index.html": [
-    "Director of Tutoring",
-    "Sub-Honours Advisor",
-    "Sigrid Lindholm",
     "PY4325",
     "Film and Philosophy",
-    "Sam Heffron",
     "Marxist Aesthetics",
     "Aesthetics and the Climate Crisis",
     "The Politics of Aesthetics",
@@ -147,7 +143,8 @@ const snippets = {
     "Aesthetics and Philosophy of Art",
     "Art, Society, and Politics",
     "Introductory and Core Philosophy",
-    "Students, Tutoring, and Advising",
+    "Supervision",
+    "substitute primary supervisor",
     "Miguel Egler",
     "Dalwhinnie distillery, Scotland",
     "Also spring 2027",
@@ -220,6 +217,8 @@ const teachingHtml = fs.readFileSync(path.join(root, "teaching/index.html"), "ut
 if (teachingHtml.includes("Featured course")) fail("teaching/index.html still shows the Featured course eyebrow");
 if (teachingHtml.includes("Aesthetics and the environment")) fail("teaching/index.html still shows the environment section");
 if (teachingHtml.includes("Metaphilosophy and experimental philosophy")) fail("teaching/index.html still shows the metaphilosophy section");
+if (teachingHtml.includes("Students, Tutoring, and Advising")) fail("teaching/index.html still shows the old supervision heading");
+if (teachingHtml.includes("Sigrid Lindholm") || teachingHtml.includes("Sam Heffron") || teachingHtml.includes("Director of Tutoring")) fail("teaching/index.html still shows the old supervision details");
 if (teachingHtml.includes("games and play")) fail("teaching/index.html still mentions games and play in the philosophy of art introduction");
 if (teachingHtml.includes("· Masters") || teachingHtml.includes("· Master<")) fail("teaching/index.html still uses Master or Masters instead of Master's");
 if (about.includes("scotland-coast")) fail("index.html still shows the Scotland coast photo");
