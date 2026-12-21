@@ -816,6 +816,86 @@ a:hover {
   padding: 1.05rem 1.15rem 1.1rem;
 }
 
+.t-card.has-topics {
+  position: relative;
+  cursor: pointer;
+  transition: border-color 0.18s ease;
+}
+
+.t-card.has-topics:hover,
+.t-card.has-topics:focus-within {
+  border-color: #b7c0cb;
+}
+
+.topic-toggle {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.topic-toggle:focus-visible {
+  outline: none;
+}
+
+.t-card.has-topics:focus-within {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.topic-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  padding: 0.8rem 0.85rem;
+  border-radius: 11px;
+  background: #3d434c;
+  color: #f6f7f8;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.18s ease, visibility 0.18s ease;
+}
+
+.topic-overlay p {
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.38;
+  letter-spacing: -0.01em;
+}
+
+.t-card.has-topics:focus-within .topic-overlay,
+.topic-toggle:checked ~ .topic-overlay {
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (hover: hover) {
+  .t-card.has-topics:hover .topic-overlay {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .topic-toggle {
+    pointer-events: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .t-card.has-topics,
+  .topic-overlay {
+    transition: none;
+  }
+}
+
 .t-card h3,
 .drl-card h3 {
   margin-bottom: 0.35rem;

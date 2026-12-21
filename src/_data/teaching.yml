@@ -10,27 +10,33 @@ areas:
         institution: Uppsala University
         level: B Level
         line: Spring 2026, Spring 2027.
+        hoverTopics: "Topics and authors included: aesthetic cognitivism, aesthetic autonomy, and artistic speech; readings from Schellekens, Nguyen, and Dixon."
         materials: []
       - title: Enlightenment Aesthetics
         institution: Uppsala University
         level: Master's
         line: Spring 2026.
+        hoverTopics: "Topics and authors included: the system of the arts, beauty, imagination, and the sublime; readings from Batteux, Lessing, Addison, Hutcheson, and Burke."
       - title: Film and Philosophy
         institution: Uppsala University
         level: A Level
         line: Autumn 2025, Autumn 2026.
+        hoverTopics: "Topics and authors included: scepticism and reality, time travel, ethics of imagination, bad art, and the male gaze; readings from Plato, Descartes, Chalmers, Wartenberg, Saito, and Zheng & Stear."
       - title: Art and Imagination
         institution: Uppsala University
         level: C/M Level
         line: Autumn 2025.
+        hoverTopics: "Topics and authors included: theories of imagination, artistic expression, mimesis as make-believe, emotion in fiction, and creativity; readings from Kind, Collingwood, Walton, Friend, and Stokes."
       - title: Foundational Texts of Aesthetics
         institution: Uppsala University
         level: Master's
         line: Autumn 2025, Autumn 2026.
+        hoverTopics: "Topics and authors included: taste, aesthetic judgment, institutional theory, aesthetic concepts, categories of art, and feminist aesthetics; readings from Hume, Kant, Du Bois, Sibley, Walton, and Nochlin."
       - title: Moral and Aesthetic Value
         institution: University of St Andrews
         level: Sub-honours, PY2013
         line: Co-lecturer and seminar leader in 2021, 2022, 2023, and 2024. I also tutored the course in spring 2017.
+        hoverTopics: "Topics and authors included: taste, aesthetic properties, forgeries, race and gender in aesthetics, moral objectivity, and evolutionary debunking; readings from Hume, Kant, Robinson, Devereaux, Mackie, and Vavova."
   - title: Art, Society, and Politics
     materials: []
     featured:
@@ -50,6 +56,7 @@ areas:
         institution: Uppsala University
         level: C/M Level
         line: Autumn 2026.
+        hoverTopics: "Topics and authors included: public art, propaganda, aesthetic injustice, and aesthetic disobedience; readings from Ypi, Willard, Stanley, Ross, Irvin, Fraser, Neufeld, and Lai."
         materials: []
       - title: Marxist Aesthetics
         institution: Uppsala University
@@ -65,14 +72,17 @@ areas:
         institution: University of St Andrews
         level: Honours, PY4661
         line: Co-lecturer and seminar leader, autumn 2022.
+        hoverTopics: "Topics and authors included: climate modelling, deference to experts, climate ethics, environmental justice, ecofeminism, and ethics of care; readings from Gardiner, Jamieson, McKinnon, Tuana, and Whyte & Cuomo."
       - title: Philosophy, Feminism and Gender
         institution: University of St Andrews
         level: Honours, PY4650
         line: Co-lecturer and seminar leader, autumn 2022 and spring 2025.
+        hoverTopics: "Topics and authors included: sexism, intersectionality, Black and postcolonial feminism, metaphysics of gender, capitalism, and feminist epistemology and aesthetics; readings from Collins, hooks, Mohanty, Frye, Haslanger, and Butler."
       - title: Play, Games, and Aesthetics
         institution: Uppsala University
         level: Master's
         line: Autumn 2025, co-taught.
+        hoverTopics: "Topics and authors included: aesthetic education, the play drive, and public spectacle; readings from Schiller, Rousseau, and Riggle & Matherne."
         materials: []
   - title: Introductory and Core Philosophy
     materials: []
@@ -81,34 +91,42 @@ areas:
         institution: University of St Andrews
         level: Sub-honours, PY1010
         line: Convenor, co-lecturer, and seminar leader, autumn 2023 and autumn 2024. I tutored the course in autumn 2016.
+        hoverTopics: "Topics and authors included: the mind-body problem, perception, metaphysics of gender and race, personal identity, free will, and causation; readings from Descartes, Elisabeth of Bohemia, Nagel, Mikkola, Mills, Locke, and Hume."
       - title: The Enlightenment
         institution: University of St Andrews
         level: Sub-honours, PY1013
         line: Co-lecturer in spring 2023, 2024, and 2025. I tutored the course in spring 2016 and spring 2018.
+        hoverTopics: "Topics and authors included: Enlightenment modernity, gender and rights, science, race and colonialism, and aesthetics; readings from Kant, Hume, Rousseau, Wollstonecraft, Smith, Batteux, Hutcheson, and Burke."
       - title: Morality and Human Nature
         institution: University of St Andrews
         level: Evening degree, PY1901
         line: Convenor in spring 2020, 2024, and 2025, and co-lecturer in spring 2023.
+        hoverTopics: "Topics and authors included: virtue ethics, utilitarianism, Kantian ethics, animal ethics, well-being, global poverty, bioethics, and moral luck; readings from Plato, Aristotle, Kant, Driver, Singer, and Tiberius."
       - title: Moral and Political Controversies
         institution: University of St Andrews
         level: Sub-honours, PY1011
         line: Co-lecturer and seminar leader, autumn 2021 and autumn 2022.
+        hoverTopics: "Topics and authors included: normative ethics, well-being, justice and oppression, liberty, distributive justice, and democracy; readings from Kant, Mill, Berlin, Nozick, Cohen, Young, Anderson, and Nussbaum."
       - title: "Readings in Philosophy: Ethics, Metaethics, Aesthetics, Religion and Political Philosophy"
         institution: University of St Andrews
         level: Honours, PY3200
         line: Convenor and seminar leader in spring 2023. Seminar leader in spring 2020, 2021, and 2022.
+        hoverTopics: "Topics and authors included: normative ethics, moral testimony, constructivism, problem of evil, aesthetic communication, and liberty; readings from Thomson, Williams, Hills, Sibley, Walton, Dixon, Berlin, and Ypi."
       - title: "Readings in Philosophy: Texts in Language, Logic, Epistemology, Metaphysics and Science"
         institution: University of St Andrews
         level: Honours, PY3100
         line: Seminar leader, autumn 2023 and autumn 2024.
+        hoverTopics: "Topics and authors included: vagueness, biological essentialism, social kinds, disability, trust, delusion, qualia, and extended mind; readings from Sainsbury, Mason, Barnes, Hawley, Flores, Chalmers, and Drayson."
       - title: Foundations of Western Philosophy
         institution: University of St Andrews
         level: Sub-honours, PY2011
         line: Tutor, autumn 2018.
+        hoverTopics: "Topics and authors included: the Socratic method, knowledge, justice, virtue, the good life, and nature; readings from Plato, Aristotle, Epicurus, the Stoics, and the Sceptics."
       - title: Introduction to Experimental Philosophy
         institution: University of St Andrews
         level: Honours prize seminar
         line: Convenor, lecturer, and seminar leader, spring 2018. Designed and taught with Miguel Egler.
+        hoverTopics: "Topics and authors included: metaphilosophy, intuitions as evidence, armchair versus empirical methods, and objections to experimental philosophy; readings from Knobe & Nichols and Sytsma."
 closing: |
   I supervise undergraduate dissertations (Honours at the University of St Andrews, and B- and C-level at Uppsala University) as well as Master’s dissertations (St Andrews MLitt and Uppsala’s Master’s Programme in Aesthetics). I have also served as substitute primary supervisor for a PhD thesis at St Andrews.
 editor_notes:
@@ -119,3 +137,4 @@ editor_notes:
   - "Uppsala Master's level labels are written as Master's. The CV uses both Master and Masters."
   - "Sample materials lists are empty on purpose. Add a title, a type (syllabus, handout, slides, lecture recording, or assignment), and a file or a link. Nothing is shown until a list has items."
   - "The Class, Status, and Aesthetics paragraph is drawn from your APA Blog Syllabus Showcase post of 16 September 2026. It is a paraphrase, not a quotation."
+  - "Hover blurbs live in each course’s hoverTopics field. Leave that field empty to keep a card without an overlay."

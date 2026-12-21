@@ -482,6 +482,54 @@ content:
       - name: lede
         label: Opening
         type: rich-text
+      - name: areas
+        label: Course sections
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - name: title
+            type: string
+            required: true
+          - name: featured
+            label: Spotlight course
+            type: object
+            fields:
+              - name: title
+                type: string
+              - name: institution
+                type: string
+              - name: level
+                type: string
+              - name: body
+                type: rich-text
+          - name: courses
+            label: Courses
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{title}"
+            fields:
+              - name: title
+                type: string
+                required: true
+              - name: institution
+                type: string
+              - name: level
+                type: string
+              - name: line
+                label: Term
+                type: string
+              - name: hoverTopics
+                label: Hover topics and authors
+                type: text
+                description: Optional. Leave empty for no hover overlay.
+      - name: closing
+        label: Supervision
+        type: rich-text
       - name: roles_note
         label: Director of Tutoring note
         type: rich-text

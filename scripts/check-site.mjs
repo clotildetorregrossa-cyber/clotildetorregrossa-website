@@ -148,6 +148,7 @@ const snippets = {
     "I have also served as substitute primary supervisor for a PhD thesis at St Andrews.",
     "While most of my teaching is in aesthetics",
     "Spotlight course",
+    "Topics and authors included: aesthetic cognitivism, aesthetic autonomy, and artistic speech; readings from Schellekens, Nguyen, and Dixon.",
     "Miguel Egler",
     "Dalwhinnie distillery, Scotland",
     "Spring 2026, Spring 2027.",
@@ -227,6 +228,12 @@ if (teachingHtml.includes("Aesthetics is also a way into social and political qu
 if (teachingHtml.includes("I have also taught the core undergraduate curriculum")) fail("teaching/index.html still shows the core philosophy introduction");
 if (teachingHtml.includes("Students, Tutoring, and Advising") || teachingHtml.includes("developed syllabi")) fail("teaching/index.html still shows the old supervision section");
 if (teachingHtml.includes("· Masters") || teachingHtml.includes("· Master<")) fail("teaching/index.html still uses Master or Masters instead of Master's");
+const topicCards = teachingHtml.match(/class="t-card has-topics"/g) || [];
+if (topicCards.length !== 18) fail(`teaching/index.html has ${topicCards.length} topic overlays, expected 18`);
+if (/Marxist Aesthetics[\s\S]{0,400}topic-overlay/.test(teachingHtml)) fail("Marxist Aesthetics should not have a hover overlay yet");
+if (/Aesthetics and the Climate Crisis[\s\S]{0,400}topic-overlay/.test(teachingHtml)) fail("Aesthetics and the Climate Crisis should not have a hover overlay yet");
+const featuredCard = teachingHtml.match(/<article class="featured">[\s\S]*?<\/article>/);
+if (featuredCard && featuredCard[0].includes("topic-overlay")) fail("the spotlight card should not have a hover overlay");
 if (about.includes("scotland-coast")) fail("index.html still shows the Scotland coast photo");
 if (/<figcaption>\s*Sisu\s*<\/figcaption>/.test(about)) fail("index.html still captions Sisu’s photos");
 

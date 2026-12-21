@@ -15,8 +15,9 @@ description: Teaching in aesthetics, art and politics, experimental philosophy, 
 {% include "places.njk" %}
 
 {% for area in teaching.areas %}
-<section class="section" aria-labelledby="area-{{ loop.index }}">
-  <h2 id="area-{{ loop.index }}">{{ area.title }}</h2>
+{% set areaIndex = loop.index %}
+<section class="section" aria-labelledby="area-{{ areaIndex }}">
+  <h2 id="area-{{ areaIndex }}">{{ area.title }}</h2>
   {% if area.featured %}
   <article class="featured">
     <p class="spotlight">Spotlight course</p>
@@ -37,12 +38,20 @@ description: Teaching in aesthetics, art and politics, experimental philosophy, 
   {% if area.courses %}
   <div class="card-grid{% if area.courses.length == 6 %} cols-3{% elif area.courses.length == 8 %} cols-4{% endif %}">
     {% for course in area.courses %}
-    <article class="t-card">
+    <article class="t-card{% if course.hoverTopics %} has-topics{% endif %}">
+      {% if course.hoverTopics %}
+      <input class="topic-toggle" type="checkbox" id="topics-{{ areaIndex }}-{{ loop.index }}" aria-controls="topics-panel-{{ areaIndex }}-{{ loop.index }}" aria-label="Show topics and authors for {{ course.title }}">
+      {% endif %}
       <h3>{{ course.title }}</h3>
       <p class="meta">{{ course.institution }}{% if course.level %} · {{ course.level }}{% endif %}</p>
       {% if course.line %}<p>{{ course.line }}</p>{% endif %}
       {% set items = course.materials %}
       {% include "materials.njk" %}
+      {% if course.hoverTopics %}
+      <div class="topic-overlay" id="topics-panel-{{ areaIndex }}-{{ loop.index }}">
+        <p>{{ course.hoverTopics }}</p>
+      </div>
+      {% endif %}
     </article>
     {% endfor %}
   </div>
