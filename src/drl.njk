@@ -41,7 +41,7 @@ description: Clotilde Torregrossa has been part of the Diversity Reading List si
   <div class="drl-cards">
     {% for card in drl.cards %}
     <article class="drl-card">
-      <div class="drl-card-media{% if card.image_fit == 'mark' %} is-mark{% endif %}{% if card.image_fit == 'group' %} is-group{% endif %}">
+      <div class="drl-card-media{% if card.image_fit == 'mark' %} is-mark{% endif %}{% if card.image_fit == 'group' %} is-group{% endif %}{% if card.image_fit == 'contain' %} is-contain{% endif %}{% if card.image_fit == 'panel' %} is-panel{% endif %}">
         {% set src = card.image %}
         {% set alt = card.image_alt %}
         {% set loading = "lazy" %}

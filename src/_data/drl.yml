@@ -62,7 +62,7 @@ cards:
   - title: The DRL
     image: /assets/images/drl/list-charts.jpg
     image_alt: Charts from a Diversity Reading List poster on who and what is part of the discipline.
-    image_fit: cover
+    image_fit: contain
     image_width: 1400
     image_height: 505
     body: |
@@ -73,7 +73,7 @@ cards:
   - title: Reading Group Blueprints
     image: /assets/images/drl/blueprints.jpg
     image_alt: Reading Group Blueprints poster, with figures on what is taught in British philosophy departments.
-    image_fit: cover
+    image_fit: contain
     image_width: 1400
     image_height: 752
     body: |
@@ -82,21 +82,21 @@ cards:
       - label: All blueprints
         url: https://diversityreadinglist.org/blueprints/
   - title: Research on the Discipline
-    image: /assets/images/drl/logo-mark.jpg
-    image_alt: Diversity Reading List logo
-    image_fit: mark
-    image_width: 640
-    image_height: 640
+    image: /assets/images/drl/filters-panel.png
+    image_alt: The Diversity Reading List search filters, with topics, traditions, languages, times, medium, recommended use, and difficulty.
+    image_fit: panel
+    image_width: 1662
+    image_height: 1386
     body: |
-      We have looked at what is, and is not, taught on philosophy degrees in the UK, and at how indexing systems push some work aside. With Simon Fokt and Quentin Pharr I have argued for a fairer index, in the Journal of the American Philosophical Association, with a chapter forthcoming from Bloomsbury.
+      The DRL team also conducts independent research into the mechanisms of marginalisation within the discipline. We have looked at what and who is, and is not, taught on philosophy degrees in the UK, and at how current popular indexing systems push some work aside. With Simon Fokt and Quentin Pharr I have argued for a fairer indexing system that counters structural injustice in philosophy.
     links:
       - label: What is taught
         url: https://diversityreadinglist.org/blueprints/what-is-taught/
       - label: The indexing system
         url: https://diversityreadinglist.org/about/indexing-system/
-      - label: The JAPA paper
+      - label: JAPA paper
         url: /research/#indexing-philosophy
-      - label: Forthcoming chapter
+      - label: Bloomsbury chapter
         url: /research/#indexing-forthcoming
   - title: Events and Community
     image: /assets/images/drl/hero-conference.jpg

@@ -981,6 +981,32 @@ a:hover {
   border-radius: 12px 12px 0 0;
 }
 
+.drl-card-media.is-contain {
+  background: #fff;
+}
+
+.drl-card-media.is-contain img {
+  height: auto;
+  object-fit: contain;
+  background: #fff;
+}
+
+@media (min-width: 801px) {
+  .drl-card-media.is-contain img {
+    height: 242px;
+  }
+}
+
+.drl-card-media.is-panel {
+  background: #fff;
+}
+
+.drl-card-media.is-panel img {
+  height: auto;
+  object-fit: contain;
+  background: #fff;
+}
+
 .drl-card-media.is-mark {
   margin: 0 0 0.8rem;
 }
