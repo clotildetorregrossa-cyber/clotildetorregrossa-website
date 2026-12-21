@@ -4,6 +4,7 @@ permalink: /teaching/
 title: Teaching
 description: Teaching in aesthetics, art and politics, experimental philosophy, and the core curriculum, at Uppsala and St Andrews.
 ---
+<div class="teaching-page">
 <header class="page-head">
   <h1>Teaching</h1>
   <div class="prose">{{ teaching.lede | md | safe }}</div>
@@ -19,7 +20,6 @@ description: Teaching in aesthetics, art and politics, experimental philosophy, 
   <div class="prose">{{ area.body | md | safe }}</div>
   {% if area.featured %}
   <article class="featured">
-    <p class="kind">Featured course</p>
     <h3>{{ area.featured.title }}</h3>
     <p class="meta">{{ area.featured.institution }} · {{ area.featured.level }}</p>
     <div class="prose">{{ area.featured.body | md | safe }}</div>
@@ -56,3 +56,4 @@ description: Teaching in aesthetics, art and politics, experimental philosophy, 
   <h2 id="students-heading">Students, tutoring, and advising</h2>
   <div class="prose">{{ teaching.closing | md | safe }}</div>
 </section>
+</div>

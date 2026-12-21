@@ -105,10 +105,10 @@ places:
     page: teaching
     slot: after-intro
     image: /assets/images/places/scotland-distillery.jpg
-    caption: ""
+    caption: Dalwhinnie distillery, Scotland
     alt: Pagoda-style roof vents against a blue sky.
     width: 1600
-    height: 2103
+    height: 2283
     focus: top
   - id: sweden-2
     page: about

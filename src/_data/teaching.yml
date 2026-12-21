@@ -15,24 +15,24 @@ areas:
         materials: []
       - title: Enlightenment Aesthetics
         institution: Uppsala University
-        level: Masters
+        level: Master's
         line: Spring 2026.
       - title: Film and Philosophy
         institution: Uppsala University
         level: A Level
-        line: Autumn 2025.
+        line: Autumn 2025, Autumn 2026.
       - title: Art and Imagination
         institution: Uppsala University
         level: C/M Level
         line: Autumn 2025.
       - title: Play, Games, and Aesthetics
         institution: Uppsala University
-        level: Master
-        line: Autumn 2025.
+        level: Master's
+        line: Autumn 2025, co-taught.
       - title: Foundational Texts of Aesthetics
         institution: Uppsala University
-        level: Master
-        line: Autumn 2025.
+        level: Master's
+        line: Autumn 2025, Autumn 2026.
       - title: Moral and Aesthetic Value
         institution: University of St Andrews
         level: Sub-honours, PY2013
@@ -54,33 +54,38 @@ areas:
           url: https://diversityreadinglist.org/blueprint/class-status-and-aesthetics-2/
       materials: []
     courses:
+      - title: The Politics of Aesthetics
+        institution: Uppsala University
+        level: C/M Level
+        line: Autumn 2026.
+        materials: []
       - title: Marxist Aesthetics
         institution: Uppsala University
-        level: ""
-        line: Spring 2027. Upcoming.
+        level: Master's
+        line: Spring 2027, upcoming.
         materials: []
       - title: Philosophy, Feminism and Gender
         institution: University of St Andrews
         level: Honours, PY4650
         line: Co-lecturer and seminar leader, autumn 2022 and spring 2025.
-      - title: The Philosophy of the Climate Crisis
-        institution: University of St Andrews
-        level: Honours, PY4661
-        line: Co-lecturer and seminar leader, autumn 2022.
       - title: Moral and Political Controversies
         institution: University of St Andrews
         level: Sub-honours, PY1011
         line: Co-lecturer and seminar leader, autumn 2021 and autumn 2022.
   - title: Aesthetics and the environment
     body: |
-      In spring 2027 I am teaching Aesthetics and the Climate Crisis at Uppsala.
+      In spring 2027 I am teaching Aesthetics and the Climate Crisis at Uppsala; at St Andrews I co-lectured on the philosophy of the climate crisis.
     materials: []
     courses:
       - title: Aesthetics and the Climate Crisis
         institution: Uppsala University
-        level: ""
-        line: Spring 2027. Upcoming.
+        level: Master's
+        line: Spring 2027, upcoming.
         materials: []
+      - title: The Philosophy of the Climate Crisis
+        institution: University of St Andrews
+        level: Honours, PY4661
+        line: Co-lecturer and seminar leader, autumn 2022.
   - title: Metaphilosophy and experimental philosophy
     body: |
       Questions about how philosophy is done run through my research, especially experimental philosophy. In 2018 I designed and taught a five-week Honours prize seminar at St Andrews, Introduction to Experimental Philosophy, with [Miguel Egler](https://www.tilburguniversity.edu/staff/m-egler).
@@ -131,7 +136,7 @@ editor_notes:
   - "PY4325 is spring 2025 on the CV. The featured card says 2024–25, the academic year of that spring course, which is also how you described it."
   - "Philosophical Aesthetics: Three Central Problems keeps the spring 2026 B Level line from the CV, and now also says spring 2027, as you asked. No level is given for the 2027 running, because the CV does not state one. The January 2027 start dates from earlier planning notes are not on the site."
   - "Director of Tutoring and Sub-Honours Advisor are dated with the whole Associate Lecturer post. The CV does not give them separate dates."
-  - "Uppsala level labels are copied from the CV, including both Master and Masters."
+  - "Uppsala Master's level labels are written as Master's. The CV uses both Master and Masters."
   - "Sigrid Lindholm is described as Uppsala because the degree is the Uppsala Master’s Programme in Aesthetics. The CV line does not repeat the word Uppsala."
   - "Sample materials lists are empty on purpose. Add a title, a type (syllabus, handout, slides, lecture recording, or assignment), and a file or a link. Nothing is shown until a list has items."
   - "The Class, Status, and Aesthetics paragraph is drawn from your APA Blog Syllabus Showcase post of 16 September 2026. It is a paraphrase, not a quotation."

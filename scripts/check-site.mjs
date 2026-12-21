@@ -142,6 +142,9 @@ const snippets = {
     "Sam Heffron",
     "Marxist Aesthetics",
     "Aesthetics and the Climate Crisis",
+    "The Politics of Aesthetics",
+    "The Philosophy of the Climate Crisis",
+    "Dalwhinnie distillery, Scotland",
     "Also spring 2027",
     ">DRL</a>",
   ],
@@ -208,6 +211,9 @@ for (const rel of ["research/index.html", "teaching/index.html", "drl/index.html
   if (html.includes('class="kicker"')) fail(`${rel} still shows an eyebrow line`);
 }
 if (about.includes('class="kind">Since 2017')) fail("index.html still shows Since 2017 above the DRL heading");
+const teachingHtml = fs.readFileSync(path.join(root, "teaching/index.html"), "utf8");
+if (teachingHtml.includes("Featured course")) fail("teaching/index.html still shows the Featured course eyebrow");
+if (teachingHtml.includes("· Masters") || teachingHtml.includes("· Master<")) fail("teaching/index.html still uses Master or Masters instead of Master's");
 if (about.includes("scotland-coast")) fail("index.html still shows the Scotland coast photo");
 if (/<figcaption>\s*Sisu\s*<\/figcaption>/.test(about)) fail("index.html still captions Sisu’s photos");
 

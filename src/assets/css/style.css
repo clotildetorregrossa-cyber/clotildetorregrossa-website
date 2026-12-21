@@ -633,12 +633,14 @@ a:hover {
   margin: 3.25rem 0 0;
 }
 
-.research-page .page-head h1 {
+.research-page .page-head h1,
+.teaching-page .page-head h1 {
   margin-bottom: 1.85rem;
 }
 
 .research-page .prose,
-.research-page .abstract {
+.research-page .abstract,
+.teaching-page .prose {
   max-width: none;
 }
 
@@ -669,6 +671,11 @@ a:hover {
 
 .place-band img.cathedral-shot {
   max-height: 820px;
+  object-position: center top;
+}
+
+.place-band img.distillery-shot {
+  max-height: 500px;
   object-position: center top;
 }
 
