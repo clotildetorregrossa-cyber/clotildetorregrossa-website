@@ -633,6 +633,28 @@ a:hover {
   margin: 3.25rem 0 0;
 }
 
+.thesis-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(240px, 0.85fr);
+  gap: 1.75rem 2.25rem;
+  align-items: start;
+}
+
+.thesis-layout .work {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.thesis-still {
+  margin: 0.35rem 0 0;
+}
+
+.thesis-shot {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
 .place-band img,
 .place-shot {
   width: 100%;
@@ -710,6 +732,11 @@ a:hover {
   object-fit: cover;
   object-position: left center;
   border-radius: 4px;
+}
+
+.research-summary,
+.research-summary.prose {
+  max-width: none;
 }
 
 .research-summary ul {
@@ -907,6 +934,10 @@ a:hover {
 
   .personal-portrait {
     max-width: 22rem;
+  }
+
+  .thesis-layout {
+    grid-template-columns: 1fr;
   }
 
 }

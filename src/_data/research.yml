@@ -2,7 +2,7 @@ description: Research, publications, work in progress, and the PhD thesis of Clo
 summary: |
   My expertise and interests primarily span four areas:
 
-  - Aesthetic normativity and related/overlapping issues in socio-political, moral, and epistemic normativity. For instance, I have published work on the nature of aesthetic disagreement and [aesthetic peerhood](https://onlinelibrary.wiley.com/doi/full/10.1111/sjp.12595). I am currently working on a project on the nature of 'creative resistance'.
+  - Aesthetic normativity and related/overlapping issues in socio-political, moral, and epistemic normativity. My current research centres on a multi-year project on creative resistance, asking what creative resistance is and why resistance should be creative. Bridging the political philosophy of resistance with the philosophy of creativity, it develops an account of resistance as itself creative and addresses the normative questions this raises. I have also published work on the social nature of our aesthetic disagreements and what [aesthetic peerhood](https://onlinelibrary.wiley.com/doi/full/10.1111/sjp.12595) entails for aesthetic communication.
   - The methodology of both philosophy in general and aesthetics more particularly. I have written on [Experimental Philosophy](https://www.tandfonline.com/doi/full/10.1080/0020174X.2017.1385527#abstract) (X-Phi) and [Conceptual Engineering](https://link.springer.com/article/10.1007/s10670-022-00568-0) in aesthetics. I also have a special interest in issues of diversification and inclusivity in philosophical pedagogy, particularly regarding how the discipline represents and organises itself. For instance, with colleagues from the [Diversity Reading List in Philosophy](/drl/), I have written on the [marginalising effects embedded in our indexing systems and how to fix them](https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/article/indexing-philosophy-in-a-fair-and-inclusive-key/A8C183DE0BC79EFAD24E09A28AFA0275).
   - The metaphysics and philosophy of mind underlying aesthetic life. I have a special interest in the nature and theories of aesthetic experience. I am currently working on a project on the experience of sequential art.
   - The intellectual history of aesthetic thought. I have a special interest in Enlightenment aesthetics and Marxist aesthetics.
@@ -113,6 +113,20 @@ articles:
     abstract: |
       Although experimental philosophy is now over a decade old, it has only recently been introduced to the domain of philosophical aesthetics. So why is there already a need to defend it? Because, as I argue in this paper, we can anticipate the three main types of objection generally addressed to experimental philosophy and show that none of them concern experimental philosophers in aesthetics. I begin with some general considerations about experimental philosophy and its, sometimes conflicting, characteristics. This framework is designed to help me situate the experimental practice in aesthetics within the general movement. I then present the objections and respond to them in turn. Their failure should convince aestheticians to embrace the practice early on and opponents of experimental philosophy to revise their usual objections before addressing them to experimental philosophers in aesthetics.
 reviews:
+  - id: malone-scarbrough-review
+    forthcoming: true
+    heading: "Review of Emmie Malone and Elizabeth Scarbrough (eds.), An Introduction to Contemporary Aesthetics: Art, Community, and Experience (Routledge, 2026)"
+    citation: "Torregrossa, C. · The British Journal of Aesthetics"
+    title: "An Introduction to Contemporary Aesthetics: Art, Community, and Experience"
+    reviewed_author: "Emmie Malone and Elizabeth Scarbrough"
+    authors: Torregrossa, C.
+    year: ""
+    journal: The British Journal of Aesthetics
+    volume: ""
+    issue: ""
+    month: ""
+    url: ""
+    pdf: ""
   - id: carroll-review
     title: Philosophy and the Moving Image
     reviewed_author: Noël Carroll
@@ -131,6 +145,16 @@ works:
     kind: Paper
     body: |
       The concept of “creative resistance” is used widely across activist and scholarly contexts, but remains theoretically underdefined. This paper distinguishes between two dominant understandings: resistance that employs artistic practices, and resistance that is itself creative. While the existing philosophical literature has mostly focused on the former, it has almost entirely ignored the latter. I develop this missing philosophical treatment by drawing on theories of creativity. Using key features such as contextuality, novelty, surprise, agentiality, and value, I propose a new framework for analysing creative resistance as a mode of action rather than merely as aesthetic production. The paper also expands the concept to include less visible forms of opposition, drawing on theories of everyday and epistemic resistance. Finally, a case study illustrates how creative resistance operates on the ground. The paper concludes that understanding resistance as creative offers new insights into political agency and the relationship between aesthetics and politics.
+  - id: cringe-cliche-creative-injustice
+    title: "Cringe, Cliché, and Creative Injustice: On Aesthetic Critiques of Activism"
+    kind: Paper
+    body: |
+      A paper on aesthetic and creativity-based criticisms of activism, arguing that they often rest on a misunderstanding of creative resistance and developing a concept of creative injustice.
+  - id: creativity-under-unfreedom
+    title: "Creativity Under Unfreedom: Constraint and Creative Resistance"
+    kind: Paper
+    body: |
+      A paper on creativity under conditions of unfreedom, examining how social and political unfreedom constrains and shapes creative agency, and what this means for creative resistance.
   - id: philosophy-of-creative-resistance
     title: The Philosophy of Creative Resistance
     kind: Book project
@@ -154,6 +178,10 @@ thesis:
   supervisors: Berys Gaut (primary) and Simon Prosser (secondary)
   examiners: Gregory Currie (external) and Derek Ball (internal)
   pdf: /assets/files/thesis-remember-the-medium.pdf
+  image: /assets/images/research/inthemoodforlove.jpg
+  image_alt: Still from In the Mood for Love (dir. Wong Kar-wai)
+  image_width: 1200
+  image_height: 720
   abstract: |
     Medium specificity is a theory, or rather a cluster of arguments, in aesthetics that rests on the idea that media are the physical material that makes up artworks, and that this material contains specific and unique features capable of (1) differentiating media from one another, and (2) determining the aesthetic potential and goals of each medium. As such, medium specificity is essential for aestheticians interested in matters of aesthetic ontology and value. However, as Noël Carroll has vehemently and convincingly argued, the theory of medium specificity is inherently flawed and its many applications in art history ill-motivated. Famously, he concluded that we should “forget the medium” entirely.
 

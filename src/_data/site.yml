@@ -87,10 +87,19 @@ places:
     page: research
     slot: after-intro
     image: /assets/images/places/scotland-mountain.jpg
-    caption: Scotland
+    caption: Highlands, Scotland
     alt: A road through snowy hills under a blue sky.
     width: 1600
     height: 1205
+    focus: center
+  - id: scotland-coast
+    page: research
+    slot: after-publications
+    image: /assets/images/places/scotland-coast.jpg
+    caption: Iona, Scotland
+    alt: Sheep on coastal grass, with rocks in the sea and a low sun.
+    width: 1600
+    height: 927
     focus: center
   - id: scotland-pagoda
     page: teaching

@@ -63,16 +63,18 @@ description: Research, publications, work in progress, and the PhD thesis of Clo
   <div class="pub-list">
     {% for review in research.reviews %}
     <article class="pub" id="{{ review.id }}">
-      <p class="pub-year">{{ review.year }}</p>
+      <p class="pub-year">{% if review.forthcoming %}Forthcoming{% else %}{{ review.year }}{% endif %}</p>
       <div>
         <h3>
-          {% if review.url %}
+          {% if review.heading %}
+          {{ review.heading }}
+          {% elif review.url %}
           <a href="{{ review.url }}">Review of {{ review.reviewed_author }}, <em>{{ review.title }}</em></a>
           {% else %}
           Review of {{ review.reviewed_author }}, <em>{{ review.title }}</em>
           {% endif %}
         </h3>
-        <p class="byline">{{ review.authors }} · <em>{{ review.journal }}</em> {{ review.volume }}, no. {{ review.issue }} ({{ review.month }} {{ review.year }})</p>
+        <p class="byline">{% if review.citation %}{{ review.authors }} · <em>{{ review.journal }}</em>{% else %}{{ review.authors }} · <em>{{ review.journal }}</em> {{ review.volume }}, no. {{ review.issue }} ({{ review.month }} {{ review.year }}){% endif %}</p>
         {% if review.url or review.pdf %}
         <p class="actions">
           {% if review.url %}
@@ -88,6 +90,10 @@ description: Research, publications, work in progress, and the PhD thesis of Clo
     {% endfor %}
   </div>
 </section>
+
+{% set where = "research" %}
+{% set slot = "after-publications" %}
+{% include "places.njk" %}
 
 <section class="section" aria-labelledby="wip-heading">
   <h2 id="wip-heading">Work in progress</h2>
@@ -105,19 +111,32 @@ description: Research, publications, work in progress, and the PhD thesis of Clo
 
 <section class="section" aria-labelledby="thesis-heading">
   <h2 id="thesis-heading">PhD thesis</h2>
-  <article class="work" id="{{ research.thesis.id }}">
-    <h3>{{ research.thesis.title }}</h3>
-    <p class="byline">{{ research.thesis.degree }} · {{ research.thesis.programme }}</p>
-    <p class="byline">Supervisors: {{ research.thesis.supervisors }}</p>
-    <p class="byline">Examiners: {{ research.thesis.examiners }}</p>
-    <p class="actions">
-      <a href="{{ research.thesis.pdf }}">Download the thesis (PDF)</a>
-    </p>
-    {% if research.thesis.abstract %}
-    <details class="abstract">
-      <summary>Abstract</summary>
-      {{ research.thesis.abstract | md | safe }}
-    </details>
+  <div class="thesis-layout">
+    <article class="work" id="{{ research.thesis.id }}">
+      <h3>{{ research.thesis.title }}</h3>
+      <p class="byline">{{ research.thesis.degree }} · {{ research.thesis.programme }}</p>
+      <p class="byline">Supervisors: {{ research.thesis.supervisors }}</p>
+      <p class="byline">Examiners: {{ research.thesis.examiners }}</p>
+      <p class="actions">
+        <a href="{{ research.thesis.pdf }}">Download the thesis (PDF)</a>
+      </p>
+      {% if research.thesis.abstract %}
+      <details class="abstract">
+        <summary>Abstract</summary>
+        {{ research.thesis.abstract | md | safe }}
+      </details>
+      {% endif %}
+    </article>
+    {% if research.thesis.image %}
+    <figure class="thesis-still">
+      {% set src = research.thesis.image %}
+      {% set alt = research.thesis.image_alt %}
+      {% set loading = "lazy" %}
+      {% set class = "thesis-shot" %}
+      {% set width = research.thesis.image_width %}
+      {% set height = research.thesis.image_height %}
+      {% include "picture.njk" %}
+    </figure>
     {% endif %}
-  </article>
+  </div>
 </section>
