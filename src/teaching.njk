@@ -17,7 +17,6 @@ description: Teaching in aesthetics, art and politics, experimental philosophy, 
 {% for area in teaching.areas %}
 <section class="section" aria-labelledby="area-{{ loop.index }}">
   <h2 id="area-{{ loop.index }}">{{ area.title }}</h2>
-  <div class="prose">{{ area.body | md | safe }}</div>
   {% if area.featured %}
   <article class="featured">
     <h3>{{ area.featured.title }}</h3>

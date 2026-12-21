@@ -4,8 +4,6 @@ lede: |
   While most of my teaching is in aesthetics, I most enjoy teaching across subfields – bridging aesthetics and social and political philosophy, philosophy of mind, ethics, and more. I also have experience in teaching outside of aesthetics entirely, and at a wide range of levels.
 areas:
   - title: Aesthetics and Philosophy of Art
-    body: |
-      Most of my teaching is in aesthetics, from a first undergraduate course through to Masters work. At Uppsala I have taught film, imagination, the foundational texts, Enlightenment aesthetics, and a course on three central problems in philosophical aesthetics. At St Andrews I lectured and led seminars on moral and aesthetic value.
     materials: []
     courses:
       - title: "Philosophical Aesthetics: Three Central Problems"
@@ -34,8 +32,6 @@ areas:
         level: Sub-honours, PY2013
         line: Co-lecturer and seminar leader in 2021, 2022, 2023, and 2024. I also tutored the course in spring 2017.
   - title: Art, Society, and Politics
-    body: |
-      Aesthetics is also a way into social and political questions. At St Andrews I taught an Honours module on class, status, and aesthetics, and I have co-lectured on feminism and gender and on the philosophy of the climate crisis. At Uppsala I teach the politics of aesthetics, Marxist aesthetics, and play, games, and aesthetics, and in spring 2027 I am teaching aesthetics and the climate crisis.
     materials: []
     featured:
       title: Class, Status, and Aesthetics
@@ -79,8 +75,6 @@ areas:
         line: Autumn 2025, co-taught.
         materials: []
   - title: Introductory and Core Philosophy
-    body: |
-      I have also taught the core undergraduate curriculum, as a convenor and as a tutor. That includes mind and world, the Enlightenment, morality and human nature, and moral and political controversies, as well as honours reading courses across ethics, aesthetics, metaphysics, and epistemology. In 2018 I designed and taught a five-week Honours prize seminar, Introduction to Experimental Philosophy, with [Miguel Egler](https://www.tilburguniversity.edu/staff/m-egler).
     materials: []
     courses:
       - title: Mind and World

@@ -144,7 +144,9 @@ const snippets = {
     "Art, Society, and Politics",
     "Introductory and Core Philosophy",
     "Supervision",
-    "substitute primary supervisor",
+    "I supervise undergraduate dissertations (Honours at the University of St Andrews, and B- and C-level at Uppsala University)",
+    "I have also served as substitute primary supervisor for a PhD thesis at St Andrews.",
+    "While most of my teaching is in aesthetics",
     "Miguel Egler",
     "Dalwhinnie distillery, Scotland",
     "Also spring 2027",
@@ -219,7 +221,10 @@ if (teachingHtml.includes("Aesthetics and the environment")) fail("teaching/inde
 if (teachingHtml.includes("Metaphilosophy and experimental philosophy")) fail("teaching/index.html still shows the metaphilosophy section");
 if (teachingHtml.includes("Students, Tutoring, and Advising")) fail("teaching/index.html still shows the old supervision heading");
 if (teachingHtml.includes("Sigrid Lindholm") || teachingHtml.includes("Sam Heffron") || teachingHtml.includes("Director of Tutoring")) fail("teaching/index.html still shows the old supervision details");
-if (teachingHtml.includes("games and play")) fail("teaching/index.html still mentions games and play in the philosophy of art introduction");
+if (teachingHtml.includes("Most of my teaching is in aesthetics, from a first undergraduate course")) fail("teaching/index.html still shows the philosophy of art introduction");
+if (teachingHtml.includes("Aesthetics is also a way into social and political questions")) fail("teaching/index.html still shows the art, society, and politics introduction");
+if (teachingHtml.includes("I have also taught the core undergraduate curriculum")) fail("teaching/index.html still shows the core philosophy introduction");
+if (teachingHtml.includes("Students, Tutoring, and Advising") || teachingHtml.includes("developed syllabi")) fail("teaching/index.html still shows the old supervision section");
 if (teachingHtml.includes("· Masters") || teachingHtml.includes("· Master<")) fail("teaching/index.html still uses Master or Masters instead of Master's");
 if (about.includes("scotland-coast")) fail("index.html still shows the Scotland coast photo");
 if (/<figcaption>\s*Sisu\s*<\/figcaption>/.test(about)) fail("index.html still captions Sisu’s photos");
