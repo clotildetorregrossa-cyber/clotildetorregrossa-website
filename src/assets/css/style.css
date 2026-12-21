@@ -802,6 +802,10 @@ a:hover {
   margin-top: 1.35rem;
 }
 
+.drl-cards {
+  align-items: start;
+}
+
 .teaching-page .card-grid.cols-3 {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
