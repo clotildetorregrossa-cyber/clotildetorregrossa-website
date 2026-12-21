@@ -4,6 +4,7 @@ permalink: /research/
 title: Research
 description: Research, publications, work in progress, and the PhD thesis of Clotilde Torregrossa.
 ---
+<div class="research-page">
 <header class="page-head">
   <h1>Research</h1>
   <div class="prose research-summary">{{ research.summary | md | safe }}</div>
@@ -111,32 +112,31 @@ description: Research, publications, work in progress, and the PhD thesis of Clo
 
 <section class="section" aria-labelledby="thesis-heading">
   <h2 id="thesis-heading">PhD thesis</h2>
-  <div class="thesis-layout">
-    <article class="work" id="{{ research.thesis.id }}">
-      <h3>{{ research.thesis.title }}</h3>
-      <p class="byline">{{ research.thesis.degree }} · {{ research.thesis.programme }}</p>
-      <p class="byline">Supervisors: {{ research.thesis.supervisors }}</p>
-      <p class="byline">Examiners: {{ research.thesis.examiners }}</p>
-      <p class="actions">
-        <a href="{{ research.thesis.pdf }}">Download the thesis (PDF)</a>
-      </p>
-      {% if research.thesis.abstract %}
-      <details class="abstract">
-        <summary>Abstract</summary>
-        {{ research.thesis.abstract | md | safe }}
-      </details>
-      {% endif %}
-    </article>
-    {% if research.thesis.image %}
-    <figure class="thesis-still">
-      {% set src = research.thesis.image %}
-      {% set alt = research.thesis.image_alt %}
-      {% set loading = "lazy" %}
-      {% set class = "thesis-shot" %}
-      {% set width = research.thesis.image_width %}
-      {% set height = research.thesis.image_height %}
-      {% include "picture.njk" %}
-    </figure>
+  <article class="work" id="{{ research.thesis.id }}">
+    <h3>{{ research.thesis.title }}</h3>
+    <p class="byline">{{ research.thesis.degree }} · {{ research.thesis.programme }}</p>
+    <p class="byline">Supervisors: {{ research.thesis.supervisors }}</p>
+    <p class="byline">Examiners: {{ research.thesis.examiners }}</p>
+    <p class="actions">
+      <a href="{{ research.thesis.pdf }}">Download the thesis (PDF)</a>
+    </p>
+    {% if research.thesis.abstract %}
+    <details class="abstract">
+      <summary>Abstract</summary>
+      {{ research.thesis.abstract | md | safe }}
+    </details>
     {% endif %}
-  </div>
+  </article>
+  {% if research.thesis.image %}
+  <figure class="thesis-still">
+    {% set src = research.thesis.image %}
+    {% set alt = research.thesis.image_alt %}
+    {% set loading = "lazy" %}
+    {% set class = "thesis-shot" %}
+    {% set width = research.thesis.image_width %}
+    {% set height = research.thesis.image_height %}
+    {% include "picture.njk" %}
+  </figure>
+  {% endif %}
 </section>
+</div>
