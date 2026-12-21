@@ -6,6 +6,7 @@
     {% set loading = "lazy" %}
     {% set class = "place-shot" %}
     {% if place.focus == "top" %}{% set class = "place-shot focus-top" %}{% endif %}
+    {% if place.id == "uppsala-cathedral" %}{% set class = class + " cathedral-shot" %}{% endif %}
     {% set width = place.width %}
     {% set height = place.height %}
     {% include "picture.njk" %}

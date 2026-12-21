@@ -64,6 +64,11 @@ const banned = [
   /googletagmanager/i,
   /google-analytics/i,
   /<script/i,
+  /practical side of the work/i,
+  /Sisu is my dog/i,
+  /Whisky is something I care about/i,
+  /AESTHETICS AND METAPHILOSOPHY/,
+  /LECTURER IN AESTHETICS, UPPSALA UNIVERSITY/,
 ];
 
 const snippets = {
@@ -75,11 +80,18 @@ const snippets = {
     "clotilde.torregrossa@gmail.com",
     "clo@diversityreadinglist.org",
     "DRL email",
+    "Hello. I teach and research philosophy",
+    "https://www.uu.se/en/contact-and-organisation/staff?query=N25-1159",
+    "href=\"/research/\"",
     "since 2017",
     "Sisu",
-    "Luvianista",
-    "Scotland",
-    "Uppsala",
+    "Luvianistas",
+    "Uppsala Cathedral",
+    "uppsala-cathedral.jpg",
+    "hero-conference.jpg",
+    "quentin-drl.jpg",
+    "https://philpeople.org/profiles/quentin-pharr",
+    ">DRL</a>",
   ],
   "drl/index.html": [
     "Involved since 2017",
@@ -88,6 +100,7 @@ const snippets = {
     "Marc Sanders Foundation",
     "Support the DRL",
     "Class, Status, and Aesthetics",
+    ">DRL</a>",
   ],
   "research/index.html": [
     "Bloomsbury",
@@ -102,10 +115,12 @@ const snippets = {
     "1027–1041",
     "Remember the Medium",
     "Scotland",
-    "Collaborators",
-    "Quentin Pharr",
-    "Simon Fokt",
-    "Miguel Egler",
+    "My expertise and interests primarily span four areas:",
+    "href=\"/drl/\"",
+    "aesthetic peerhood",
+    "Experimental Philosophy",
+    "Conceptual Engineering",
+    "Diversity Reading List in Philosophy",
   ],
   "teaching/index.html": [
     "Director of Tutoring",
@@ -117,10 +132,10 @@ const snippets = {
     "Marxist Aesthetics",
     "Aesthetics and the Climate Crisis",
     "Also spring 2027",
-    "The Diversity Reading List",
+    ">DRL</a>",
   ],
-  "cv/index.html": ["cv.pdf", "July 2027", "Gregory Currie", "Download CV"],
-  "404.html": ["Page not found"],
+  "cv/index.html": ["cv.pdf", "July 2027", "Gregory Currie", "Download CV", ">DRL</a>"],
+  "404.html": ["Page not found", ">DRL</a>"],
 };
 
 function targetFor(pathname) {
@@ -174,6 +189,16 @@ for (const [rel, parts] of Object.entries(snippets)) {
     if (!html.includes(part)) fail(`${rel} is missing “${part}”`);
   }
 }
+
+const about = fs.readFileSync(path.join(root, "index.html"), "utf8");
+if (about.includes('class="kicker">Lecturer')) fail("index.html still shows the role line above the name");
+if (about.includes('class="kind">Since 2017')) fail("index.html still shows Since 2017 above the DRL heading");
+if (about.includes("scotland-coast")) fail("index.html still shows the Scotland coast photo");
+if (/<figcaption>\s*Sisu\s*<\/figcaption>/.test(about)) fail("index.html still captions Sisu’s photos");
+
+const researchHtml = fs.readFileSync(path.join(root, "research/index.html"), "utf8");
+if (researchHtml.includes("Collaborators")) fail("research/index.html still shows the Collaborators block");
+if (researchHtml.includes("Aesthetics and metaphilosophy")) fail("research/index.html still shows the line above the title");
 
 const toml = fs.readFileSync("netlify.toml", "utf8");
 const redirects = [

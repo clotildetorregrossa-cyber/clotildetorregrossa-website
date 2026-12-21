@@ -50,9 +50,10 @@ content:
         required: true
         description: Used in the header, the footer, and the browser title.
       - name: role
-        label: Line above the name
+        label: Role
         type: string
         required: true
+        description: Kept for reference. The About page no longer shows this line above the name.
       - name: job_title
         label: Job title
         type: string
@@ -93,11 +94,21 @@ content:
             type: string
           - name: body
             type: rich-text
+          - name: photo
+            label: Photo beside the text
+            type: object
+            fields:
+              - name: image
+                type: image
+                options:
+                  media: images
+              - name: alt
+                type: string
           - name: photos
             label: Personal photos
             type: object
             list: true
-            description: Leave image empty to hide a slot. Caption Sisu, Luvians, or Whisky.
+            description: Leave image empty to hide a slot. Sisu’s photos have no caption.
             fields:
               - name: caption
                 type: string
@@ -111,7 +122,7 @@ content:
         label: Place photos
         type: object
         list: true
-        description: Empty image slots stay hidden. Caption Scotland or Uppsala, or leave the caption blank.
+        description: Empty image slots stay hidden. Caption Scotland or Uppsala Cathedral, or leave the caption blank.
         fields:
           - name: id
             type: string
@@ -143,6 +154,13 @@ content:
           - name: button
             type: string
           - name: url
+            type: string
+          - name: image
+            label: Photo under the DRL section
+            type: image
+            options:
+              media: images
+          - name: image_alt
             type: string
       - name: philpeople_url
         label: PhilPeople link
@@ -206,9 +224,6 @@ content:
         label: Notes (not published)
         type: text
         list: true
-      - name: kicker
-        label: Small line above the title
-        type: string
       - name: description
         label: Short description for search engines
         type: text

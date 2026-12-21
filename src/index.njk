@@ -6,7 +6,6 @@ seo_title: Clotilde Torregrossa – Lecturer in Aesthetics, Uppsala University
 description: Clotilde Torregrossa is Lecturer in Aesthetics at Uppsala University. She works on aesthetics and metaphilosophy, and previously taught at the University of St Andrews.
 ---
 <div class="hero">
-  <p class="kicker">{{ site.role }}</p>
   <h1>{{ site.given_name }}<br>{{ site.family_name }}</h1>
   <div class="hero-photo">
     <img
@@ -44,22 +43,40 @@ description: Clotilde Torregrossa is Lecturer in Aesthetics at Uppsala Universit
 
 <aside class="teaser">
   <div>
-    <p class="kind">Since 2017</p>
     <h2>{{ site.drl_teaser.title }}</h2>
     {{ site.drl_teaser.text | md | safe }}
     <a class="btn" href="{{ site.drl_teaser.url }}">{{ site.drl_teaser.button }}</a>
   </div>
+  {% if site.drl_teaser.image %}
+  <figure class="teaser-photo">
+    {% set src = site.drl_teaser.image %}
+    {% set alt = site.drl_teaser.image_alt %}
+    {% set loading = "lazy" %}
+    {% set class = "teaser-shot" %}
+    {% set width = site.drl_teaser.image_width %}
+    {% set height = site.drl_teaser.image_height %}
+    {% include "picture.njk" %}
+  </figure>
+  {% endif %}
 </aside>
-
-{% set where = "about" %}
-{% set slot = "before-personal" %}
-{% include "places.njk" %}
 
 <section class="section personal" aria-labelledby="personal-heading">
   <p class="kicker">{{ site.personal.kicker }}</p>
   <h2 id="personal-heading">Beyond philosophy</h2>
-  <div class="prose">{{ site.personal.body | md | safe }}</div>
-  {% set shown = [] %}
+  <div class="personal-lead">
+    <div class="prose">{{ site.personal.body | md | safe }}</div>
+    {% if site.personal.photo and site.personal.photo.image %}
+    <figure class="personal-portrait">
+      {% set src = site.personal.photo.image %}
+      {% set alt = site.personal.photo.alt %}
+      {% set loading = "lazy" %}
+      {% set class = "quentin-shot" %}
+      {% set width = site.personal.photo.width %}
+      {% set height = site.personal.photo.height %}
+      {% include "picture.njk" %}
+    </figure>
+    {% endif %}
+  </div>
   <div class="photo-grid">
     {% for photo in site.personal.photos %}
       {% if photo.image %}
