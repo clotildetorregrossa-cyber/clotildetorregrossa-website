@@ -60,22 +60,22 @@ sponsors:
     url: ""
 cards:
   - title: The DRL
-    image: /assets/images/drl/list-charts.jpg
-    image_alt: Charts from a Diversity Reading List poster on who and what is part of the discipline.
+    image: /assets/images/drl/drl-poster.png
+    image_alt: Full Diversity Reading List information poster, with charts on who and what is part of the discipline.
     image_fit: contain
-    image_width: 1400
-    image_height: 505
+    image_width: 1086
+    image_height: 1536
     body: |
       An indexed database of texts by authors who are under-represented in philosophy. Each entry is accompanied by a teaching comment, a difficulty rating, and suggested use to make it easier to directly incorporate into a syllabus.
     links:
       - label: Open the DRL
         url: https://diversityreadinglist.org/
   - title: Reading Group Blueprints
-    image: /assets/images/drl/blueprints.jpg
-    image_alt: Reading Group Blueprints poster, with figures on what is taught in British philosophy departments.
+    image: /assets/images/drl/blueprints-poster.png
+    image_alt: Full Reading Group Blueprints A4 poster, with figures on what is taught in British philosophy departments.
     image_fit: contain
-    image_width: 1400
-    image_height: 752
+    image_width: 1086
+    image_height: 1536
     body: |
       Free, ready-made reading groups on topics that are rarely taught as standalone courses. Examples include *Chinese Philosophy of Mind*, *Feminist Logic*, *Non-Western Ecologies*, and *Female Philosophers in African Philosophy*.
     links:

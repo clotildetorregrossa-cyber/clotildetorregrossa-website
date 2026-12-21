@@ -105,6 +105,8 @@ const snippets = {
     "Events and Community",
     "Research on the Discipline",
     "filters-panel.png",
+    "drl-poster.png",
+    "blueprints-poster.png",
     "Marc Sanders Foundation",
     "Support the DRL",
     "Female Philosophers in African Philosophy",

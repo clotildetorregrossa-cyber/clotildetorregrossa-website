@@ -986,15 +986,11 @@ a:hover {
 }
 
 .drl-card-media.is-contain img {
+  width: 100%;
   height: auto;
   object-fit: contain;
+  object-position: center top;
   background: #fff;
-}
-
-@media (min-width: 801px) {
-  .drl-card-media.is-contain img {
-    height: 242px;
-  }
 }
 
 .drl-card-media.is-panel {
