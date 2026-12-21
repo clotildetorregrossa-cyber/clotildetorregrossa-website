@@ -673,6 +673,7 @@ a:hover {
 }
 
 .place-band figcaption,
+.thesis-still figcaption,
 .photo-grid figcaption {
   margin: 0.55rem 0 0;
   color: var(--muted);
