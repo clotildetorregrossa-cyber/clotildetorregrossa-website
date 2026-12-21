@@ -16,7 +16,7 @@ description: Research, publications, work in progress, and the PhD thesis of Clo
 
 <section class="section" aria-labelledby="publications-heading">
   <h2 id="publications-heading">Publications</h2>
-  <h3 class="grant-year">Research articles</h3>
+  <h3 class="grant-year">Research Articles</h3>
   <div class="pub-list">
     {% for article in research.articles %}
     <article class="pub" id="{{ article.id }}">
@@ -60,7 +60,7 @@ description: Research, publications, work in progress, and the PhD thesis of Clo
     {% endfor %}
   </div>
 
-  <h3 class="grant-year">Book reviews</h3>
+  <h3 class="grant-year">Book Reviews</h3>
   <div class="pub-list">
     {% for review in research.reviews %}
     <article class="pub" id="{{ review.id }}">
@@ -97,7 +97,7 @@ description: Research, publications, work in progress, and the PhD thesis of Clo
 {% include "places.njk" %}
 
 <section class="section" aria-labelledby="wip-heading">
-  <h2 id="wip-heading">Work in progress</h2>
+  <h2 id="wip-heading">Work in Progress</h2>
   <div class="prose">{{ research.works_intro | md | safe }}</div>
   <div class="work-list">
     {% for work in research.works %}
@@ -111,7 +111,7 @@ description: Research, publications, work in progress, and the PhD thesis of Clo
 </section>
 
 <section class="section" aria-labelledby="thesis-heading">
-  <h2 id="thesis-heading">PhD thesis</h2>
+  <h2 id="thesis-heading">PhD Thesis</h2>
   <article class="work" id="{{ research.thesis.id }}">
     <h3>{{ research.thesis.title }}</h3>
     <p class="byline">{{ research.thesis.degree }} · {{ research.thesis.programme }}</p>

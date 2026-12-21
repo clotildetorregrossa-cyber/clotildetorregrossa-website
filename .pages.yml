@@ -87,7 +87,7 @@ content:
         type: rich-text
         description: The main text on the About page. First person.
       - name: personal
-        label: A bit more...
+        label: A Bit More...
         type: object
         fields:
           - name: kicker
@@ -264,7 +264,7 @@ content:
         type: string
         list: true
       - name: articles
-        label: Research articles
+        label: Research Articles
         type: object
         list:
           collapsible:
@@ -314,7 +314,7 @@ content:
           - name: abstract
             type: rich-text
       - name: reviews
-        label: Book reviews
+        label: Book Reviews
         type: object
         list:
           collapsible:
@@ -353,7 +353,7 @@ content:
         label: Work in progress, introduction
         type: rich-text
       - name: works
-        label: Work in progress
+        label: Work in Progress
         type: object
         list:
           collapsible:
@@ -374,7 +374,7 @@ content:
             label: Text
             type: rich-text
       - name: thesis
-        label: PhD thesis
+        label: PhD Thesis
         type: object
         fields:
           - name: id
