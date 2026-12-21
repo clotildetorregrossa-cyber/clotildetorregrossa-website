@@ -156,7 +156,6 @@ const snippets = {
     "While most of my teaching is in aesthetics",
     "Spotlight course",
     "Topics and authors included: aesthetic cognitivism, aesthetic autonomy, and artistic speech; readings from Schellekens, Nguyen, and Dixon.",
-    "Miguel Egler",
     "Dalwhinnie distillery, Scotland",
     "Spring 2026, Spring 2027.",
     ">DRL</a>",
