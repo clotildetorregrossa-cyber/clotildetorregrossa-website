@@ -91,6 +91,8 @@ const snippets = {
     "hero-conference.jpg",
     "quentin-drl.jpg",
     "sisu-second.jpg",
+    "clo-quentin-sisu.jpg",
+    "Clotilde, Quentin, and Sisu on a wooden dock by the lake",
     "https://philpeople.org/profiles/quentin-pharr",
     ">DRL</a>",
   ],

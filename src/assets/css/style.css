@@ -721,13 +721,17 @@ a:hover {
 
 .photo-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
   margin-top: 1.5rem;
 }
 
 .photo-grid:not(:has(figure)) {
   display: none;
+}
+
+.photo-grid figure {
+  margin: 0;
 }
 
 .photo-grid img,
@@ -742,6 +746,10 @@ a:hover {
 
 .life-shot.focus-face {
   object-position: center 58%;
+}
+
+.life-shot.focus-dock {
+  object-position: center 62%;
 }
 
 .card-grid,

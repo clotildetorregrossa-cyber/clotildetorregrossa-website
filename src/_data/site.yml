@@ -52,6 +52,12 @@ personal:
       width: 1200
       height: 1261
     - caption: ""
+      image: /assets/images/personal/clo-quentin-sisu.jpg
+      alt: Clotilde, Quentin, and Sisu on a wooden dock by the lake.
+      width: 1200
+      height: 1600
+      focus: dock
+    - caption: ""
       image: /assets/images/personal/sisu-second.jpg
       alt: Sisu as a puppy, resting her head on a grey cushion.
       width: 1200
