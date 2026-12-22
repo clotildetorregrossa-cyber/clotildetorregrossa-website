@@ -160,7 +160,14 @@ const snippets = {
     "Spring 2026, 2027.",
     ">DRL</a>",
   ],
-  "cv/index.html": ["cv.pdf", "isle-of-skye.jpg", "Isle of Skye, Scotland", "Download CV (PDF)", ">DRL</a>"],
+  "cv/index.html": [
+    "cv.pdf",
+    "isle-of-skye.jpg",
+    "Isle of Skye, Scotland",
+    "Download CV (PDF)",
+    'href="/assets/files/cv.pdf" target="_blank" rel="noopener noreferrer"',
+    ">DRL</a>",
+  ],
   "404.html": ["Page not found", ">DRL</a>"],
 };
 
@@ -216,6 +223,17 @@ for (const [rel, parts] of Object.entries(snippets)) {
   }
 }
 
+for (const file of htmlFiles) {
+  const html = fs.readFileSync(file, "utf8");
+  const rel = path.relative(root, file);
+  for (const match of html.matchAll(/<a\b[^>]*href="[^"]*cv\.pdf"[^>]*>/g)) {
+    const tag = match[0];
+    if (!tag.includes('target="_blank"')) fail(`${rel} CV PDF link is missing target="_blank"`);
+    if (!tag.includes('rel="noopener noreferrer"')) fail(`${rel} CV PDF link is missing rel="noopener noreferrer"`);
+    if (/\sdownload\b/.test(tag)) fail(`${rel} CV PDF link still has a download attribute`);
+  }
+}
+
 const about = fs.readFileSync(path.join(root, "index.html"), "utf8");
 if (about.includes('class="kicker"')) fail("index.html still shows an eyebrow line");
 for (const rel of ["research/index.html", "teaching/index.html", "drl/index.html", "cv/index.html", "404.html"]) {
@@ -267,6 +285,12 @@ const redirects = [
 for (const [from, to] of redirects) {
   const pattern = new RegExp(`from = "${from}"[\\s\\S]*?to = "${to}"[\\s\\S]*?status = 301`);
   if (!pattern.test(toml)) fail(`missing 301 ${from} → ${to}`);
+}
+if (!/for = "\/assets\/files\/\*\.pdf"[\s\S]*?Content-Disposition = "inline"/.test(toml)) {
+  fail("netlify.toml does not serve PDFs inline");
+}
+if (/Content-Disposition\s*=\s*"attachment/i.test(toml)) {
+  fail("netlify.toml forces a PDF download with Content-Disposition: attachment");
 }
 
 if (!fs.readFileSync(path.join(root, "sitemap.xml"), "utf8").includes("https://www.clotildetorregrossa.com/research/")) {
