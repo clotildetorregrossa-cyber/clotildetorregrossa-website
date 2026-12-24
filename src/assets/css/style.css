@@ -691,7 +691,8 @@ a:hover {
 .place-band figcaption,
 .thesis-still figcaption,
 .photo-grid figcaption,
-.cv-photo figcaption {
+.cv-photo figcaption,
+.teaser-photo figcaption {
   margin: 0.55rem 0 0;
   color: var(--muted);
   font-size: 0.8125rem;

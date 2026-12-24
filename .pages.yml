@@ -162,6 +162,9 @@ content:
               media: images
           - name: image_alt
             type: string
+          - name: image_caption
+            label: Photo caption
+            type: string
       - name: philpeople_url
         label: PhilPeople link
         type: string
