@@ -89,6 +89,7 @@ const snippets = {
     "Uppsala Cathedral",
     "uppsala-cathedral.jpg",
     "hero-conference.jpg",
+    "DRL 10th Anniversary Conference, University of Manchester, July 2025",
     "quentin-drl.jpg",
     "sisu-second.jpg",
     "clo-quentin-sisu.jpg",
